@@ -1,0 +1,50 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths:
+  /clip/v2/resource/smart_scene:
+    post:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SmartScenePost'
+      responses:
+        '200':
+          description: created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ResourceIdentifier'
+  /clip/v2/resource/smart_scene/{sceneId}:
+    delete:
+      parameters:
+        - {name: sceneId, in: path, required: true, schema: {type: string}}
+      responses:
+        '200':
+          description: deleted
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ResourceIdentifier'
+components:
+  schemas:
+    ResourceIdentifier:
+      type: object
+      required: [rid, rtype]
+      properties:
+        rid: {type: string}
+        rtype: {type: string}
+    SmartScenePost:
+      type: object
+      properties:
+        type: {type: string}

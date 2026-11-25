@@ -1,0 +1,14 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    DeviceGet:
+      type: object
+      properties:
+        identify:
+          type: object
+          description: Triggers a visual identification sequence on the device
+        extra:
+          type: object
+          additionalProperties: true

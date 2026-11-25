@@ -1,0 +1,34 @@
+// Klib ABI Dump
+// Targets: [macosArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.openhue:openhue-kmp-mcp>
+final class io.openhue.kmp.mcp/HueMcpOptions { // io.openhue.kmp.mcp/HueMcpOptions|null[0]
+    constructor <init>(kotlin/Boolean = ...) // io.openhue.kmp.mcp/HueMcpOptions.<init>|<init>(kotlin.Boolean){}[0]
+
+    final val allowAdministration // io.openhue.kmp.mcp/HueMcpOptions.allowAdministration|{}allowAdministration[0]
+        final fun <get-allowAdministration>(): kotlin/Boolean // io.openhue.kmp.mcp/HueMcpOptions.allowAdministration.<get-allowAdministration>|<get-allowAdministration>(){}[0]
+
+    final fun component1(): kotlin/Boolean // io.openhue.kmp.mcp/HueMcpOptions.component1|component1(){}[0]
+    final fun copy(kotlin/Boolean = ...): io.openhue.kmp.mcp/HueMcpOptions // io.openhue.kmp.mcp/HueMcpOptions.copy|copy(kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.mcp/HueMcpOptions.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.mcp/HueMcpOptions.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.mcp/HueMcpOptions.toString|toString(){}[0]
+}
+
+final object io.openhue.kmp.mcp/HueResources { // io.openhue.kmp.mcp/HueResources|null[0]
+    final const val LIGHTS // io.openhue.kmp.mcp/HueResources.LIGHTS|{}LIGHTS[0]
+        final fun <get-LIGHTS>(): kotlin/String // io.openhue.kmp.mcp/HueResources.LIGHTS.<get-LIGHTS>|<get-LIGHTS>(){}[0]
+    final const val LIGHT_TEMPLATE // io.openhue.kmp.mcp/HueResources.LIGHT_TEMPLATE|{}LIGHT_TEMPLATE[0]
+        final fun <get-LIGHT_TEMPLATE>(): kotlin/String // io.openhue.kmp.mcp/HueResources.LIGHT_TEMPLATE.<get-LIGHT_TEMPLATE>|<get-LIGHT_TEMPLATE>(){}[0]
+    final const val ROOMS // io.openhue.kmp.mcp/HueResources.ROOMS|{}ROOMS[0]
+        final fun <get-ROOMS>(): kotlin/String // io.openhue.kmp.mcp/HueResources.ROOMS.<get-ROOMS>|<get-ROOMS>(){}[0]
+    final const val SCENES // io.openhue.kmp.mcp/HueResources.SCENES|{}SCENES[0]
+        final fun <get-SCENES>(): kotlin/String // io.openhue.kmp.mcp/HueResources.SCENES.<get-SCENES>|<get-SCENES>(){}[0]
+}
+
+final fun io.openhue.kmp.mcp/hueMcpServer(io.openhue.kmp/HueClient, io.modelcontextprotocol.kotlin.sdk.types/Implementation = ..., io.openhue.kmp.mcp/HueMcpOptions = ...): io.modelcontextprotocol.kotlin.sdk.server/Server // io.openhue.kmp.mcp/hueMcpServer|hueMcpServer(io.openhue.kmp.HueClient;io.modelcontextprotocol.kotlin.sdk.types.Implementation;io.openhue.kmp.mcp.HueMcpOptions){}[0]
+final suspend fun (io.modelcontextprotocol.kotlin.sdk.server/Server).io.openhue.kmp.mcp/publishHueEvents(io.openhue.kmp/HueClient) // io.openhue.kmp.mcp/publishHueEvents|publishHueEvents@io.modelcontextprotocol.kotlin.sdk.server.Server(io.openhue.kmp.HueClient){}[0]

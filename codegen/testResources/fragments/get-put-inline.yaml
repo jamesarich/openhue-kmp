@@ -1,0 +1,29 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    ButtonGet:
+      type: object
+      properties:
+        metadata:
+          type: object
+          required: [control_id]
+          properties:
+            control_id: {type: integer, description: Control identifier}
+        button:
+          type: object
+          properties:
+            last_event: {type: string}
+            repeat_interval: {type: integer}
+    ButtonPut:
+      type: object
+      properties:
+        metadata:
+          type: object
+          properties:
+            control_id: {type: integer, description: Control identifier of the switch}
+        button:
+          type: object
+          properties:
+            repeat_interval: {type: integer}

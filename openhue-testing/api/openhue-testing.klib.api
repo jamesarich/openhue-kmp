@@ -1,0 +1,36 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, macosArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.openhue:openhue-kmp-testing>
+final class io.openhue.kmp.testing/FakeHueBridge { // io.openhue.kmp.testing/FakeHueBridge|null[0]
+    constructor <init>(kotlin.collections/List<kotlinx.serialization.json/JsonObject> = ...) // io.openhue.kmp.testing/FakeHueBridge.<init>|<init>(kotlin.collections.List<kotlinx.serialization.json.JsonObject>){}[0]
+
+    final val applicationId // io.openhue.kmp.testing/FakeHueBridge.applicationId|{}applicationId[0]
+        final fun <get-applicationId>(): kotlin/String // io.openhue.kmp.testing/FakeHueBridge.applicationId.<get-applicationId>|<get-applicationId>(){}[0]
+    final val bridgeId // io.openhue.kmp.testing/FakeHueBridge.bridgeId|{}bridgeId[0]
+        final fun <get-bridgeId>(): kotlin/String // io.openhue.kmp.testing/FakeHueBridge.bridgeId.<get-bridgeId>|<get-bridgeId>(){}[0]
+    final val clientKey // io.openhue.kmp.testing/FakeHueBridge.clientKey|{}clientKey[0]
+        final fun <get-clientKey>(): kotlin/String // io.openhue.kmp.testing/FakeHueBridge.clientKey.<get-clientKey>|<get-clientKey>(){}[0]
+    final val discovered // io.openhue.kmp.testing/FakeHueBridge.discovered|{}discovered[0]
+        final fun <get-discovered>(): io.openhue.kmp.discovery/DiscoveredBridge // io.openhue.kmp.testing/FakeHueBridge.discovered.<get-discovered>|<get-discovered>(){}[0]
+    final val engine // io.openhue.kmp.testing/FakeHueBridge.engine|{}engine[0]
+        final fun <get-engine>(): io.ktor.client.engine/HttpClientEngine // io.openhue.kmp.testing/FakeHueBridge.engine.<get-engine>|<get-engine>(){}[0]
+    final val host // io.openhue.kmp.testing/FakeHueBridge.host|{}host[0]
+        final fun <get-host>(): kotlin/String // io.openhue.kmp.testing/FakeHueBridge.host.<get-host>|<get-host>(){}[0]
+    final val requests // io.openhue.kmp.testing/FakeHueBridge.requests|{}requests[0]
+        final fun <get-requests>(): kotlin.collections/List<io.ktor.client.request/HttpRequestData> // io.openhue.kmp.testing/FakeHueBridge.requests.<get-requests>|<get-requests>(){}[0]
+
+    final fun client(): io.openhue.kmp/HueClient // io.openhue.kmp.testing/FakeHueBridge.client|client(){}[0]
+    final fun pressLinkButton() // io.openhue.kmp.testing/FakeHueBridge.pressLinkButton|pressLinkButton(){}[0]
+    final fun put(kotlinx.serialization.json/JsonObject) // io.openhue.kmp.testing/FakeHueBridge.put|put(kotlinx.serialization.json.JsonObject){}[0]
+    final fun resource(kotlin/String): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.testing/FakeHueBridge.resource|resource(kotlin.String){}[0]
+    final fun revokeKeys() // io.openhue.kmp.testing/FakeHueBridge.revokeKeys|revokeKeys(){}[0]
+    final suspend fun emit(kotlinx.serialization.json/JsonObject) // io.openhue.kmp.testing/FakeHueBridge.emit|emit(kotlinx.serialization.json.JsonObject){}[0]
+    final suspend fun endStream(kotlin/String) // io.openhue.kmp.testing/FakeHueBridge.endStream|endStream(kotlin.String){}[0]
+}
+
+final suspend fun io.openhue.kmp.testing/verifyCredentialStoreContract(io.openhue.kmp/HueCredentialStore) // io.openhue.kmp.testing/verifyCredentialStoreContract|verifyCredentialStoreContract(io.openhue.kmp.HueCredentialStore){}[0]

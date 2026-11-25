@@ -1,0 +1,40 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, macosArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.openhue:openhue-kmp-entertainment>
+final class io.openhue.kmp.entertainment/EntertainmentChannel { // io.openhue.kmp.entertainment/EntertainmentChannel|null[0]
+    constructor <init>(kotlin/Int, kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/EntertainmentChannel.<init>|<init>(kotlin.Int;kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+
+    final val id // io.openhue.kmp.entertainment/EntertainmentChannel.id|{}id[0]
+        final fun <get-id>(): kotlin/Int // io.openhue.kmp.entertainment/EntertainmentChannel.id.<get-id>|<get-id>(){}[0]
+    final val x // io.openhue.kmp.entertainment/EntertainmentChannel.x|{}x[0]
+        final fun <get-x>(): kotlin/Double // io.openhue.kmp.entertainment/EntertainmentChannel.x.<get-x>|<get-x>(){}[0]
+    final val y // io.openhue.kmp.entertainment/EntertainmentChannel.y|{}y[0]
+        final fun <get-y>(): kotlin/Double // io.openhue.kmp.entertainment/EntertainmentChannel.y.<get-y>|<get-y>(){}[0]
+    final val z // io.openhue.kmp.entertainment/EntertainmentChannel.z|{}z[0]
+        final fun <get-z>(): kotlin/Double // io.openhue.kmp.entertainment/EntertainmentChannel.z.<get-z>|<get-z>(){}[0]
+
+    final fun component1(): kotlin/Int // io.openhue.kmp.entertainment/EntertainmentChannel.component1|component1(){}[0]
+    final fun component2(): kotlin/Double // io.openhue.kmp.entertainment/EntertainmentChannel.component2|component2(){}[0]
+    final fun component3(): kotlin/Double // io.openhue.kmp.entertainment/EntertainmentChannel.component3|component3(){}[0]
+    final fun component4(): kotlin/Double // io.openhue.kmp.entertainment/EntertainmentChannel.component4|component4(){}[0]
+    final fun copy(kotlin/Int = ..., kotlin/Double = ..., kotlin/Double = ..., kotlin/Double = ...): io.openhue.kmp.entertainment/EntertainmentChannel // io.openhue.kmp.entertainment/EntertainmentChannel.copy|copy(kotlin.Int;kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.entertainment/EntertainmentChannel.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.entertainment/EntertainmentChannel.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.entertainment/EntertainmentChannel.toString|toString(){}[0]
+}
+
+final class io.openhue.kmp.entertainment/EntertainmentStream { // io.openhue.kmp.entertainment/EntertainmentStream|null[0]
+    final val channels // io.openhue.kmp.entertainment/EntertainmentStream.channels|{}channels[0]
+        final fun <get-channels>(): kotlin.collections/List<io.openhue.kmp.entertainment/EntertainmentChannel> // io.openhue.kmp.entertainment/EntertainmentStream.channels.<get-channels>|<get-channels>(){}[0]
+
+    final fun set(kotlin/Int, kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/EntertainmentStream.set|set(kotlin.Int;kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+    final fun setAll(kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/EntertainmentStream.setAll|setAll(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+}
+
+final suspend fun <#A: kotlin/Any?> (io.openhue.kmp/HueClient).io.openhue.kmp.entertainment/streamEntertainment(kotlin/String, kotlin/String?, kotlin/String, kotlin.coroutines/SuspendFunction1<io.openhue.kmp.entertainment/EntertainmentStream, #A>): #A // io.openhue.kmp.entertainment/streamEntertainment|streamEntertainment@io.openhue.kmp.HueClient(kotlin.String;kotlin.String?;kotlin.String;kotlin.coroutines.SuspendFunction1<io.openhue.kmp.entertainment.EntertainmentStream,0:0>){0§<kotlin.Any?>}[0]
+final suspend fun <#A: kotlin/Any?> (io.openhue.kmp/HueConnection).io.openhue.kmp.entertainment/streamEntertainment(kotlin/String, kotlin.coroutines/SuspendFunction1<io.openhue.kmp.entertainment/EntertainmentStream, #A>): #A // io.openhue.kmp.entertainment/streamEntertainment|streamEntertainment@io.openhue.kmp.HueConnection(kotlin.String;kotlin.coroutines.SuspendFunction1<io.openhue.kmp.entertainment.EntertainmentStream,0:0>){0§<kotlin.Any?>}[0]

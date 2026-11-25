@@ -1,0 +1,21 @@
+product: jvm/app
+
+apply:
+  - //common.module-template.yaml
+
+dependencies:
+  - ../openhue-mcp
+  - ../openhue-credentials
+  - $libs.ktor.server.core
+  - $libs.ktor.server.cio
+
+plugins:
+  detekt-plugin:
+    enabled: true
+    localJars:
+      - from: ../openhue
+        kind: jar
+      - from: ../openhue-credentials
+        kind: jar
+      - from: ../openhue-mcp
+        kind: jar

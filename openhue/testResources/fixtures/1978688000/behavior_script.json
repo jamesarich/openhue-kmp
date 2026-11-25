@@ -1,0 +1,275 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-000000000197",
+            "type": "behavior_script",
+            "description": "Automatically turn off your lights when you leave",
+            "configuration_schema": {
+                "$ref": "leaving_home_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {},
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-109",
+                "category": "automation"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000198",
+            "type": "behavior_script",
+            "description": "Contact Sensor script",
+            "configuration_schema": {
+                "$ref": "config.json#"
+            },
+            "trigger_schema": {},
+            "state_schema": {
+                "$ref": "state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-110",
+                "category": "accessory"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000199",
+            "type": "behavior_script",
+            "description": "Smoke alarm automation",
+            "configuration_schema": {
+                "$ref": "smoke_alarm_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "smoke_alarm_trigger.json#"
+            },
+            "state_schema": {
+                "$ref": "smoke_alarm_state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-111",
+                "category": "automation"
+            },
+            "supported_features": [],
+            "max_number_instances": 1
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000019a",
+            "type": "behavior_script",
+            "description": "Generic switches script",
+            "configuration_schema": {
+                "$ref": "config.json#"
+            },
+            "trigger_schema": {},
+            "state_schema": {
+                "$ref": "state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-112",
+                "category": "accessory"
+            },
+            "supported_features": [
+                "hue_tap_dial_switch",
+                "no_motion_scene"
+            ]
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000019b",
+            "type": "behavior_script",
+            "description": "Schedule turning on and off lights",
+            "configuration_schema": {
+                "$ref": "schedule_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {},
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-113",
+                "category": "automation"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000019c",
+            "type": "behavior_script",
+            "description": "State of lights in the entertainment group after streaming ends",
+            "configuration_schema": {
+                "$ref": "lights_state_after_streaming_config.json#"
+            },
+            "trigger_schema": {},
+            "state_schema": {},
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-114",
+                "category": "entertainment"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000019d",
+            "type": "behavior_script",
+            "description": "Get ready for nice sleep.",
+            "configuration_schema": {
+                "$ref": "goto_sleep_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {
+                "$ref": "goto_sleep_state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-115",
+                "category": "automation"
+            },
+            "supported_features": [
+                "style_sunset_gts"
+            ]
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000019e",
+            "type": "behavior_script",
+            "description": "Native GTS",
+            "configuration_schema": {
+                "$ref": "goto_sleep_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {
+                "$ref": "goto_sleep_state.json#"
+            },
+            "version": "1.0.0",
+            "metadata": {
+                "name": "name-116",
+                "category": "automation"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000019f",
+            "type": "behavior_script",
+            "description": "Motion sensor script",
+            "configuration_schema": {
+                "$ref": "motion_sensor_config.json#"
+            },
+            "trigger_schema": {},
+            "state_schema": {
+                "$ref": "motion_sensor_state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-117",
+                "category": "accessory"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a0",
+            "type": "behavior_script",
+            "description": "PM Automation",
+            "configuration_schema": {
+                "$ref": "pm_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "pm_trigger.json#"
+            },
+            "state_schema": {
+                "$ref": "pm_state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-118",
+                "category": "automation"
+            },
+            "supported_features": [],
+            "max_number_instances": 1
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a1",
+            "type": "behavior_script",
+            "description": "Countdown Timer",
+            "configuration_schema": {
+                "$ref": "timer_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {
+                "$ref": "timer_state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-119",
+                "category": "automation"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a2",
+            "type": "behavior_script",
+            "description": "Tap Switch script",
+            "configuration_schema": {
+                "$ref": "config.json#"
+            },
+            "trigger_schema": {},
+            "state_schema": {
+                "$ref": "state.json#"
+            },
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-120",
+                "category": "accessory"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a3",
+            "type": "behavior_script",
+            "description": "Automatically turn your lights to choosen light states, when you arrive at home.",
+            "configuration_schema": {
+                "$ref": "coming_home_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {},
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-121",
+                "category": "automation"
+            },
+            "supported_features": []
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a4",
+            "type": "behavior_script",
+            "description": "Get your body in the mood to wake up by fading on the lights in the morning.",
+            "configuration_schema": {
+                "$ref": "basic_wake_up_config.json#"
+            },
+            "trigger_schema": {
+                "$ref": "trigger.json#"
+            },
+            "state_schema": {},
+            "version": "0.0.1",
+            "metadata": {
+                "name": "name-122",
+                "category": "automation"
+            },
+            "supported_features": [
+                "style_sunrise",
+                "intensity"
+            ]
+        }
+    ]
+}

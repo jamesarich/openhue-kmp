@@ -1,0 +1,925 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-0000000001a5",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": false,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000ca",
+                            "rtype": "bridge_home"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-0000000001a6",
+                            "rtype": "recipe"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 21,
+                                "minute": 30
+                            },
+                            "type": "time"
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000ca",
+                            "rtype": "bridge_home"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000ca",
+                        "rtype": "bridge_home"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-123"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a7",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019d",
+            "enabled": false,
+            "configuration": {
+                "end_state": "turn_off",
+                "fade_out_duration": {
+                    "seconds": 900
+                },
+                "when": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "time_point": {
+                        "time": {
+                            "hour": 19,
+                            "minute": 30
+                        },
+                        "type": "time"
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [],
+            "status": "disabled",
+            "last_error": "",
+            "metadata": {
+                "name": "name-124"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a8",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-0000000000db",
+                            "rtype": "scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 6,
+                                "minute": 44
+                            },
+                            "type": "time"
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000db",
+                        "rtype": "scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-125"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001a9",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000cc",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-000000000139",
+                            "rtype": "scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "end_at": {
+                        "time_point": {
+                            "offset": {
+                                "minutes": 15
+                            },
+                            "type": "sunrise"
+                        },
+                        "transition": {
+                            "minutes": 15
+                        }
+                    },
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "offset": {
+                                "minutes": -15
+                            },
+                            "type": "sunset"
+                        },
+                        "transition": {
+                            "minutes": 15
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000cc",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000cc",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-000000000139",
+                        "rtype": "scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-126"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001aa",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-00000000012b",
+                            "rtype": "scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 20,
+                                "minute": 30
+                            },
+                            "type": "time"
+                        },
+                        "transition": {
+                            "minutes": 30
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-00000000012b",
+                        "rtype": "scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-127"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001ab",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": false,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-000000000135",
+                            "rtype": "scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 19,
+                                "minute": 30
+                            },
+                            "type": "time"
+                        },
+                        "transition": {
+                            "minutes": 15
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [],
+            "status": "disabled",
+            "last_error": "",
+            "metadata": {
+                "name": "name-128"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001ac",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019c",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "end_scene": {
+                    "rid": "00000000-0000-4000-8000-0000000000de",
+                    "rtype": "recipe"
+                },
+                "end_state": "scene",
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-000000000194",
+                            "rtype": "entertainment_configuration"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-000000000194",
+                        "rtype": "entertainment_configuration"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-129"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001ad",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-00000000015c",
+                            "rtype": "scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 19,
+                                "minute": 30
+                            },
+                            "type": "time"
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-00000000015c",
+                        "rtype": "scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-130"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001ae",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-0000000001a4",
+            "enabled": false,
+            "state": null,
+            "configuration": {
+                "end_brightness": 100.0,
+                "fade_in_duration": {
+                    "seconds": 1800
+                },
+                "style": "sunrise",
+                "when": {
+                    "recurrence_days": [
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "time_point": {
+                        "time": {
+                            "hour": 7,
+                            "minute": 41
+                        },
+                        "type": "time"
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "disabled",
+            "last_error": "",
+            "metadata": {
+                "name": "name-131"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001af",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000d8",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-00000000010c",
+                            "rtype": "scene"
+                        }
+                    },
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c4",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-0000000000ec",
+                            "rtype": "scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 20,
+                                "minute": 0
+                            },
+                            "type": "time"
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000d8",
+                            "rtype": "room"
+                        }
+                    },
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c4",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000d8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c4",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-00000000010c",
+                        "rtype": "scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000ec",
+                        "rtype": "scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-132"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001b0",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": false,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000ca",
+                            "rtype": "bridge_home"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-0000000001a6",
+                            "rtype": "recipe"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 0,
+                                "minute": 1
+                            },
+                            "type": "time"
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000ca",
+                            "rtype": "bridge_home"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000ca",
+                        "rtype": "bridge_home"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-133"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001b1",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-000000000180",
+                            "rtype": "smart_scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 7,
+                                "minute": 15
+                            },
+                            "type": "time"
+                        },
+                        "transition": {
+                            "minutes": 30
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-000000000180",
+                        "rtype": "smart_scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-87"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001b2",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-0000000001a4",
+            "enabled": true,
+            "state": null,
+            "configuration": {
+                "end_brightness": 100.0,
+                "fade_in_duration": {
+                    "seconds": 1800
+                },
+                "style": "sunrise",
+                "when": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "time_point": {
+                        "time": {
+                            "hour": 7,
+                            "minute": 15
+                        },
+                        "type": "time"
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000c8",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000c8",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-134"
+            }
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000001b3",
+            "type": "behavior_instance",
+            "script_id": "00000000-0000-4000-8000-00000000019b",
+            "enabled": true,
+            "configuration": {
+                "what": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000d6",
+                            "rtype": "room"
+                        },
+                        "recall": {
+                            "rid": "00000000-0000-4000-8000-00000000018a",
+                            "rtype": "smart_scene"
+                        }
+                    }
+                ],
+                "when_extended": {
+                    "recurrence_days": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ],
+                    "start_at": {
+                        "time_point": {
+                            "time": {
+                                "hour": 8,
+                                "minute": 20
+                            },
+                            "type": "time"
+                        },
+                        "transition": {
+                            "minutes": 5
+                        }
+                    }
+                },
+                "where": [
+                    {
+                        "group": {
+                            "rid": "00000000-0000-4000-8000-0000000000d6",
+                            "rtype": "room"
+                        }
+                    }
+                ]
+            },
+            "dependees": [
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-0000000000d6",
+                        "rtype": "room"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                },
+                {
+                    "target": {
+                        "rid": "00000000-0000-4000-8000-00000000018a",
+                        "rtype": "smart_scene"
+                    },
+                    "level": "critical",
+                    "type": "ResourceDependee"
+                }
+            ],
+            "status": "running",
+            "last_error": "",
+            "metadata": {
+                "name": "name-135"
+            }
+        }
+    ]
+}

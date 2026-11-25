@@ -1,0 +1,28 @@
+public final class io/openhue/kmp/entertainment/EntertainmentChannel {
+	public fun <init> (IDDD)V
+	public final fun component1 ()I
+	public final fun component2 ()D
+	public final fun component3 ()D
+	public final fun component4 ()D
+	public final fun copy (IDDD)Lio/openhue/kmp/entertainment/EntertainmentChannel;
+	public static synthetic fun copy$default (Lio/openhue/kmp/entertainment/EntertainmentChannel;IDDDILjava/lang/Object;)Lio/openhue/kmp/entertainment/EntertainmentChannel;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()I
+	public final fun getX ()D
+	public final fun getY ()D
+	public final fun getZ ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/openhue/kmp/entertainment/EntertainmentStream {
+	public final fun getChannels ()Ljava/util/List;
+	public final fun set (IDDD)V
+	public final fun setAll (DDD)V
+}
+
+public final class io/openhue/kmp/entertainment/StreamEntertainmentKt {
+	public static final fun streamEntertainment (Lio/openhue/kmp/HueClient;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static final fun streamEntertainment (Lio/openhue/kmp/HueConnection;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+

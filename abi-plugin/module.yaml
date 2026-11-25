@@ -1,0 +1,13 @@
+product: jvm/amper-plugin
+
+repositories:
+  - id: kotlin-bootstrap
+    url: https://packages.jetbrains.team/maven/p/kt/bootstrap
+
+dependencies:
+  - $libs.kotlin.abiTools.api
+  - $libs.kotlin.abiTools
+
+settings:
+  kotlin:
+    freeCompilerArgs: [-Xreturn-value-checker=full]

@@ -1,0 +1,27 @@
+public final class io/openhue/kmp/mcp/HueMcpOptions {
+	public fun <init> ()V
+	public fun <init> (Z)V
+	public synthetic fun <init> (ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun copy (Z)Lio/openhue/kmp/mcp/HueMcpOptions;
+	public static synthetic fun copy$default (Lio/openhue/kmp/mcp/HueMcpOptions;ZILjava/lang/Object;)Lio/openhue/kmp/mcp/HueMcpOptions;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAllowAdministration ()Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/openhue/kmp/mcp/HueMcpServerKt {
+	public static final fun hueMcpServer (Lio/openhue/kmp/HueClient;Lio/modelcontextprotocol/kotlin/sdk/types/Implementation;Lio/openhue/kmp/mcp/HueMcpOptions;)Lio/modelcontextprotocol/kotlin/sdk/server/Server;
+	public static synthetic fun hueMcpServer$default (Lio/openhue/kmp/HueClient;Lio/modelcontextprotocol/kotlin/sdk/types/Implementation;Lio/openhue/kmp/mcp/HueMcpOptions;ILjava/lang/Object;)Lio/modelcontextprotocol/kotlin/sdk/server/Server;
+	public static final fun publishHueEvents (Lio/modelcontextprotocol/kotlin/sdk/server/Server;Lio/openhue/kmp/HueClient;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/openhue/kmp/mcp/HueResources {
+	public static final field INSTANCE Lio/openhue/kmp/mcp/HueResources;
+	public static final field LIGHTS Ljava/lang/String;
+	public static final field LIGHT_TEMPLATE Ljava/lang/String;
+	public static final field ROOMS Ljava/lang/String;
+	public static final field SCENES Ljava/lang/String;
+}
+

@@ -1,0 +1,8 @@
+product: jvm/amper-plugin
+
+pluginInfo:
+  settingsClass: io.openhue.detekt.Settings
+
+settings:
+  kotlin:
+    freeCompilerArgs: [-Xreturn-value-checker=full]

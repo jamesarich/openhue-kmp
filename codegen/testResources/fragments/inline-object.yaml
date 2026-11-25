@@ -1,0 +1,14 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    LightGet:
+      type: object
+      properties:
+        dimming:
+          type: object
+          description: Dimming state
+          properties:
+            brightness: {type: number}
+            min_dim_level: {type: number}

@@ -1,0 +1,23 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    ResourceIdentifier:
+      type: object
+      properties:
+        rid:
+          type: string
+        rtype:
+          type: string
+    BehaviorInstanceGet:
+      type: object
+      properties:
+        owner:
+          $ref: '#/components/schemas/ResourceIdentifier'
+        dependees:
+          type: array
+          items:
+            $ref: '#/components/schemas/ResourceIdentifier'
+        target:
+          $ref: '#/components/schemas/ResourceIdentifier'

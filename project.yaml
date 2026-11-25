@@ -1,0 +1,20 @@
+modules:
+  - abi-plugin
+  - codegen
+  - codegen-plugin
+  - detekt-plugin
+  - docs-plugin
+  - openhue
+  - openhue-credentials
+  - openhue-entertainment
+  - openhue-mcp
+  - openhue-mcp-server
+  - openhue-testing
+  - samples/android
+  - samples/cli
+
+plugins:
+  - ./abi-plugin
+  - ./codegen-plugin
+  - ./detekt-plugin
+  - ./docs-plugin

@@ -1,0 +1,9 @@
+openhue-kmp
+Copyright 2026 the openhue-kmp contributors
+
+This product includes the OpenHue API specification (spec/openhue.yaml),
+from https://github.com/openhue/openhue-api, licensed under the Apache License 2.0.
+
+This product includes the Hue root CA certificates (root-bridge and Hue Root CA 01)
+as published in certs.go of https://github.com/openhue/openhue-go,
+licensed under the Apache License 2.0.

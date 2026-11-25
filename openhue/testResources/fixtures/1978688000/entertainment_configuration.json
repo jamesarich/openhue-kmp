@@ -1,0 +1,1069 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-000000000193",
+            "type": "entertainment_configuration",
+            "id_v1": "/groups/201",
+            "name": "name-106",
+            "status": "inactive",
+            "configuration_type": "monitor",
+            "metadata": {
+                "name": "name-106"
+            },
+            "stream_proxy": {
+                "mode": "auto",
+                "node": {
+                    "rtype": "entertainment",
+                    "rid": "00000000-0000-4000-8000-00000000003e"
+                }
+            },
+            "channels": [
+                {
+                    "channel_id": 0,
+                    "position": {
+                        "x": 0.36458,
+                        "y": 1.0,
+                        "z": -0.44731
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000005f"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 1,
+                    "position": {
+                        "x": -0.42508,
+                        "y": 1.0,
+                        "z": -0.54184
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000006e"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 2,
+                    "position": {
+                        "x": 0.21322,
+                        "y": -0.97574,
+                        "z": 0.45337
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000002d"
+                            },
+                            "index": 0
+                        }
+                    ]
+                }
+            ],
+            "locations": {
+                "service_locations": [
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000005f"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.36458,
+                                "y": 1.0,
+                                "z": -0.44731
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.36458,
+                            "y": 1.0,
+                            "z": -0.44731
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000006e"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.42508,
+                                "y": 1.0,
+                                "z": -0.54184
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -0.42508,
+                            "y": 1.0,
+                            "z": -0.54184
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000002d"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.21322,
+                                "y": -0.97574,
+                                "z": 0.45337
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.21322,
+                            "y": -0.97574,
+                            "z": 0.45337
+                        }
+                    }
+                ]
+            },
+            "light_services": [
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000005e"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000006d"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000002c"
+                }
+            ]
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000194",
+            "type": "entertainment_configuration",
+            "id_v1": "/groups/200",
+            "name": "name-105",
+            "status": "inactive",
+            "configuration_type": "music",
+            "metadata": {
+                "name": "name-105"
+            },
+            "stream_proxy": {
+                "mode": "auto",
+                "node": {
+                    "rtype": "entertainment",
+                    "rid": "00000000-0000-4000-8000-00000000003e"
+                }
+            },
+            "channels": [
+                {
+                    "channel_id": 0,
+                    "position": {
+                        "x": 0.59152,
+                        "y": 1.0,
+                        "z": 0.30325
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000010"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 1,
+                    "position": {
+                        "x": -0.15881,
+                        "y": -0.38093,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-0000000000ac"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 2,
+                    "position": {
+                        "x": -1.0,
+                        "y": 0.21592,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000021"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 3,
+                    "position": {
+                        "x": -1.0,
+                        "y": 0.5939,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000004"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 4,
+                    "position": {
+                        "x": -0.11235,
+                        "y": -0.42333,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000016"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 5,
+                    "position": {
+                        "x": 0.31801,
+                        "y": 1.0,
+                        "z": -0.57805
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000005f"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 6,
+                    "position": {
+                        "x": -0.6754,
+                        "y": 1.0,
+                        "z": -0.58182
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000006e"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 7,
+                    "position": {
+                        "x": -0.27404,
+                        "y": 1.0,
+                        "z": -1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000002d"
+                            },
+                            "index": 0
+                        }
+                    ]
+                }
+            ],
+            "locations": {
+                "service_locations": [
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000010"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.59152,
+                                "y": 1.0,
+                                "z": 0.30325
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.59152,
+                            "y": 1.0,
+                            "z": 0.30325
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-0000000000ac"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.15881,
+                                "y": -0.38093,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 0.6,
+                        "position": {
+                            "x": -0.15881,
+                            "y": -0.38093,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000021"
+                        },
+                        "positions": [
+                            {
+                                "x": -1.0,
+                                "y": 0.21592,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -1.0,
+                            "y": 0.21592,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000004"
+                        },
+                        "positions": [
+                            {
+                                "x": -1.0,
+                                "y": 0.5939,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -1.0,
+                            "y": 0.5939,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000016"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.11235,
+                                "y": -0.42333,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 0.6,
+                        "position": {
+                            "x": -0.11235,
+                            "y": -0.42333,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000005f"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.31801,
+                                "y": 1.0,
+                                "z": -0.57805
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.31801,
+                            "y": 1.0,
+                            "z": -0.57805
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000006e"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.6754,
+                                "y": 1.0,
+                                "z": -0.58182
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -0.6754,
+                            "y": 1.0,
+                            "z": -0.58182
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000002d"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.27404,
+                                "y": 1.0,
+                                "z": -1.0
+                            }
+                        ],
+                        "equalization_factor": 0.6,
+                        "position": {
+                            "x": -0.27404,
+                            "y": 1.0,
+                            "z": -1.0
+                        }
+                    }
+                ]
+            },
+            "light_services": [
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000000f"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-0000000000ab"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000020"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000003"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000015"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000005e"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000006d"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000002c"
+                }
+            ]
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000195",
+            "type": "entertainment_configuration",
+            "id_v1": "/groups/203",
+            "name": "name-107",
+            "status": "inactive",
+            "configuration_type": "screen",
+            "metadata": {
+                "name": "name-107"
+            },
+            "stream_proxy": {
+                "mode": "auto",
+                "node": {
+                    "rtype": "entertainment",
+                    "rid": "00000000-0000-4000-8000-00000000003e"
+                }
+            },
+            "channels": [
+                {
+                    "channel_id": 0,
+                    "position": {
+                        "x": -1.0,
+                        "y": 0.19754,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000021"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 1,
+                    "position": {
+                        "x": -1.0,
+                        "y": 0.77487,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000004"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 2,
+                    "position": {
+                        "x": 1.0,
+                        "y": 1.0,
+                        "z": 0.22325
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000010"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 3,
+                    "position": {
+                        "x": 0.57082,
+                        "y": 1.0,
+                        "z": -0.11766
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000005f"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 4,
+                    "position": {
+                        "x": -0.6574,
+                        "y": 1.0,
+                        "z": -0.22976
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000006e"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 5,
+                    "position": {
+                        "x": -0.1849,
+                        "y": 1.0,
+                        "z": -1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-00000000002d"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 6,
+                    "position": {
+                        "x": 0.01924,
+                        "y": -0.57815,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000016"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 7,
+                    "position": {
+                        "x": -0.0548,
+                        "y": -0.54448,
+                        "z": 1.0
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-0000000000ac"
+                            },
+                            "index": 0
+                        }
+                    ]
+                }
+            ],
+            "locations": {
+                "service_locations": [
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000021"
+                        },
+                        "positions": [
+                            {
+                                "x": -1.0,
+                                "y": 0.19754,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -1.0,
+                            "y": 0.19754,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000004"
+                        },
+                        "positions": [
+                            {
+                                "x": -1.0,
+                                "y": 0.77487,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -1.0,
+                            "y": 0.77487,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000010"
+                        },
+                        "positions": [
+                            {
+                                "x": 1.0,
+                                "y": 1.0,
+                                "z": 0.22325
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 1.0,
+                            "y": 1.0,
+                            "z": 0.22325
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000005f"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.57082,
+                                "y": 1.0,
+                                "z": -0.11766
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.57082,
+                            "y": 1.0,
+                            "z": -0.11766
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000006e"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.6574,
+                                "y": 1.0,
+                                "z": -0.22976
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -0.6574,
+                            "y": 1.0,
+                            "z": -0.22976
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-00000000002d"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.1849,
+                                "y": 1.0,
+                                "z": -1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -0.1849,
+                            "y": 1.0,
+                            "z": -1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000016"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.01924,
+                                "y": -0.57815,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.01924,
+                            "y": -0.57815,
+                            "z": 1.0
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-0000000000ac"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.0548,
+                                "y": -0.54448,
+                                "z": 1.0
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -0.0548,
+                            "y": -0.54448,
+                            "z": 1.0
+                        }
+                    }
+                ]
+            },
+            "light_services": [
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000020"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000003"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000000f"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000005e"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000006d"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000002c"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000015"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-0000000000ab"
+                }
+            ]
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000196",
+            "type": "entertainment_configuration",
+            "id_v1": "/groups/202",
+            "name": "name-108",
+            "status": "inactive",
+            "configuration_type": "music",
+            "metadata": {
+                "name": "name-108"
+            },
+            "stream_proxy": {
+                "mode": "auto",
+                "node": {
+                    "rtype": "entertainment",
+                    "rid": "00000000-0000-4000-8000-00000000003e"
+                }
+            },
+            "channels": [
+                {
+                    "channel_id": 0,
+                    "position": {
+                        "x": 0.70946,
+                        "y": 0.99096,
+                        "z": -0.9731
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000053"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 1,
+                    "position": {
+                        "x": 0.73501,
+                        "y": 0.98333,
+                        "z": -0.29855
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000033"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 2,
+                    "position": {
+                        "x": 0.69493,
+                        "y": 1.0,
+                        "z": 0.42498
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000080"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 3,
+                    "position": {
+                        "x": 0.89999,
+                        "y": -0.89999,
+                        "z": 0.2377
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000027"
+                            },
+                            "index": 0
+                        }
+                    ]
+                },
+                {
+                    "channel_id": 4,
+                    "position": {
+                        "x": -0.58546,
+                        "y": -0.68581,
+                        "z": 0.12161
+                    },
+                    "members": [
+                        {
+                            "service": {
+                                "rtype": "entertainment",
+                                "rid": "00000000-0000-4000-8000-000000000047"
+                            },
+                            "index": 0
+                        }
+                    ]
+                }
+            ],
+            "locations": {
+                "service_locations": [
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000053"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.70946,
+                                "y": 0.99096,
+                                "z": -0.9731
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.70946,
+                            "y": 0.99096,
+                            "z": -0.9731
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000033"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.73501,
+                                "y": 0.98333,
+                                "z": -0.29855
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.73501,
+                            "y": 0.98333,
+                            "z": -0.29855
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000080"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.69493,
+                                "y": 1.0,
+                                "z": 0.42498
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.69493,
+                            "y": 1.0,
+                            "z": 0.42498
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000027"
+                        },
+                        "positions": [
+                            {
+                                "x": 0.89999,
+                                "y": -0.89999,
+                                "z": 0.2377
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": 0.89999,
+                            "y": -0.89999,
+                            "z": 0.2377
+                        }
+                    },
+                    {
+                        "service": {
+                            "rtype": "entertainment",
+                            "rid": "00000000-0000-4000-8000-000000000047"
+                        },
+                        "positions": [
+                            {
+                                "x": -0.58546,
+                                "y": -0.68581,
+                                "z": 0.12161
+                            }
+                        ],
+                        "equalization_factor": 1.0,
+                        "position": {
+                            "x": -0.58546,
+                            "y": -0.68581,
+                            "z": 0.12161
+                        }
+                    }
+                ]
+            },
+            "light_services": [
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000052"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000032"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-00000000007f"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000026"
+                },
+                {
+                    "rtype": "light",
+                    "rid": "00000000-0000-4000-8000-000000000046"
+                }
+            ]
+        }
+    ]
+}
