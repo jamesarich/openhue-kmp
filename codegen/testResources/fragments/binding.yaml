@@ -1,0 +1,62 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths:
+  /clip/v2/resource:
+    get:
+      responses:
+        '200':
+          description: all resources
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ResourceGet'
+  /clip/v2/resource/light:
+    get:
+      responses:
+        '200':
+          description: lights
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/LightGet'
+components:
+  schemas:
+    ApiResponse:
+      type: object
+      required: [errors, data]
+      properties:
+        errors:
+          type: array
+          items: {type: object}
+        data:
+          type: array
+          items: {type: object}
+    Resource:
+      type: object
+      required: [type, id]
+      properties:
+        type: {type: string}
+        id: {type: string}
+    ResourceGet:
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/Resource'
+    LightGet:
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/Resource'
+        - type: object
+          properties:
+            service_id: {type: integer}

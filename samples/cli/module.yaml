@@ -1,0 +1,20 @@
+product: jvm/app
+
+apply:
+  - //common.module-template.yaml
+
+dependencies:
+  - ../../openhue
+  - ../../openhue-credentials
+  - ../../openhue-entertainment
+
+plugins:
+  detekt-plugin:
+    enabled: true
+    localJars:
+      - from: ../../openhue
+        kind: jar
+      - from: ../../openhue-credentials
+        kind: jar
+      - from: ../../openhue-entertainment
+        kind: jar

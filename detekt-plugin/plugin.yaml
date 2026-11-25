@@ -1,0 +1,25 @@
+tasks:
+  analyze:
+    action: !io.openhue.detekt.detekt
+      inputs:
+        sources: ${module.kotlinJavaSources}
+        moduleClasspath: ${module.compileClasspath}
+        localJars: ${pluginSettings.localJars}
+        detektClasspath:
+          - $libs.detekt.cli
+        configFile: ${project.rootDir}/${pluginSettings.configPath}
+      baselineFile: ${project.rootDir}/${pluginSettings.baselineDir}/baseline-${module.name}.xml
+      reportDir: ${taskOutputDir}
+
+  updateBaseline:
+    action: !io.openhue.detekt.updateDetektBaseline
+      inputs: ${tasks.analyze.action.inputs}
+      baselineFile: ${tasks.analyze.action.baselineFile}
+
+checks:
+  - name: detekt
+    performedBy: analyze
+
+commands:
+  - name: updateDetektBaseline
+    performedBy: updateBaseline

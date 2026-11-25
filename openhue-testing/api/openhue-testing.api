@@ -1,0 +1,24 @@
+public final class io/openhue/kmp/testing/CredentialStoreContractKt {
+	public static final fun verifyCredentialStoreContract (Lio/openhue/kmp/HueCredentialStore;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/openhue/kmp/testing/FakeHueBridge {
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun client ()Lio/openhue/kmp/HueClient;
+	public final fun emit (Lkotlinx/serialization/json/JsonObject;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun endStream (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun getApplicationId ()Ljava/lang/String;
+	public final fun getBridgeId ()Ljava/lang/String;
+	public final fun getClientKey ()Ljava/lang/String;
+	public final fun getDiscovered ()Lio/openhue/kmp/discovery/DiscoveredBridge;
+	public final fun getEngine ()Lio/ktor/client/engine/HttpClientEngine;
+	public final fun getHost ()Ljava/lang/String;
+	public final fun getRequests ()Ljava/util/List;
+	public final fun pressLinkButton ()V
+	public final fun put (Lkotlinx/serialization/json/JsonObject;)V
+	public final fun resource (Ljava/lang/String;)Lkotlinx/serialization/json/JsonObject;
+	public final fun revokeKeys ()V
+}
+

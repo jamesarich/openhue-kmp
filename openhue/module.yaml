@@ -1,0 +1,99 @@
+product:
+  type: kmp/lib
+  platforms: [jvm, android, iosArm64, iosSimulatorArm64, macosArm64]
+
+description: Kotlin Multiplatform client for the Philips Hue bridge CLIP v2 API.
+
+apply:
+  - //common.module-template.yaml
+  - //publishing.module-template.yaml
+
+aliases:
+  - jvmAndAndroid: [jvm, android]
+
+dependencies:
+  - $libs.kotlinx.coroutines.core: exported
+  - $libs.ktor.client.core: exported
+  - $libs.ktor.client.contentNegotiation
+  - $libs.ktor.serialization.kotlinx.json
+  - $libs.kotlinx.serialization.json: exported
+
+dependencies@jvmAndAndroid:
+  - $libs.ktor.client.okhttp
+  - $libs.okhttp
+
+dependencies@jvm:
+  - $libs.jmdns
+
+dependencies@apple:
+  - $libs.ktor.client.darwin
+
+test-dependencies:
+  - ../openhue-testing
+  - $libs.ktor.client.mock
+  - $libs.kotlinx.coroutines.test
+
+test-dependencies@jvm:
+  - $libs.okhttp.tls
+  - $libs.okhttp.mockwebserver3
+
+settings:
+  kotlin:
+    explicitApi: strict
+    optIns: [kotlinx.serialization.ExperimentalSerializationApi]
+    serialization:
+      enabled: true
+  android:
+    namespace: io.openhue.kmp
+    minSdk: 26
+  publishing:
+    artifactId: openhue-kmp
+    pom:
+      name: openhue-kmp
+
+# -Werror on leaf platforms only: shared-fragment metadata compilation gets a CLI warning
+# ('-no-endorsed-libs' was removed in Kotlin 2.4.20) that -Werror would turn fatal.
+settings@jvm:
+  kotlin:
+    allWarningsAsErrors: true
+settings@android:
+  kotlin:
+    allWarningsAsErrors: true
+settings@iosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+settings@iosSimulatorArm64:
+  kotlin:
+    allWarningsAsErrors: true
+settings@macosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+
+plugins:
+  abi-plugin: enabled
+  codegen-plugin: enabled
+  detekt-plugin: enabled
+  docs-plugin:
+    enabled: true
+    moduleDocs: Module.md
+    repositoryUrl: https://github.com/openhue/openhue-kmp
+    sourceSets:
+      - name: common
+        platform: jvm
+        directory: src
+      - name: jvmAndAndroid
+        platform: jvm
+        directory: src@jvmAndAndroid
+        dependsOn: [common]
+      - name: jvm
+        platform: jvm
+        directory: src@jvm
+        dependsOn: [jvmAndAndroid]
+      - name: android
+        platform: jvm
+        directory: src@android
+        dependsOn: [jvmAndAndroid]
+      - name: apple
+        platform: native
+        directory: src@apple
+        dependsOn: [common]

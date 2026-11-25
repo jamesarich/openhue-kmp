@@ -1,0 +1,37 @@
+tasks:
+  regenerate:
+    action: !io.openhue.codegen.plugin.regenerate
+      spec: ${module.rootDir}/${pluginSettings.specPath}
+      overrides: ${module.rootDir}/${pluginSettings.overridesPath}
+      committedDir: ${module.rootDir}/${pluginSettings.committedDir}
+      modelPackage: ${pluginSettings.modelPackage}
+      apiPackage: ${pluginSettings.apiPackage}
+
+  verifyGenerated:
+    action: !io.openhue.codegen.plugin.verifyGenerated
+      spec: ${module.rootDir}/${pluginSettings.specPath}
+      overrides: ${module.rootDir}/${pluginSettings.overridesPath}
+      committedDir: ${module.rootDir}/${pluginSettings.committedDir}
+      modelPackage: ${pluginSettings.modelPackage}
+      apiPackage: ${pluginSettings.apiPackage}
+      scratchDir: ${taskOutputDir}
+
+  embedTestData:
+    action: !io.openhue.codegen.plugin.embedTestData
+      testDataDir: ${module.rootDir}/testResources
+      outDir: ${taskOutputDir}
+
+checks:
+  - name: generatedSources
+    performedBy: verifyGenerated
+
+commands:
+  - regenerate
+
+generated:
+  sources:
+    - language: kotlin
+      directory: ${tasks.embedTestData.action.outDir}
+      fragment:
+        isTest: true
+        modifier: ""

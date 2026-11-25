@@ -1,0 +1,42 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    Resource:
+      type: object
+      required: [type, id]
+      properties:
+        type: {type: string}
+        id: {type: string}
+        id_v1: {type: string}
+    ResourceIdentifier:
+      type: object
+      required: [rid, rtype]
+      properties:
+        rid: {type: string}
+        rtype: {type: string, enum: [device, light]}
+    ResourceOwned:
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/Resource'
+        - type: object
+          required: [owner]
+          properties:
+            owner:
+              $ref: '#/components/schemas/ResourceIdentifier'
+    'On':
+      type: object
+      required: ['on']
+      properties:
+        'on': {type: boolean}
+    LightGet:
+      type: object
+      allOf:
+        - $ref: '#/components/schemas/ResourceOwned'
+        - type: object
+          required: ['on']
+          properties:
+            'on':
+              $ref: '#/components/schemas/On'
+            service_id: {type: integer}

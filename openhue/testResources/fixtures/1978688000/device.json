@@ -1,0 +1,1306 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "id_v1": "/lights/23",
+            "product_data": {
+                "model_id": "LCB002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color downlight",
+                "product_archetype": "flood_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-1",
+                "archetype": "flood_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000002",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000003",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000004",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000005",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000006",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000007",
+            "id_v1": "/lights/43",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-2",
+                "archetype": "table_shade"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000008",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000009",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000000a",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000000b",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000000c",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000000d",
+            "id_v1": "/lights/10",
+            "product_data": {
+                "model_id": "LCA003",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-3",
+                "archetype": "flexible_lamp"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000000e",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000000f",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000010",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000011",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000012",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000013",
+            "id_v1": "/lights/9",
+            "product_data": {
+                "model_id": "LCA002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-112"
+            },
+            "metadata": {
+                "name": "name-4",
+                "archetype": "ceiling_round"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000014",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000015",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000016",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000017",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000018",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000019",
+            "id_v1": "/sensors/2",
+            "product_data": {
+                "model_id": "ROM001",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue Smart button",
+                "product_archetype": "unknown_archetype",
+                "certified": true,
+                "software_version": "2.77.39",
+                "hardware_platform_type": "100b-116"
+            },
+            "metadata": {
+                "name": "name-5",
+                "archetype": "unknown_archetype"
+            },
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000001a",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000001b",
+                    "rtype": "button"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000001c",
+                    "rtype": "device_power"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000001d",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000001e",
+            "id_v1": "/lights/22",
+            "product_data": {
+                "model_id": "LCB002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color downlight",
+                "product_archetype": "flood_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-6",
+                "archetype": "flood_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000001f",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000020",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000021",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000022",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000023",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000024",
+            "id_v1": "/lights/8",
+            "product_data": {
+                "model_id": "LCA002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-112"
+            },
+            "metadata": {
+                "name": "name-7",
+                "archetype": "floor_shade"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000025",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000026",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000027",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000028",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000029",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000002a",
+            "id_v1": "/lights/12",
+            "product_data": {
+                "model_id": "LST002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue lightstrip plus",
+                "product_archetype": "hue_lightstrip",
+                "certified": true,
+                "software_version": "1.116.12",
+                "hardware_platform_type": "100b-10f"
+            },
+            "metadata": {
+                "name": "name-8",
+                "archetype": "hue_lightstrip"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000002b",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000002c",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000002d",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000002e",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000002f",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000030",
+            "id_v1": "/lights/21",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-9",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000031",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000032",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000033",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000034",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000035",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000036",
+            "id_v1": "/lights/35",
+            "product_data": {
+                "model_id": "LWA019",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue white lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-10",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000037",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000038",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000039",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000003a",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000003b",
+            "product_data": {
+                "model_id": "BSB002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue Bridge",
+                "product_archetype": "bridge_v2",
+                "certified": true,
+                "software_version": "6.5.1978688000"
+            },
+            "metadata": {
+                "name": "name-11",
+                "archetype": "bridge_v2"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000003c",
+                    "rtype": "bridge"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000003d",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000003e",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000003f",
+                    "rtype": "zigbee_device_discovery"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000040",
+            "id_v1": "/lights/34",
+            "product_data": {
+                "model_id": "LOM004",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue smart plug",
+                "product_archetype": "plug",
+                "certified": true,
+                "software_version": "1.122.8",
+                "hardware_platform_type": "100b-115"
+            },
+            "metadata": {
+                "name": "name-12",
+                "archetype": "plug"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000041",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000042",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000043",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000044",
+            "id_v1": "/lights/24",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-13",
+                "archetype": "floor_shade"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000045",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000046",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000047",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000048",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000049",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000004a",
+            "id_v1": "/lights/13",
+            "product_data": {
+                "model_id": "1743530V7",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue outdoor wall",
+                "product_archetype": "wall_lantern",
+                "certified": true,
+                "software_version": "1.163.2",
+                "hardware_platform_type": "100b-11d"
+            },
+            "metadata": {
+                "name": "name-14",
+                "archetype": "wall_lantern"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000004b",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000004c",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000004d",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000004e",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000004f",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000050",
+            "id_v1": "/lights/18",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-15",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000051",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000052",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000053",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000054",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000055",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000056",
+            "id_v1": "/lights/38",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-16",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000057",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000058",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000059",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000005a",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000005b",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000005c",
+            "id_v1": "/lights/5",
+            "product_data": {
+                "model_id": "LCT014",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.116.12",
+                "hardware_platform_type": "100b-10c"
+            },
+            "metadata": {
+                "name": "name-17",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000005d",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000005e",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000005f",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000060",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000061",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000062",
+            "id_v1": "/lights/27",
+            "product_data": {
+                "model_id": "LOM004",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue smart plug",
+                "product_archetype": "plug",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-115"
+            },
+            "metadata": {
+                "name": "name-18",
+                "archetype": "plug"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000063",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000064",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000065",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000066",
+            "id_v1": "/lights/36",
+            "product_data": {
+                "model_id": "LWA019",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue white lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-19",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000067",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000068",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000069",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000006a",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000006b",
+            "id_v1": "/lights/6",
+            "product_data": {
+                "model_id": "LCT014",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.116.12",
+                "hardware_platform_type": "100b-10c"
+            },
+            "metadata": {
+                "name": "name-20",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000006c",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000006d",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000006e",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000006f",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000070",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000071",
+            "id_v1": "/lights/30",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-21",
+                "archetype": "wall_lantern"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000072",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000073",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000074",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000075",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000076",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000077",
+            "id_v1": "/lights/37",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-22",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000078",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000079",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000007a",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000007b",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000007c",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000007d",
+            "id_v1": "/lights/19",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-23",
+                "archetype": "sultan_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000007e",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000007f",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000080",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000081",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000082",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000083",
+            "id_v1": "/lights/15",
+            "product_data": {
+                "model_id": "LOM004",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue smart plug",
+                "product_archetype": "plug",
+                "certified": true,
+                "software_version": "1.122.8",
+                "hardware_platform_type": "100b-115"
+            },
+            "metadata": {
+                "name": "name-24",
+                "archetype": "plug"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000084",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000085",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000086",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000087",
+            "id_v1": "/lights/44",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-25",
+                "archetype": "table_shade"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000088",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000089",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000008a",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000008b",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000008c",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000008d",
+            "id_v1": "/lights/40",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-26",
+                "archetype": "ceiling_round"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000008e",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000008f",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000090",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000091",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000092",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000093",
+            "id_v1": "/lights/45",
+            "product_data": {
+                "model_id": "LWV002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue filament bulb",
+                "product_archetype": "vintage_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-112"
+            },
+            "metadata": {
+                "name": "name-27",
+                "archetype": "flexible_lamp"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000094",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000095",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000096",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-000000000097",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000098",
+            "id_v1": "/lights/41",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-28",
+                "archetype": "ceiling_round"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-000000000099",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000009a",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000009b",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000009c",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-00000000009d",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000009e",
+            "id_v1": "/lights/31",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-29",
+                "archetype": "wall_lantern"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-00000000009f",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a0",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a1",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a2",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a3",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a4",
+            "id_v1": "/lights/42",
+            "product_data": {
+                "model_id": "LWV002",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue filament bulb",
+                "product_archetype": "vintage_bulb",
+                "certified": true,
+                "software_version": "1.122.2"
+            },
+            "metadata": {
+                "name": "name-30",
+                "archetype": "vintage_bulb"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a5",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a6",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a7",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000a8",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a9",
+            "id_v1": "/lights/26",
+            "product_data": {
+                "model_id": "LCA005",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-31",
+                "archetype": "ceiling_round"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000aa",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000ab",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000ac",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000ad",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000ae",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000af",
+            "id_v1": "/lights/39",
+            "product_data": {
+                "model_id": "LCX015",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Festavia string lights",
+                "product_archetype": "string_light",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-123"
+            },
+            "metadata": {
+                "name": "name-32",
+                "archetype": "string_light"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b0",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b1",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b2",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b3",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b4",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b5",
+            "id_v1": "/lights/11",
+            "product_data": {
+                "model_id": "LCA003",
+                "manufacturer_name": "Signify Netherlands B.V.",
+                "product_name": "Hue color lamp",
+                "product_archetype": "sultan_bulb",
+                "certified": true,
+                "software_version": "1.163.1",
+                "hardware_platform_type": "100b-114"
+            },
+            "metadata": {
+                "name": "name-33",
+                "archetype": "pendant_spot"
+            },
+            "identify": {},
+            "services": [
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b6",
+                    "rtype": "zigbee_connectivity"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b7",
+                    "rtype": "light"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b8",
+                    "rtype": "entertainment"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000b9",
+                    "rtype": "motion_area_candidate"
+                },
+                {
+                    "rid": "00000000-0000-4000-8000-0000000000ba",
+                    "rtype": "device_software_update"
+                }
+            ],
+            "type": "device"
+        }
+    ]
+}

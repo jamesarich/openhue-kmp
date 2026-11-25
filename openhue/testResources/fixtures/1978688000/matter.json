@@ -1,0 +1,12 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "has_qr_code": false,
+            "id": "00000000-0000-4000-8000-000000000191",
+            "max_fabrics": 16,
+            "software_version_string": "1.4.2",
+            "type": "matter"
+        }
+    ]
+}

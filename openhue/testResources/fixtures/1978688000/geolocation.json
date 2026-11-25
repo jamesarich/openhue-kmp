@@ -1,0 +1,14 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-0000000001b5",
+            "type": "geolocation",
+            "is_configured": true,
+            "sun_today": {
+                "sunset_time": "18:00:00",
+                "day_type": "normal_day"
+            }
+        }
+    ]
+}

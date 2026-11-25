@@ -1,0 +1,98 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths:
+  /api:
+    post:
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                devicetype: {type: string}
+      responses:
+        '200':
+          description: pairing
+  /clip/v2/resource/light:
+    get:
+      responses:
+        '200':
+          description: lights
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/LightGet'
+  /clip/v2/resource/light/{lightId}:
+    get:
+      parameters:
+        - {name: lightId, in: path, required: true, schema: {type: string}}
+      responses:
+        '200':
+          description: one light
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/LightGet'
+    put:
+      parameters:
+        - {name: lightId, in: path, required: true, schema: {type: string}}
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/LightPut'
+      responses:
+        '200':
+          description: written
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/ResourceIdentifier'
+  /eventstream/clip/v2:
+    get:
+      responses:
+        '200':
+          description: events
+components:
+  schemas:
+    ApiResponse:
+      type: object
+      properties:
+        data:
+          type: array
+          items: {type: object}
+    ResourceIdentifier:
+      type: object
+      required: [rid, rtype]
+      properties:
+        rid: {type: string}
+        rtype: {type: string}
+    LightGet:
+      type: object
+      properties:
+        id: {type: string}
+    LightPut:
+      type: object
+      properties:
+        type: {type: string}

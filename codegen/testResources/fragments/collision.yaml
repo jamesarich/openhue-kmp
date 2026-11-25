@@ -1,0 +1,18 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    LightGet:
+      type: object
+      properties:
+        dynamics:
+          type: object
+          properties:
+            speed: {type: number}
+            speed_valid: {type: boolean}
+    LightDynamics:
+      type: object
+      properties:
+        duration: {type: integer}
+        speed: {type: number}

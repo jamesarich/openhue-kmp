@@ -1,0 +1,58 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:best-practices", "schedule:daily"],
+  "enabledManagers": ["gradle", "github-actions", "custom.regex"],
+  "semanticCommits": "enabled",
+  "ignoreUnstable": false,
+  "respectLatest": false,
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Kotlin version in the shared module template",
+      "managerFilePatterns": ["/(^|/)common\\.module-template\\.yaml$/"],
+      "matchStrings": ["\\n {2}kotlin:\\n(?: {4,}.*\\n)*? {4}version: *(?<currentValue>[^\\s]+)"],
+      "depNameTemplate": "org.jetbrains.kotlin:kotlin-stdlib",
+      "datasourceTemplate": "maven"
+    },
+    {
+      "customType": "regex",
+      "description": "kotlinx.serialization version in the shared module template",
+      "managerFilePatterns": ["/(^|/)common\\.module-template\\.yaml$/"],
+      "matchStrings": ["\\n {4}serialization:\\n(?: {6,}.*\\n)*? {6}version: *(?<currentValue>[^\\s]+)"],
+      "depNameTemplate": "org.jetbrains.kotlinx:kotlinx-serialization-json",
+      "datasourceTemplate": "maven"
+    },
+    {
+      "customType": "regex",
+      "description": "Qodana image used by scripts/format.sh",
+      "managerFilePatterns": ["/(^|/)scripts/format\\.sh$/"],
+      "matchStrings": ["(?<depName>jetbrains/qodana-jvm-community):(?<currentValue>[0-9][\\w.-]*)"],
+      "datasourceTemplate": "docker"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Ktor pre-releases are published to the Ktor EAP repository",
+      "matchPackageNames": ["io.ktor:**"],
+      "registryUrls": ["https://repo.maven.apache.org/maven2", "https://redirector.kotlinlang.org/maven/ktor-eap"]
+    },
+    {
+      "matchPackageNames": ["io.ktor:**"],
+      "groupName": "ktor"
+    },
+    {
+      "matchPackageNames": ["org.jetbrains.kotlinx:**"],
+      "groupName": "kotlinx"
+    },
+    {
+      "description": "kotlinx-html and freemarker follow the versions Dokka itself declares.",
+      "matchPackageNames": ["org.jetbrains.dokka:**", "org.jetbrains.kotlinx:kotlinx-html-jvm", "org.freemarker:freemarker"],
+      "groupName": "dokka"
+    },
+    {
+      "matchPackageNames": ["org.jetbrains.kotlin:**"],
+      "groupName": "kotlin",
+      "registryUrls": ["https://repo.maven.apache.org/maven2", "https://packages.jetbrains.team/maven/p/kt/bootstrap"]
+    }
+  ]
+}

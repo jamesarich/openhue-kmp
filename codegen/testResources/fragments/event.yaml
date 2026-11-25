@@ -1,0 +1,27 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    Resource:
+      type: object
+      required: [type, id]
+      properties:
+        type: {type: string}
+        id: {type: string}
+    Event:
+      type: object
+      required: [id, creationtime, data, type]
+      properties:
+        id: {type: string}
+        type:
+          type: string
+          enum: [add, delete, error, update]
+        creationtime: {type: string, format: date-time}
+        data:
+          type: array
+          items:
+            allOf:
+              - $ref: '#/components/schemas/Resource'
+              - type: object
+                additionalProperties: true

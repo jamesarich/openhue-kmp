@@ -1,0 +1,11 @@
+product: jvm/amper-plugin
+
+dependencies:
+  - ../codegen
+
+pluginInfo:
+  settingsClass: io.openhue.codegen.plugin.Settings
+
+settings:
+  kotlin:
+    freeCompilerArgs: [-Xreturn-value-checker=full]

@@ -1,0 +1,52 @@
+product:
+  type: kmp/lib
+  # The MCP Kotlin SDK's server publishes no iOS targets.
+  platforms: [jvm, android, macosArm64]
+
+description: An MCP server that exposes a Philips Hue bridge to AI assistants, built on openhue-kmp and the MCP Kotlin SDK.
+
+apply:
+  - //common.module-template.yaml
+  - //publishing.module-template.yaml
+
+dependencies:
+  - ../openhue: exported
+  - $libs.mcp.server: exported
+
+test-dependencies:
+  - ../openhue-testing
+  - $libs.mcp.client
+  - $libs.mcp.testing
+  - $libs.kotlinx.coroutines.test
+
+settings:
+  kotlin:
+    explicitApi: strict
+    serialization:
+      enabled: true
+  android:
+    namespace: io.openhue.kmp.mcp
+    minSdk: 26
+  publishing:
+    artifactId: openhue-kmp-mcp
+    pom:
+      name: openhue-kmp-mcp
+
+# -Werror on leaf platforms only (see openhue/module.yaml).
+settings@jvm:
+  kotlin:
+    allWarningsAsErrors: true
+settings@android:
+  kotlin:
+    allWarningsAsErrors: true
+settings@macosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+
+plugins:
+  abi-plugin: enabled
+  detekt-plugin:
+    enabled: true
+    localJars:
+      - from: ../openhue
+        kind: jar

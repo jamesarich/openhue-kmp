@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    LightGet:
+      type: object
+      properties:
+        mode:
+          type: string
+          enum: [normal, streaming]

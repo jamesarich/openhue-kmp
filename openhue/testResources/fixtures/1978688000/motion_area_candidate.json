@@ -1,0 +1,397 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-000000000034",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000030",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000009c",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000098",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000039",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000036",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b9",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b5",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000005a",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000056",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000060",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000005c",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000002e",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000002a",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000054",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000050",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000081",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000007d",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a2",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000009e",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b3",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000af",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000091",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000008d",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000048",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000044",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000ad",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000a9",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000022",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000001e",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000096",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000093",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000069",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000066",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000007b",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000077",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000028",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000024",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000005",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000001",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000017",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000013",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000004e",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000004a",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000000b",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000007",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000008b",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000087",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000006f",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000006b",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000075",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000071",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000011",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000000d",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a7",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000a4",
+                "rtype": "device"
+            },
+            "capabilities": [
+                "sensor",
+                "collector",
+                "sync"
+            ],
+            "characteristics": [],
+            "type": "motion_area_candidate"
+        }
+    ]
+}

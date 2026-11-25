@@ -1,0 +1,24 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    Brightness:
+      type: number
+      minimum: 0
+      maximum: 100
+    Mirek:
+      type: integer
+      minimum: 153
+      maximum: 500
+    Dimming:
+      type: object
+      required: [brightness]
+      properties:
+        brightness:
+          $ref: '#/components/schemas/Brightness'
+    ColorTemperature:
+      type: object
+      properties:
+        mirek:
+          $ref: '#/components/schemas/Mirek'

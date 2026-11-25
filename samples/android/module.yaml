@@ -1,0 +1,14 @@
+product: android/app
+
+apply:
+  - //common.module-template.yaml
+
+dependencies:
+  - ../../openhue
+  - ../../openhue-credentials
+
+settings:
+  android:
+    applicationId: io.openhue.kmp.sample
+    namespace: io.openhue.kmp.sample
+    minSdk: 26

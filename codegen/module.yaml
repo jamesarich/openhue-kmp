@@ -1,0 +1,11 @@
+product: jvm/lib
+
+apply:
+  - //common.module-template.yaml
+
+dependencies:
+  - $libs.kotlinpoet
+  - $libs.swagger.parser
+
+plugins:
+  detekt-plugin: enabled

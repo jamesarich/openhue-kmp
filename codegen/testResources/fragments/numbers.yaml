@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info: {title: fragment, version: '1'}
+paths: {}
+components:
+  schemas:
+    Numbers:
+      type: object
+      properties:
+        speed: {type: number, minimum: 0, maximum: 1}
+        duration: {type: integer}
+        timestamp: {type: integer, format: int64}

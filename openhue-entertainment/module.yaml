@@ -1,0 +1,63 @@
+product:
+  type: kmp/lib
+  platforms: [jvm, android, iosArm64, iosSimulatorArm64, macosArm64]
+
+description: Philips Hue Entertainment API streaming for openhue-kmp - a DTLS 1.2 PSK client and HueStream v2 frames.
+
+apply:
+  - //common.module-template.yaml
+  - //publishing.module-template.yaml
+
+aliases:
+  - jvmAndAndroid: [jvm, android]
+
+dependencies:
+  - ../openhue: exported
+  - $libs.cryptography.core
+  - $libs.cryptography.provider.optimal
+
+test-dependencies:
+  - ../openhue-testing
+  - $libs.kotlinx.coroutines.test
+
+# An independent DTLS server to interoperate with.
+test-dependencies@jvm:
+  - $libs.bouncycastle.tls
+
+settings:
+  kotlin:
+    explicitApi: strict
+    serialization:
+      enabled: true
+  android:
+    namespace: io.openhue.kmp.entertainment
+    minSdk: 26
+  publishing:
+    artifactId: openhue-kmp-entertainment
+    pom:
+      name: openhue-kmp-entertainment
+
+# -Werror on leaf platforms only (see openhue/module.yaml).
+settings@jvm:
+  kotlin:
+    allWarningsAsErrors: true
+settings@android:
+  kotlin:
+    allWarningsAsErrors: true
+settings@iosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+settings@iosSimulatorArm64:
+  kotlin:
+    allWarningsAsErrors: true
+settings@macosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+
+plugins:
+  abi-plugin: enabled
+  detekt-plugin:
+    enabled: true
+    localJars:
+      - from: ../openhue
+        kind: jar

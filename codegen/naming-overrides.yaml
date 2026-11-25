@@ -1,0 +1,62 @@
+# Names the generator cannot derive on its own. `./kotlin test -m codegen` (fullSpecBuilds) fails until every
+# collection path has an endpoint entry and every name collision has a schemaNames entry.
+
+# Key: a component name (`LightDynamics`) or the dotted location of an inline shape (`LightGet.dynamics`).
+schemaNames:
+  # Read-side dynamics state (status, speed_valid); the LightDynamics component is the write shape.
+  LightGet.dynamics: LightDynamicsGet
+  # fullSpecBuilds rejects names ending in a digit; the spec describes this as "extended effect control".
+  EffectsV2: ExtendedEffects
+
+# Key: the dotted location of a property whose spec type the bridge contradicts badly enough that decoding fails.
+# It becomes a JsonObject (List<JsonObject> for an array); the value says what the bridge sends. See docs/spec-defects.md.
+freeForm:
+  BehaviorInstanceGet.dependees: "items {target: ResourceIdentifier, level, type}, not ResourceIdentifier"
+  Gradient.points: "items {color: {xy}}, not Color {xy}"
+  LightGet.gradient.points: "items {color: {xy}}, not Color {xy}"
+
+# Key: the `{rtype}` of `/clip/v2/resource/{rtype}` (`resource` for `/clip/v2/resource` itself).
+# Value: the property on the client, read as `client.<value>.list()`.
+endpointProperties:
+  resource: resources
+  device: devices
+  device_power: devicePowers
+  light: lights
+  light_level: lightLevels
+  motion: motions
+  grouped_light: groupedLights
+  bridge: bridges
+  bridge_home: bridgeHomes
+  scene: scenes
+  smart_scene: smartScenes
+  room: rooms
+  zone: zones
+  temperature: temperatures
+  button: buttons
+  bell_button: bellButtons
+  relative_rotary: relativeRotaries
+  contact: contacts
+  tamper: tampers
+  camera_motion: cameraMotions
+  grouped_motion: groupedMotions
+  grouped_light_level: groupedLightLevels
+  convenience_area_motion: convenienceAreaMotions
+  security_area_motion: securityAreaMotions
+  motion_area_candidate: motionAreaCandidates
+  motion_area_configuration: motionAreaConfigurations
+  zigbee_connectivity: zigbeeConnectivity
+  zgp_connectivity: zgpConnectivity
+  wifi_connectivity: wifiConnectivity
+  zigbee_device_discovery: zigbeeDeviceDiscovery
+  homekit: homekit
+  matter: matter
+  matter_fabric: matterFabrics
+  entertainment: entertainment
+  entertainment_configuration: entertainmentConfigurations
+  speaker: speakers
+  behavior_script: behaviorScripts
+  behavior_instance: behaviorInstances
+  geofence_client: geofenceClients
+  geolocation: geolocation
+  device_software_update: deviceSoftwareUpdates
+  service_group: serviceGroups

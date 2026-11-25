@@ -1,0 +1,26 @@
+tasks:
+  dumpAbi:
+    action: !io.openhue.abi.dumpAbi
+      jar: ${module.jar}
+      buildTasksDir: ${module.rootDir}/../build/tasks
+      moduleName: ${module.name}
+      outDir: ${taskOutputDir}
+
+  checkAbi:
+    action: !io.openhue.abi.checkAbi
+      builtDir: ${tasks.dumpAbi.action.outDir}
+      baselineDir: ${module.rootDir}/api
+      moduleName: ${module.name}
+
+  updateAbi:
+    action: !io.openhue.abi.updateAbi
+      builtDir: ${tasks.dumpAbi.action.outDir}
+      baselineDir: ${tasks.checkAbi.action.baselineDir}
+      moduleName: ${module.name}
+
+checks:
+  - name: abi
+    performedBy: checkAbi
+
+commands:
+  - updateAbi

@@ -1,0 +1,22 @@
+tasks:
+  dokka:
+    action: !io.openhue.docs.dokka
+      moduleName: ${module.name}
+      moduleDir: ${module.rootDir}
+      projectDir: ${project.rootDir}
+      settings: ${pluginSettings}
+      jvmSources: ${module.kotlinJavaSources}
+      moduleClasspath: ${module.compileClasspath}
+      dokkaCli:
+        - $libs.dokka.cli
+      dokkaPlugins:
+        - $libs.dokka.base
+        - $libs.dokka.analysisKotlinSymbols
+        - $libs.kotlinx.html.jvm
+        - $libs.freemarker
+      outputDir: ${project.rootDir}/build/dokka/html/${module.name}
+      workDir: ${taskOutputDir}
+
+commands:
+  - name: docs
+    performedBy: dokka

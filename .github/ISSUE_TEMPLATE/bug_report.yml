@@ -1,0 +1,81 @@
+name: Bug report
+description: Something in the library does not work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Redact app keys, client keys, bridge ids and IP addresses from everything you paste.
+        Report security issues privately as described in SECURITY.md, not here.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: The smallest Kotlin snippet or sequence of calls that shows the problem.
+      render: kotlin
+    validations:
+      required: true
+
+  - type: input
+    id: library-version
+    attributes:
+      label: Library version
+      description: The openhue-kmp version, or the commit you built from.
+      placeholder: 0.0.1-SNAPSHOT
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target
+    attributes:
+      label: Platform and target
+      multiple: true
+      options:
+        - jvm
+        - android
+        - iosArm64
+        - iosSimulatorArm64
+        - macosArm64
+    validations:
+      required: true
+
+  - type: input
+    id: platform-details
+    attributes:
+      label: Platform details
+      description: OS and version, JDK or Android API level, Kotlin version.
+      placeholder: Android 16 (API 36), Kotlin 2.5.20-dev-5146
+
+  - type: input
+    id: bridge-model
+    attributes:
+      label: Bridge model
+      description: The `model_id` from the bridge's device resource, or the model on the label.
+      placeholder: BSB002
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: Bridge firmware
+      description: The `swversion` from `GET /api/0/config`, or the firmware shown in the Hue app.
+      placeholder: "1978688000"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and stack traces
+      description: Exceptions, stack traces and bridge responses, with keys, ids and addresses redacted.
+      render: text

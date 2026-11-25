@@ -1,0 +1,45 @@
+# Layered on detekt's defaults (--build-upon-default-config); only deviations live here.
+# Generated sources are analyzed so the rest resolves against them, but never reported.
+
+comments:
+  excludes: ['**/src/generated/**']
+
+complexity:
+  excludes: ['**/src/generated/**']
+  CyclomaticComplexMethod:
+    # A flat `when` over request routes or spec kinds reads as one decision, not many.
+    ignoreSimpleWhenEntries: true
+  TooManyFunctions:
+    ignorePrivate: true
+  LongParameterList:
+    # Entry points like connectToBridge take optional settings as defaulted parameters, the idiomatic Kotlin form.
+    ignoreDefaultParameters: true
+
+coroutines:
+  excludes: ['**/src/generated/**']
+  InjectDispatcher:
+    # A library without dependency injection picks the dispatcher where it makes the blocking call.
+    active: false
+
+empty-blocks:
+  excludes: ['**/src/generated/**']
+
+exceptions:
+  excludes: ['**/src/generated/**']
+
+naming:
+  excludes: ['**/src/generated/**']
+
+performance:
+  excludes: ['**/src/generated/**']
+
+potential-bugs:
+  excludes: ['**/src/generated/**']
+
+style:
+  excludes: ['**/src/generated/**']
+  MagicNumber:
+    ignoreRanges: true
+  ReturnCount:
+    max: 3
+    excludeGuardClauses: true

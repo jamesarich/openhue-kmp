@@ -1,0 +1,23 @@
+repositories:
+  - url: mavenLocal
+    publish: true
+
+settings:
+  publishing:
+    enabled: true
+    group: io.openhue
+    version: 0.0.1-SNAPSHOT
+    publishSources: true
+    signArtifacts: true
+    mavenCentral:
+      enabled: true
+      notifyKlibsIo: true
+    pom:
+      url: https://github.com/openhue/openhue-kmp
+      scm: https://github.com/openhue/openhue-kmp.git
+      licenses:
+        - name: Apache-2.0
+          url: https://www.apache.org/licenses/LICENSE-2.0.txt
+      developers:
+        - name: OpenHue
+          url: https://github.com/openhue
