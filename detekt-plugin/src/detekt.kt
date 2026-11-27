@@ -55,8 +55,9 @@ private fun run(inputs: DetektInputs, extra: List<String>): Int? {
         addAll(listOf("--input", sourceDirs.joinToString(File.pathSeparator) { it.pathString }))
         addAll(listOf("--analysis-mode", "full"))
         if (classpath.isNotEmpty()) addAll(listOf("--classpath", classpath.joinToString(File.pathSeparator)))
-        // Must match settings.jvm.release and the Kotlin language level in common.module-template.yaml.
-        addAll(listOf("--jvm-target", "17", "--language-version", "2.5", "--api-version", "2.5"))
+        // settings.kotlin.languageVersion is null by default, so the language level must match the Kotlin version.
+        inputs.jvmTarget?.let { addAll(listOf("--jvm-target", it.toString())) }
+        addAll(listOf("--language-version", "2.5", "--api-version", "2.5"))
         addAll(listOf("--config", inputs.configFile.pathString, "--build-upon-default-config"))
         addAll(extra)
         if (System.getenv("DETEKT_DEBUG") != null) add("--debug")
