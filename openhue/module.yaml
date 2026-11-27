@@ -16,7 +16,7 @@ dependencies:
   - $libs.ktor.client.core: exported
   - $libs.ktor.client.contentNegotiation
   - $libs.ktor.serialization.kotlinx.json
-  - $libs.kotlinx.serialization.json: exported
+  - $kotlin.serialization.json: exported
 
 dependencies@jvmAndAndroid:
   - $libs.ktor.client.okhttp

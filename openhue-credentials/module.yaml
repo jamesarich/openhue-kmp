@@ -10,7 +10,7 @@ apply:
 
 dependencies:
   - ../openhue: exported
-  - $libs.kotlinx.serialization.json
+  - $kotlin.serialization.json
 
 test-dependencies:
   - ../openhue-testing

@@ -63,8 +63,9 @@ Use `--include-test=<fqn>` for one test method. Apple targets build only on a Ma
   on each leaf platform. Never set `allWarningsAsErrors` for the whole module: it breaks `publish`.
 - JVM and Android tests run on a Kotlin 2.4 stdlib, so library code must not use 2.5-only stdlib
   APIs.
-- The Kotlin and kotlinx.serialization versions live in `common.module-template.yaml` and must
-  move together with the same keys in `libs.versions.toml`.
+- The Kotlin and kotlinx.serialization versions live in `common.module-template.yaml`. The Kotlin
+  version must move with the `kotlin` key in `libs.versions.toml`; serialization libraries come
+  from `$kotlin.serialization.*` and need no catalog entry.
 - detekt analyzes only JVM main sources and does not load compiler plugins. In `openhue`,
   generated `Foo.serializer()` calls stay unresolved; use `serializer<Foo>()` where detekt needs
   to resolve the surrounding call.
