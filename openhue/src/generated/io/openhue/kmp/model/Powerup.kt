@@ -24,4 +24,6 @@ public data class Powerup(
     public val on: PowerupOn? = null,
     @SerialName("dimming")
     public val dimming: PowerupDimming? = null,
+    @SerialName("color")
+    public val color: PowerupColor? = null,
 )

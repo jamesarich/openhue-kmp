@@ -1,4 +1,4 @@
-# Fields the bridge sends that the openhue-api 1.2 spec cannot carry, so a decode/encode round trip drops them.
+# Fields the bridge sends that the vendored openhue-api spec cannot carry, so a decode/encode round trip drops them.
 # One per line: <Get model> | <path inside the resource, [] = any index> | <what the bridge sends>
 # FixtureRoundTripTest fails on any other loss, and on an entry here that no fixture needs.
 # docs/spec-defects.md lists the same entries for upstream openhue-api PRs.
@@ -10,23 +10,8 @@ EntertainmentConfigurationGet | $.name | string, beside metadata.name
 EntertainmentConfigurationGet | $.locations.service_locations[].equalization_factor | number
 EntertainmentConfigurationGet | $.locations.service_locations[].position | {x, y, z}, beside the spec's positions array
 GeolocationGet | $.sun_today | {sunset_time, day_type}
-GroupedLightGet | $.color | object (empty on every recorded group)
-GroupedLightGet | $.color_temperature | object (empty on every recorded group)
-GroupedLightGet | $.color_temperature_delta | object (empty)
-GroupedLightGet | $.dimming_delta | object (empty)
-GroupedLightGet | $.dynamics | object (empty)
 HomekitGet | $.status_values | array of status strings
-LightGet | $.color_temperature_delta | object (empty)
-LightGet | $.dimming_delta | object (empty)
-LightGet | $.effects_v2.action.effect_values | array of effect names (the spec has effect_values only under status)
-LightGet | $.powerup.color | {mode, color_temperature: {mirek}}
-LightGet | $.content_configuration | {orientation, order, association}
 MatterGet | $.software_version_string | string
 MotionAreaCandidateGet | $.capabilities | array of strings
 MotionAreaCandidateGet | $.characteristics | array
-SceneGet | $.actions[].action.effects_v2 | {action: {effect, parameters}}
-SceneGet | $.palette.effects_v2 | array of {action: {effect, parameters}}
-SceneGet | $.recall | object (empty)
-SceneGet | $.status.last_recall | date-time string
-SceneGet | $.last_actions_update | {source}
 ZigbeeDeviceDiscoveryGet | $.action | {action_type_values: [...]}

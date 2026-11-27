@@ -12,7 +12,7 @@ import kotlinx.serialization.Serializable
 @Serializable
 public data class ExtendedEffects(
     /**
-     * Set effect with optional parameters.
+     * Set effect with optional parameters. On GET it carries only the effects the light accepts.
      */
     @SerialName("action")
     public val action: ExtendedEffectsAction? = null,

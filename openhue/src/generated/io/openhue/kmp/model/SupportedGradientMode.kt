@@ -22,5 +22,8 @@ public value class SupportedGradientMode(
 
         public val RandomPixelated: SupportedGradientMode =
                 SupportedGradientMode("random_pixelated")
+
+        public val SegmentedPalette: SupportedGradientMode =
+                SupportedGradientMode("segmented_palette")
     }
 }

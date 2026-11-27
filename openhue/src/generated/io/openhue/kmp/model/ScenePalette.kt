@@ -18,4 +18,6 @@ public data class ScenePalette(
     public val colorTemperature: List<ColorTemperaturePalettePost>? = null,
     @SerialName("effects")
     public val effects: List<ScenePaletteEffects>? = null,
+    @SerialName("effects_v2")
+    public val effectsV2: List<SceneExtendedEffects>? = null,
 )

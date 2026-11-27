@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Models and endpoints generated from openhue-api `1.2` for every CLIP v2 resource, with open
+- Models and endpoints generated from openhue-api `1.2+0871765` for every CLIP v2 resource, with open
   enums and a `HueResource` type that decodes unknown resources to `HueResource.Unknown`.
 - `HueColor`, converting color names, hex and RGB to Hue xy and clamping to a light's gamut.
 - `resourceTypes`, addressing every resource type by its `type` string, with request bodies checked

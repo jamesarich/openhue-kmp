@@ -7201,6 +7201,7 @@ components:
         - interpolated_palette
         - interpolated_palette_mirrored
         - random_pixelated
+        - segmented_palette
     Gradient:
       type: object
       description: Basic feature containing gradient properties.
@@ -7209,7 +7210,12 @@ components:
           type: array
           description: Collection of gradients points. For control of the gradient points through a PUT a minimum of 2 points need to be provided.
           items:
-            $ref: '#/components/schemas/Color'
+            type: object
+            required:
+              - color
+            properties:
+              color:
+                $ref: '#/components/schemas/Color'
           maxItems: 5
         mode:
           $ref: '#/components/schemas/SupportedGradientMode'
@@ -7261,13 +7267,18 @@ components:
       properties:
         action:
           type: object
-          writeOnly: true
-          description: Set effect with optional parameters.
+          description: Set effect with optional parameters. On GET it carries only the effects the light accepts.
           properties:
             effect:
               $ref: '#/components/schemas/SupportedEffects'
             parameters:
               $ref: '#/components/schemas/EffectsV2Parameters'
+            effect_values:
+              readOnly: true
+              type: array
+              description: Effects that can be set through action.
+              items:
+                $ref: '#/components/schemas/SupportedEffects'
         status:
           type: object
           readOnly: true
@@ -7355,6 +7366,9 @@ components:
                   minimum: 0
                   maximum: 100
                   description: Percentage of the maximum lumen the device outputs on minimum brightness
+            dimming_delta:
+              type: object
+              description: Present on dimmable lights and empty on GET. Write relative dimming through LightPut.
             color_temperature:
               type: object
               properties:
@@ -7379,6 +7393,9 @@ components:
                       minimum: 153
                       maximum: 500
                       description: maximum color temperature this light supports
+            color_temperature_delta:
+              type: object
+              description: Present on color temperature lights and empty on GET. Write relative color temperature through LightPut.
             color:
               type: object
               properties:
@@ -7555,23 +7572,23 @@ components:
                         - previous
                     dimming:
                       $ref: '#/components/schemas/Dimming'
-                    color:
+                color:
+                  type: object
+                  properties:
+                    mode:
+                      type: string
+                      enum:
+                        - color_temperature
+                        - color
+                        - previous
+                      description: State to activate after powerup. Availability of “color_temperature” and “color” modes depend on the capabilities of the lamp. Colortemperature will set the colortemperature to the specified value after power up. When setting color_temperature, the color_temperature property must be included Color will set the color tot he specified value after power up. When setting color mode, the color property must be included Previous will set color to the state it was in before powering off.
+                    color_temperature:
                       type: object
                       properties:
-                        mode:
-                          type: string
-                          enum:
-                            - color_temperature
-                            - color
-                            - previous
-                          description: State to activate after powerup. Availability of “color_temperature” and “color” modes depend on the capabilities of the lamp. Colortemperature will set the colortemperature to the specified value after power up. When setting color_temperature, the color_temperature property must be included Color will set the color tot he specified value after power up. When setting color mode, the color property must be included Previous will set color to the state it was in before powering off.
-                        color_temperature:
-                          type: object
-                          properties:
-                            mirek:
-                              $ref: '#/components/schemas/Mirek'
-                            color:
-                              $ref: '#/components/schemas/Color'
+                        mirek:
+                          $ref: '#/components/schemas/Mirek'
+                    color:
+                      $ref: '#/components/schemas/Color'
             product_data:
               type: object
               description: Product data about the light.
@@ -7600,6 +7617,38 @@ components:
                         type: number
                       z:
                         type: number
+            content_configuration:
+              type: object
+              description: Mounting configuration of the light, reported by lights such as wall washers and lightstrips.
+              properties:
+                orientation:
+                  type: object
+                  properties:
+                    status:
+                      type: string
+                      example: set
+                    configurable:
+                      type: boolean
+                    orientation:
+                      type: string
+                      example: vertical
+                order:
+                  type: object
+                  properties:
+                    status:
+                      type: string
+                      example: set
+                    configurable:
+                      type: boolean
+                    order:
+                      type: string
+                      example: forward
+                association:
+                  type: object
+                  properties:
+                    association:
+                      type: string
+                      example: not_associated
     DimmingDelta:
       type: object
       properties:
@@ -7643,7 +7692,7 @@ components:
         speed:
           type: number
           minimum: 0
-          maximum: 0
+          maximum: 1
           description: |
             Speed of dynamic palette or effect.
             The speed is valid for the dynamic palette if the status is `dynamic_palette` or for the corresponding effect listed in status.
@@ -7737,24 +7786,24 @@ components:
                 - dimming
                 - previous
             dimming:
-              $ref: '#/components/schemas/Brightness'
-            color:
+              $ref: '#/components/schemas/Dimming'
+        color:
+          type: object
+          properties:
+            mode:
+              type: string
+              enum:
+                - color_temperature
+                - color
+                - previous
+              description: State to activate after powerup. Availability of “color_temperature” and “color” modes depend on the capabilities of the lamp. Colortemperature will set the colortemperature to the specified value after power up. When setting color_temperature, the color_temperature property must be included Color will set the color tot he specified value after power up. When setting color mode, the color property must be included Previous will set color to the state it was in before powering off.
+            color_temperature:
               type: object
               properties:
-                mode:
-                  type: string
-                  enum:
-                    - color_temperature
-                    - color
-                    - previous
-                  description: State to activate after powerup. Availability of “color_temperature” and “color” modes depend on the capabilities of the lamp. Colortemperature will set the colortemperature to the specified value after power up. When setting color_temperature, the color_temperature property must be included Color will set the color tot he specified value after power up. When setting color mode, the color property must be included Previous will set color to the state it was in before powering off.
-                color_temperature:
-                  type: object
-                  properties:
-                    mirek:
-                      $ref: '#/components/schemas/Mirek'
-                    color:
-                      $ref: '#/components/schemas/Color'
+                mirek:
+                  $ref: '#/components/schemas/Mirek'
+            color:
+              $ref: '#/components/schemas/Color'
     LightPut:
       type: object
       properties:
@@ -7940,6 +7989,21 @@ components:
                   description: Signals that the light supports.
                   items:
                     $ref: '#/components/schemas/SupportedSignals'
+            dimming_delta:
+              type: object
+              description: Empty on GET. Write relative dimming through GroupedLightPut.
+            color:
+              type: object
+              description: Empty on GET. Write color through GroupedLightPut.
+            color_temperature:
+              type: object
+              description: Empty on GET. Write color temperature through GroupedLightPut.
+            color_temperature_delta:
+              type: object
+              description: Empty on GET. Write relative color temperature through GroupedLightPut.
+            dynamics:
+              type: object
+              description: Empty on GET. Write transition duration through GroupedLightPut.
     Dynamics:
       type: object
       properties:
@@ -8034,6 +8098,17 @@ components:
                 of grouped type Supported types: – grouped_light
               items:
                 $ref: '#/components/schemas/ResourceIdentifier'
+    SceneEffectsV2:
+      type: object
+      description: Effect with optional parameters, as stored in a scene action or palette.
+      properties:
+        action:
+          type: object
+          properties:
+            effect:
+              $ref: '#/components/schemas/SupportedEffects'
+            parameters:
+              $ref: '#/components/schemas/EffectsV2Parameters'
     ActionGet:
       type: object
       required:
@@ -8063,6 +8138,8 @@ components:
               properties:
                 effect:
                   $ref: '#/components/schemas/SupportedEffects'
+            effects_v2:
+              $ref: '#/components/schemas/SceneEffectsV2'
     SceneMetadata:
       type: object
       properties:
@@ -8126,6 +8203,10 @@ components:
             properties:
               effect:
                 $ref: '#/components/schemas/SupportedEffects'
+        effects_v2:
+          type: array
+          items:
+            $ref: '#/components/schemas/SceneEffectsV2'
     SceneGet:
       type: object
       allOf:
@@ -8171,6 +8252,20 @@ components:
                     - inactive
                     - static
                     - dynamic_palette
+                last_recall:
+                  type: string
+                  format: date-time
+                  description: When the scene was last recalled. Absent if it never was.
+            recall:
+              type: object
+              description: Empty on GET. Recall the scene through ScenePut.
+            last_actions_update:
+              type: object
+              description: What last changed the scene actions.
+              properties:
+                source:
+                  type: string
+                  example: clip
     ActionPost:
       type: object
       required:
@@ -8204,6 +8299,8 @@ components:
               properties:
                 effect:
                   $ref: '#/components/schemas/SupportedEffects'
+            effects_v2:
+              $ref: '#/components/schemas/SceneEffectsV2'
             dynamics:
               $ref: '#/components/schemas/Dynamics'
     ScenePost:

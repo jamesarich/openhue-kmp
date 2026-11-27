@@ -129,7 +129,10 @@ The `generatedSources` check fails when the committed output differs from the ge
 To move to a new openhue-api release:
 
 1. Replace `spec/openhue.yaml` with the `openhue.yaml` asset of the release
-   (`https://github.com/openhue/openhue-api/releases/download/<version>/openhue.yaml`).
+   (`https://github.com/openhue/openhue-api/releases/download/<version>/openhue.yaml`). To take
+   openhue-api `main` before a release, run `npx @redocly/cli bundle src/main.yaml -o openhue.yaml`
+   in a checkout at that commit (the release asset is that bundle) and use the version
+   `<last release>+<short sha>`.
 2. Write the version to `spec/SPEC_VERSION` and to `SPEC_VERSION` in
    `openhue/src/io/openhue/kmp/Version.kt`.
 3. Run `./kotlin do regenerate`, then `./kotlin check`.

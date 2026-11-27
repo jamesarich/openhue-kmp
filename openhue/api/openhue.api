@@ -691,21 +691,23 @@ public final class io/openhue/kmp/events/HueEvent$ResyncNeeded : io/openhue/kmp/
 public final class io/openhue/kmp/model/ActionAction {
 	public static final field Companion Lio/openhue/kmp/model/ActionAction$Companion;
 	public fun <init> ()V
-	public fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;)V
-	public synthetic fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Lio/openhue/kmp/model/On;
 	public final fun component2 ()Lio/openhue/kmp/model/Dimming;
 	public final fun component3 ()Lio/openhue/kmp/model/Color;
 	public final fun component4 ()Lio/openhue/kmp/model/ColorTemperature;
 	public final fun component5 ()Lio/openhue/kmp/model/Gradient;
 	public final fun component6 ()Lio/openhue/kmp/model/ActionActionEffects;
-	public final fun copy (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;)Lio/openhue/kmp/model/ActionAction;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/ActionAction;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;ILjava/lang/Object;)Lio/openhue/kmp/model/ActionAction;
+	public final fun component7 ()Lio/openhue/kmp/model/SceneExtendedEffects;
+	public final fun copy (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;)Lio/openhue/kmp/model/ActionAction;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/ActionAction;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;ILjava/lang/Object;)Lio/openhue/kmp/model/ActionAction;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getColor ()Lio/openhue/kmp/model/Color;
 	public final fun getColorTemperature ()Lio/openhue/kmp/model/ColorTemperature;
 	public final fun getDimming ()Lio/openhue/kmp/model/Dimming;
 	public final fun getEffects ()Lio/openhue/kmp/model/ActionActionEffects;
+	public final fun getEffectsV2 ()Lio/openhue/kmp/model/SceneExtendedEffects;
 	public final fun getGradient ()Lio/openhue/kmp/model/Gradient;
 	public final fun getOn ()Lio/openhue/kmp/model/On;
 	public fun hashCode ()I
@@ -788,23 +790,25 @@ public final class io/openhue/kmp/model/ActionActionEffects$Companion {
 public final class io/openhue/kmp/model/ActionActionPost {
 	public static final field Companion Lio/openhue/kmp/model/ActionActionPost$Companion;
 	public fun <init> ()V
-	public fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/Dynamics;)V
-	public synthetic fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/Dynamics;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;Lio/openhue/kmp/model/Dynamics;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;Lio/openhue/kmp/model/Dynamics;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Lio/openhue/kmp/model/On;
 	public final fun component2 ()Lio/openhue/kmp/model/Dimming;
 	public final fun component3 ()Lio/openhue/kmp/model/Color;
 	public final fun component4 ()Lio/openhue/kmp/model/ActionActionColorTemperature;
 	public final fun component5 ()Lio/openhue/kmp/model/Gradient;
 	public final fun component6 ()Lio/openhue/kmp/model/ActionActionEffects;
-	public final fun component7 ()Lio/openhue/kmp/model/Dynamics;
-	public final fun copy (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/Dynamics;)Lio/openhue/kmp/model/ActionActionPost;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/ActionActionPost;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/Dynamics;ILjava/lang/Object;)Lio/openhue/kmp/model/ActionActionPost;
+	public final fun component7 ()Lio/openhue/kmp/model/SceneExtendedEffects;
+	public final fun component8 ()Lio/openhue/kmp/model/Dynamics;
+	public final fun copy (Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;Lio/openhue/kmp/model/Dynamics;)Lio/openhue/kmp/model/ActionActionPost;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/ActionActionPost;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/Color;Lio/openhue/kmp/model/ActionActionColorTemperature;Lio/openhue/kmp/model/Gradient;Lio/openhue/kmp/model/ActionActionEffects;Lio/openhue/kmp/model/SceneExtendedEffects;Lio/openhue/kmp/model/Dynamics;ILjava/lang/Object;)Lio/openhue/kmp/model/ActionActionPost;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getColor ()Lio/openhue/kmp/model/Color;
 	public final fun getColorTemperature ()Lio/openhue/kmp/model/ActionActionColorTemperature;
 	public final fun getDimming ()Lio/openhue/kmp/model/Dimming;
 	public final fun getDynamics ()Lio/openhue/kmp/model/Dynamics;
 	public final fun getEffects ()Lio/openhue/kmp/model/ActionActionEffects;
+	public final fun getEffectsV2 ()Lio/openhue/kmp/model/SceneExtendedEffects;
 	public final fun getGradient ()Lio/openhue/kmp/model/Gradient;
 	public final fun getOn ()Lio/openhue/kmp/model/On;
 	public fun hashCode ()I
@@ -3893,14 +3897,16 @@ public final class io/openhue/kmp/model/ExtendedEffects$Companion {
 public final class io/openhue/kmp/model/ExtendedEffectsAction {
 	public static final field Companion Lio/openhue/kmp/model/ExtendedEffectsAction$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-YRgH6XI ()Ljava/lang/String;
 	public final fun component2 ()Lio/openhue/kmp/model/EffectsV2Parameters;
-	public final fun copy-8aOvqwg (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;)Lio/openhue/kmp/model/ExtendedEffectsAction;
-	public static synthetic fun copy-8aOvqwg$default (Lio/openhue/kmp/model/ExtendedEffectsAction;Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;ILjava/lang/Object;)Lio/openhue/kmp/model/ExtendedEffectsAction;
+	public final fun component3 ()Ljava/util/List;
+	public final fun copy-LkxHsW4 (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;Ljava/util/List;)Lio/openhue/kmp/model/ExtendedEffectsAction;
+	public static synthetic fun copy-LkxHsW4$default (Lio/openhue/kmp/model/ExtendedEffectsAction;Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/ExtendedEffectsAction;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getEffect-YRgH6XI ()Ljava/lang/String;
+	public final fun getEffectValues ()Ljava/util/List;
 	public final fun getParameters ()Lio/openhue/kmp/model/EffectsV2Parameters;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -4148,6 +4154,35 @@ public final class io/openhue/kmp/model/Gradient$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/GradientPoints {
+	public static final field Companion Lio/openhue/kmp/model/GradientPoints$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/openhue/kmp/model/Color;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/Color;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/openhue/kmp/model/Color;
+	public final fun copy (Lio/openhue/kmp/model/Color;)Lio/openhue/kmp/model/GradientPoints;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/GradientPoints;Lio/openhue/kmp/model/Color;ILjava/lang/Object;)Lio/openhue/kmp/model/GradientPoints;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor ()Lio/openhue/kmp/model/Color;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/GradientPoints$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/GradientPoints$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/GradientPoints;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/GradientPoints;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/GradientPoints$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/GroupedLightAlert {
 	public static final field Companion Lio/openhue/kmp/model/GroupedLightAlert$Companion;
 	public fun <init> ()V
@@ -4179,9 +4214,13 @@ public final class io/openhue/kmp/model/GroupedLightAlert$Companion {
 
 public final class io/openhue/kmp/model/GroupedLightGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/GroupedLightGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
+	public final fun component10 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component11 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component12 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component13 ()Lkotlinx/serialization/json/JsonObject;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
@@ -4189,11 +4228,17 @@ public final class io/openhue/kmp/model/GroupedLightGet : io/openhue/kmp/model/H
 	public final fun component6 ()Lio/openhue/kmp/model/Dimming;
 	public final fun component7 ()Lio/openhue/kmp/model/GroupedLightAlert;
 	public final fun component8 ()Lio/openhue/kmp/model/GroupedLightSignaling;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;)Lio/openhue/kmp/model/GroupedLightGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/GroupedLightGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;ILjava/lang/Object;)Lio/openhue/kmp/model/GroupedLightGet;
+	public final fun component9 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;)Lio/openhue/kmp/model/GroupedLightGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/GroupedLightGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/GroupedLightAlert;Lio/openhue/kmp/model/GroupedLightSignaling;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;ILjava/lang/Object;)Lio/openhue/kmp/model/GroupedLightGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getAlert ()Lio/openhue/kmp/model/GroupedLightAlert;
+	public final fun getColor ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getColorTemperature ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getColorTemperatureDelta ()Lkotlinx/serialization/json/JsonObject;
 	public final fun getDimming ()Lio/openhue/kmp/model/Dimming;
+	public final fun getDimmingDelta ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getDynamics ()Lkotlinx/serialization/json/JsonObject;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
 	public final fun getOn ()Lio/openhue/kmp/model/On;
@@ -4979,6 +5024,134 @@ public final class io/openhue/kmp/model/LightColorTemperatureMirekSchema$Compani
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/LightContentConfiguration {
+	public static final field Companion Lio/openhue/kmp/model/LightContentConfiguration$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/openhue/kmp/model/LightContentConfigurationOrientation;Lio/openhue/kmp/model/LightContentConfigurationOrder;Lio/openhue/kmp/model/LightContentConfigurationAssociation;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/LightContentConfigurationOrientation;Lio/openhue/kmp/model/LightContentConfigurationOrder;Lio/openhue/kmp/model/LightContentConfigurationAssociation;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/openhue/kmp/model/LightContentConfigurationOrientation;
+	public final fun component2 ()Lio/openhue/kmp/model/LightContentConfigurationOrder;
+	public final fun component3 ()Lio/openhue/kmp/model/LightContentConfigurationAssociation;
+	public final fun copy (Lio/openhue/kmp/model/LightContentConfigurationOrientation;Lio/openhue/kmp/model/LightContentConfigurationOrder;Lio/openhue/kmp/model/LightContentConfigurationAssociation;)Lio/openhue/kmp/model/LightContentConfiguration;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightContentConfiguration;Lio/openhue/kmp/model/LightContentConfigurationOrientation;Lio/openhue/kmp/model/LightContentConfigurationOrder;Lio/openhue/kmp/model/LightContentConfigurationAssociation;ILjava/lang/Object;)Lio/openhue/kmp/model/LightContentConfiguration;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAssociation ()Lio/openhue/kmp/model/LightContentConfigurationAssociation;
+	public final fun getOrder ()Lio/openhue/kmp/model/LightContentConfigurationOrder;
+	public final fun getOrientation ()Lio/openhue/kmp/model/LightContentConfigurationOrientation;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightContentConfiguration$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightContentConfiguration$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightContentConfiguration;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightContentConfiguration;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfiguration$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfigurationAssociation {
+	public static final field Companion Lio/openhue/kmp/model/LightContentConfigurationAssociation$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/openhue/kmp/model/LightContentConfigurationAssociation;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightContentConfigurationAssociation;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/LightContentConfigurationAssociation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAssociation ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightContentConfigurationAssociation$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightContentConfigurationAssociation$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightContentConfigurationAssociation;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightContentConfigurationAssociation;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfigurationAssociation$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfigurationOrder {
+	public static final field Companion Lio/openhue/kmp/model/LightContentConfigurationOrder$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/Boolean;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)Lio/openhue/kmp/model/LightContentConfigurationOrder;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightContentConfigurationOrder;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/LightContentConfigurationOrder;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getConfigurable ()Ljava/lang/Boolean;
+	public final fun getOrder ()Ljava/lang/String;
+	public final fun getStatus ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightContentConfigurationOrder$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightContentConfigurationOrder$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightContentConfigurationOrder;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightContentConfigurationOrder;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfigurationOrder$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfigurationOrientation {
+	public static final field Companion Lio/openhue/kmp/model/LightContentConfigurationOrientation$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/Boolean;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)Lio/openhue/kmp/model/LightContentConfigurationOrientation;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightContentConfigurationOrientation;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/LightContentConfigurationOrientation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getConfigurable ()Ljava/lang/Boolean;
+	public final fun getOrientation ()Ljava/lang/String;
+	public final fun getStatus ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightContentConfigurationOrientation$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightContentConfigurationOrientation$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightContentConfigurationOrientation;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightContentConfigurationOrientation;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightContentConfigurationOrientation$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/LightDimming {
 	public static final field Companion Lio/openhue/kmp/model/LightDimming$Companion;
 	public fun <init> ()V
@@ -5175,23 +5348,26 @@ public final class io/openhue/kmp/model/LightGeometryPixelPositions$Companion {
 
 public final class io/openhue/kmp/model/LightGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/LightGet$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lio/openhue/kmp/model/LightColorTemperature;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lio/openhue/kmp/model/LightColorTemperature;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColorTemperature;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;Lio/openhue/kmp/model/LightContentConfiguration;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColorTemperature;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;Lio/openhue/kmp/model/LightContentConfiguration;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
-	public final fun component10 ()Lio/openhue/kmp/model/LightColorTemperature;
-	public final fun component11 ()Lio/openhue/kmp/model/LightColor;
-	public final fun component12 ()Lio/openhue/kmp/model/LightDynamicsGet;
-	public final fun component13 ()Lio/openhue/kmp/model/LightAlert;
-	public final fun component14 ()Lio/openhue/kmp/model/LightSignaling;
-	public final fun component15-nuryaYo ()Ljava/lang/String;
-	public final fun component16 ()Lio/openhue/kmp/model/LightGradient;
-	public final fun component17 ()Lio/openhue/kmp/model/LightEffects;
-	public final fun component18 ()Lio/openhue/kmp/model/ExtendedEffects;
-	public final fun component19 ()Lio/openhue/kmp/model/LightTimedEffects;
+	public final fun component10 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component11 ()Lio/openhue/kmp/model/LightColorTemperature;
+	public final fun component12 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component13 ()Lio/openhue/kmp/model/LightColor;
+	public final fun component14 ()Lio/openhue/kmp/model/LightDynamicsGet;
+	public final fun component15 ()Lio/openhue/kmp/model/LightAlert;
+	public final fun component16 ()Lio/openhue/kmp/model/LightSignaling;
+	public final fun component17-nuryaYo ()Ljava/lang/String;
+	public final fun component18 ()Lio/openhue/kmp/model/LightGradient;
+	public final fun component19 ()Lio/openhue/kmp/model/LightEffects;
 	public final fun component2 ()Ljava/lang/String;
-	public final fun component20 ()Lio/openhue/kmp/model/LightPowerup;
-	public final fun component21 ()Lio/openhue/kmp/model/LightProductData;
-	public final fun component22 ()Lio/openhue/kmp/model/LightGeometry;
+	public final fun component20 ()Lio/openhue/kmp/model/ExtendedEffects;
+	public final fun component21 ()Lio/openhue/kmp/model/LightTimedEffects;
+	public final fun component22 ()Lio/openhue/kmp/model/LightPowerup;
+	public final fun component23 ()Lio/openhue/kmp/model/LightProductData;
+	public final fun component24 ()Lio/openhue/kmp/model/LightGeometry;
+	public final fun component25 ()Lio/openhue/kmp/model/LightContentConfiguration;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component5 ()Lio/openhue/kmp/model/LightMetadata;
@@ -5199,13 +5375,16 @@ public final class io/openhue/kmp/model/LightGet : io/openhue/kmp/model/HueResou
 	public final fun component7 ()Ljava/lang/Integer;
 	public final fun component8 ()Lio/openhue/kmp/model/On;
 	public final fun component9 ()Lio/openhue/kmp/model/LightDimming;
-	public final fun copy-msTFtfw (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lio/openhue/kmp/model/LightColorTemperature;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;)Lio/openhue/kmp/model/LightGet;
-	public static synthetic fun copy-msTFtfw$default (Lio/openhue/kmp/model/LightGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lio/openhue/kmp/model/LightColorTemperature;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;ILjava/lang/Object;)Lio/openhue/kmp/model/LightGet;
+	public final fun copy-KC98scQ (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColorTemperature;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;Lio/openhue/kmp/model/LightContentConfiguration;)Lio/openhue/kmp/model/LightGet;
+	public static synthetic fun copy-KC98scQ$default (Lio/openhue/kmp/model/LightGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/LightMetadata;Lkotlinx/serialization/json/JsonObject;Ljava/lang/Integer;Lio/openhue/kmp/model/On;Lio/openhue/kmp/model/LightDimming;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColorTemperature;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/LightColor;Lio/openhue/kmp/model/LightDynamicsGet;Lio/openhue/kmp/model/LightAlert;Lio/openhue/kmp/model/LightSignaling;Ljava/lang/String;Lio/openhue/kmp/model/LightGradient;Lio/openhue/kmp/model/LightEffects;Lio/openhue/kmp/model/ExtendedEffects;Lio/openhue/kmp/model/LightTimedEffects;Lio/openhue/kmp/model/LightPowerup;Lio/openhue/kmp/model/LightProductData;Lio/openhue/kmp/model/LightGeometry;Lio/openhue/kmp/model/LightContentConfiguration;ILjava/lang/Object;)Lio/openhue/kmp/model/LightGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getAlert ()Lio/openhue/kmp/model/LightAlert;
 	public final fun getColor ()Lio/openhue/kmp/model/LightColor;
 	public final fun getColorTemperature ()Lio/openhue/kmp/model/LightColorTemperature;
+	public final fun getColorTemperatureDelta ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getContentConfiguration ()Lio/openhue/kmp/model/LightContentConfiguration;
 	public final fun getDimming ()Lio/openhue/kmp/model/LightDimming;
+	public final fun getDimmingDelta ()Lkotlinx/serialization/json/JsonObject;
 	public final fun getDynamics ()Lio/openhue/kmp/model/LightDynamicsGet;
 	public final fun getEffects ()Lio/openhue/kmp/model/LightEffects;
 	public final fun getEffectsV2 ()Lio/openhue/kmp/model/ExtendedEffects;
@@ -5277,6 +5456,35 @@ public final synthetic class io/openhue/kmp/model/LightGradient$$serializer : ko
 }
 
 public final class io/openhue/kmp/model/LightGradient$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightGradientPoints {
+	public static final field Companion Lio/openhue/kmp/model/LightGradientPoints$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/openhue/kmp/model/Color;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/Color;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/openhue/kmp/model/Color;
+	public final fun copy (Lio/openhue/kmp/model/Color;)Lio/openhue/kmp/model/LightGradientPoints;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightGradientPoints;Lio/openhue/kmp/model/Color;ILjava/lang/Object;)Lio/openhue/kmp/model/LightGradientPoints;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor ()Lio/openhue/kmp/model/Color;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightGradientPoints$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightGradientPoints$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightGradientPoints;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightGradientPoints;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightGradientPoints$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -5517,15 +5725,17 @@ public final class io/openhue/kmp/model/LightMode$Companion {
 public final class io/openhue/kmp/model/LightPowerup {
 	public static final field Companion Lio/openhue/kmp/model/LightPowerup$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;Lio/openhue/kmp/model/LightPowerupColor;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;Lio/openhue/kmp/model/LightPowerupColor;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-PrDa0i8 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/Boolean;
 	public final fun component3 ()Lio/openhue/kmp/model/LightPowerupOn;
 	public final fun component4 ()Lio/openhue/kmp/model/LightPowerupDimming;
-	public final fun copy-EHh0LRk (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;)Lio/openhue/kmp/model/LightPowerup;
-	public static synthetic fun copy-EHh0LRk$default (Lio/openhue/kmp/model/LightPowerup;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerup;
+	public final fun component5 ()Lio/openhue/kmp/model/LightPowerupColor;
+	public final fun copy-0Gd5d2o (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;Lio/openhue/kmp/model/LightPowerupColor;)Lio/openhue/kmp/model/LightPowerup;
+	public static synthetic fun copy-0Gd5d2o$default (Lio/openhue/kmp/model/LightPowerup;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/LightPowerupOn;Lio/openhue/kmp/model/LightPowerupDimming;Lio/openhue/kmp/model/LightPowerupColor;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerup;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor ()Lio/openhue/kmp/model/LightPowerupColor;
 	public final fun getConfigured ()Ljava/lang/Boolean;
 	public final fun getDimming ()Lio/openhue/kmp/model/LightPowerupDimming;
 	public final fun getOn ()Lio/openhue/kmp/model/LightPowerupOn;
@@ -5549,18 +5759,111 @@ public final class io/openhue/kmp/model/LightPowerup$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/LightPowerupColor {
+	public static final field Companion Lio/openhue/kmp/model/LightPowerupColor$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupColorColorTemperature;Lio/openhue/kmp/model/Color;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupColorColorTemperature;Lio/openhue/kmp/model/Color;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-wGIMy9Q ()Ljava/lang/String;
+	public final fun component2 ()Lio/openhue/kmp/model/LightPowerupColorColorTemperature;
+	public final fun component3 ()Lio/openhue/kmp/model/Color;
+	public final fun copy-lVXIBTQ (Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupColorColorTemperature;Lio/openhue/kmp/model/Color;)Lio/openhue/kmp/model/LightPowerupColor;
+	public static synthetic fun copy-lVXIBTQ$default (Lio/openhue/kmp/model/LightPowerupColor;Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupColorColorTemperature;Lio/openhue/kmp/model/Color;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerupColor;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor ()Lio/openhue/kmp/model/Color;
+	public final fun getColorTemperature ()Lio/openhue/kmp/model/LightPowerupColorColorTemperature;
+	public final fun getMode-wGIMy9Q ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightPowerupColor$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightPowerupColor$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightPowerupColor;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightPowerupColor;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightPowerupColor$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightPowerupColorColorTemperature {
+	public static final field Companion Lio/openhue/kmp/model/LightPowerupColorColorTemperature$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Integer;
+	public final fun copy (Ljava/lang/Integer;)Lio/openhue/kmp/model/LightPowerupColorColorTemperature;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightPowerupColorColorTemperature;Ljava/lang/Integer;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerupColorColorTemperature;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMirek ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightPowerupColorColorTemperature$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightPowerupColorColorTemperature$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightPowerupColorColorTemperature;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightPowerupColorColorTemperature;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightPowerupColorColorTemperature$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightPowerupColorMode {
+	public static final field Companion Lio/openhue/kmp/model/LightPowerupColorMode$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/LightPowerupColorMode;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/LightPowerupColorMode$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/LightPowerupColorMode$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-UEoh95Y (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-hTn5vTg (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/LightPowerupColorMode$Companion {
+	public final fun getColor-zIxfPsI ()Ljava/lang/String;
+	public final fun getColorTemperature-zIxfPsI ()Ljava/lang/String;
+	public final fun getPrevious-zIxfPsI ()Ljava/lang/String;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/LightPowerupDimming {
 	public static final field Companion Lio/openhue/kmp/model/LightPowerupDimming$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/LightPowerupDimmingColor;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/LightPowerupDimmingColor;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-ghxDRkA ()Ljava/lang/String;
 	public final fun component2 ()Lio/openhue/kmp/model/Dimming;
-	public final fun component3 ()Lio/openhue/kmp/model/LightPowerupDimmingColor;
-	public final fun copy-YfbRLE0 (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/LightPowerupDimmingColor;)Lio/openhue/kmp/model/LightPowerupDimming;
-	public static synthetic fun copy-YfbRLE0$default (Lio/openhue/kmp/model/LightPowerupDimming;Ljava/lang/String;Lio/openhue/kmp/model/Dimming;Lio/openhue/kmp/model/LightPowerupDimmingColor;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerupDimming;
+	public final fun copy-CX7Kf7w (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;)Lio/openhue/kmp/model/LightPowerupDimming;
+	public static synthetic fun copy-CX7Kf7w$default (Lio/openhue/kmp/model/LightPowerupDimming;Ljava/lang/String;Lio/openhue/kmp/model/Dimming;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerupDimming;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getColor ()Lio/openhue/kmp/model/LightPowerupDimmingColor;
 	public final fun getDimming ()Lio/openhue/kmp/model/Dimming;
 	public final fun getMode-ghxDRkA ()Ljava/lang/String;
 	public fun hashCode ()I
@@ -5579,101 +5882,6 @@ public final synthetic class io/openhue/kmp/model/LightPowerupDimming$$serialize
 }
 
 public final class io/openhue/kmp/model/LightPowerupDimming$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/LightPowerupDimmingColor {
-	public static final field Companion Lio/openhue/kmp/model/LightPowerupDimmingColor$Companion;
-	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-POSj1-c ()Ljava/lang/String;
-	public final fun component2 ()Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;
-	public final fun copy-WQ-WXJ4 (Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;)Lio/openhue/kmp/model/LightPowerupDimmingColor;
-	public static synthetic fun copy-WQ-WXJ4$default (Lio/openhue/kmp/model/LightPowerupDimmingColor;Ljava/lang/String;Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerupDimmingColor;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getColorTemperature ()Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;
-	public final fun getMode-POSj1-c ()Ljava/lang/String;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/LightPowerupDimmingColor$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/LightPowerupDimmingColor$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightPowerupDimmingColor;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightPowerupDimmingColor;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/LightPowerupDimmingColor$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/LightPowerupDimmingColorColorTemperature {
-	public static final field Companion Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature$Companion;
-	public fun <init> ()V
-	public fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/Color;)V
-	public synthetic fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/Color;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Ljava/lang/Integer;
-	public final fun component2 ()Lio/openhue/kmp/model/Color;
-	public final fun copy (Ljava/lang/Integer;Lio/openhue/kmp/model/Color;)Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;Ljava/lang/Integer;Lio/openhue/kmp/model/Color;ILjava/lang/Object;)Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getColor ()Lio/openhue/kmp/model/Color;
-	public final fun getMirek ()Ljava/lang/Integer;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/LightPowerupDimmingColorColorTemperature$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/LightPowerupDimmingColorColorTemperature;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/LightPowerupDimmingColorColorTemperature$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/LightPowerupDimmingColorMode {
-	public static final field Companion Lio/openhue/kmp/model/LightPowerupDimmingColorMode$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/LightPowerupDimmingColorMode;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/LightPowerupDimmingColorMode$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/LightPowerupDimmingColorMode$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-pJ-8sk8 (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-7LdsxJ4 (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/LightPowerupDimmingColorMode$Companion {
-	public final fun getColor-D6pvieM ()Ljava/lang/String;
-	public final fun getColorTemperature-D6pvieM ()Ljava/lang/String;
-	public final fun getPrevious-D6pvieM ()Ljava/lang/String;
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -6688,15 +6896,17 @@ public final class io/openhue/kmp/model/On$Companion {
 public final class io/openhue/kmp/model/Powerup {
 	public static final field Companion Lio/openhue/kmp/model/Powerup$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;Lio/openhue/kmp/model/PowerupColor;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;Lio/openhue/kmp/model/PowerupColor;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-pIZOV_A ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/Boolean;
 	public final fun component3 ()Lio/openhue/kmp/model/PowerupOn;
 	public final fun component4 ()Lio/openhue/kmp/model/PowerupDimming;
-	public final fun copy-sEDygmI (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;)Lio/openhue/kmp/model/Powerup;
-	public static synthetic fun copy-sEDygmI$default (Lio/openhue/kmp/model/Powerup;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;ILjava/lang/Object;)Lio/openhue/kmp/model/Powerup;
+	public final fun component5 ()Lio/openhue/kmp/model/PowerupColor;
+	public final fun copy-OqAeM8A (Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;Lio/openhue/kmp/model/PowerupColor;)Lio/openhue/kmp/model/Powerup;
+	public static synthetic fun copy-OqAeM8A$default (Lio/openhue/kmp/model/Powerup;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/PowerupOn;Lio/openhue/kmp/model/PowerupDimming;Lio/openhue/kmp/model/PowerupColor;ILjava/lang/Object;)Lio/openhue/kmp/model/Powerup;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor ()Lio/openhue/kmp/model/PowerupColor;
 	public final fun getConfigured ()Ljava/lang/Boolean;
 	public final fun getDimming ()Lio/openhue/kmp/model/PowerupDimming;
 	public final fun getOn ()Lio/openhue/kmp/model/PowerupOn;
@@ -6720,19 +6930,112 @@ public final class io/openhue/kmp/model/Powerup$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/PowerupColor {
+	public static final field Companion Lio/openhue/kmp/model/PowerupColor$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/PowerupColorColorTemperature;Lio/openhue/kmp/model/Color;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/PowerupColorColorTemperature;Lio/openhue/kmp/model/Color;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-cHcmzgM ()Ljava/lang/String;
+	public final fun component2 ()Lio/openhue/kmp/model/PowerupColorColorTemperature;
+	public final fun component3 ()Lio/openhue/kmp/model/Color;
+	public final fun copy-UWzBv98 (Ljava/lang/String;Lio/openhue/kmp/model/PowerupColorColorTemperature;Lio/openhue/kmp/model/Color;)Lio/openhue/kmp/model/PowerupColor;
+	public static synthetic fun copy-UWzBv98$default (Lio/openhue/kmp/model/PowerupColor;Ljava/lang/String;Lio/openhue/kmp/model/PowerupColorColorTemperature;Lio/openhue/kmp/model/Color;ILjava/lang/Object;)Lio/openhue/kmp/model/PowerupColor;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColor ()Lio/openhue/kmp/model/Color;
+	public final fun getColorTemperature ()Lio/openhue/kmp/model/PowerupColorColorTemperature;
+	public final fun getMode-cHcmzgM ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/PowerupColor$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/PowerupColor$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/PowerupColor;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/PowerupColor;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/PowerupColor$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/PowerupColorColorTemperature {
+	public static final field Companion Lio/openhue/kmp/model/PowerupColorColorTemperature$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Integer;
+	public final fun copy (Ljava/lang/Integer;)Lio/openhue/kmp/model/PowerupColorColorTemperature;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/PowerupColorColorTemperature;Ljava/lang/Integer;ILjava/lang/Object;)Lio/openhue/kmp/model/PowerupColorColorTemperature;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMirek ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/PowerupColorColorTemperature$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/PowerupColorColorTemperature$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/PowerupColorColorTemperature;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/PowerupColorColorTemperature;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/PowerupColorColorTemperature$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/PowerupColorMode {
+	public static final field Companion Lio/openhue/kmp/model/PowerupColorMode$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/PowerupColorMode;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/PowerupColorMode$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/PowerupColorMode$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-EnJmF1c (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-MIFZL9Y (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/PowerupColorMode$Companion {
+	public final fun getColor-jyQNR4A ()Ljava/lang/String;
+	public final fun getColorTemperature-jyQNR4A ()Ljava/lang/String;
+	public final fun getPrevious-jyQNR4A ()Ljava/lang/String;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/PowerupDimming {
 	public static final field Companion Lio/openhue/kmp/model/PowerupDimming$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Double;Lio/openhue/kmp/model/PowerupDimmingColor;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Double;Lio/openhue/kmp/model/PowerupDimmingColor;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-ClztR9A ()Ljava/lang/String;
-	public final fun component2 ()Ljava/lang/Double;
-	public final fun component3 ()Lio/openhue/kmp/model/PowerupDimmingColor;
-	public final fun copy-YIBKVb8 (Ljava/lang/String;Ljava/lang/Double;Lio/openhue/kmp/model/PowerupDimmingColor;)Lio/openhue/kmp/model/PowerupDimming;
-	public static synthetic fun copy-YIBKVb8$default (Lio/openhue/kmp/model/PowerupDimming;Ljava/lang/String;Ljava/lang/Double;Lio/openhue/kmp/model/PowerupDimmingColor;ILjava/lang/Object;)Lio/openhue/kmp/model/PowerupDimming;
+	public final fun component2 ()Lio/openhue/kmp/model/Dimming;
+	public final fun copy-YEdVR5o (Ljava/lang/String;Lio/openhue/kmp/model/Dimming;)Lio/openhue/kmp/model/PowerupDimming;
+	public static synthetic fun copy-YEdVR5o$default (Lio/openhue/kmp/model/PowerupDimming;Ljava/lang/String;Lio/openhue/kmp/model/Dimming;ILjava/lang/Object;)Lio/openhue/kmp/model/PowerupDimming;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getColor ()Lio/openhue/kmp/model/PowerupDimmingColor;
-	public final fun getDimming ()Ljava/lang/Double;
+	public final fun getDimming ()Lio/openhue/kmp/model/Dimming;
 	public final fun getMode-ClztR9A ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -6750,101 +7053,6 @@ public final synthetic class io/openhue/kmp/model/PowerupDimming$$serializer : k
 }
 
 public final class io/openhue/kmp/model/PowerupDimming$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/PowerupDimmingColor {
-	public static final field Companion Lio/openhue/kmp/model/PowerupDimmingColor$Companion;
-	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-L5xuGi8 ()Ljava/lang/String;
-	public final fun component2 ()Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;
-	public final fun copy-uRhCnog (Ljava/lang/String;Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;)Lio/openhue/kmp/model/PowerupDimmingColor;
-	public static synthetic fun copy-uRhCnog$default (Lio/openhue/kmp/model/PowerupDimmingColor;Ljava/lang/String;Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;ILjava/lang/Object;)Lio/openhue/kmp/model/PowerupDimmingColor;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getColorTemperature ()Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;
-	public final fun getMode-L5xuGi8 ()Ljava/lang/String;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/PowerupDimmingColor$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/PowerupDimmingColor$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/PowerupDimmingColor;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/PowerupDimmingColor;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/PowerupDimmingColor$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/PowerupDimmingColorColorTemperature {
-	public static final field Companion Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature$Companion;
-	public fun <init> ()V
-	public fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/Color;)V
-	public synthetic fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/Color;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Ljava/lang/Integer;
-	public final fun component2 ()Lio/openhue/kmp/model/Color;
-	public final fun copy (Ljava/lang/Integer;Lio/openhue/kmp/model/Color;)Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;Ljava/lang/Integer;Lio/openhue/kmp/model/Color;ILjava/lang/Object;)Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getColor ()Lio/openhue/kmp/model/Color;
-	public final fun getMirek ()Ljava/lang/Integer;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/PowerupDimmingColorColorTemperature$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/PowerupDimmingColorColorTemperature;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/PowerupDimmingColorColorTemperature$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/PowerupDimmingColorMode {
-	public static final field Companion Lio/openhue/kmp/model/PowerupDimmingColorMode$Companion;
-	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/PowerupDimmingColorMode;
-	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
-	public fun equals (Ljava/lang/Object;)Z
-	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
-	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
-	public final fun getValue ()Ljava/lang/String;
-	public fun hashCode ()I
-	public static fun hashCode-impl (Ljava/lang/String;)I
-	public fun toString ()Ljava/lang/String;
-	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
-	public final synthetic fun unbox-impl ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/PowerupDimmingColorMode$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/PowerupDimmingColorMode$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun deserialize-3PajO4Y (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public final fun serialize-O5Fteqg (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/PowerupDimmingColorMode$Companion {
-	public final fun getColor-sD36xKk ()Ljava/lang/String;
-	public final fun getColorTemperature-sD36xKk ()Ljava/lang/String;
-	public final fun getPrevious-sD36xKk ()Ljava/lang/String;
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -7851,13 +8059,75 @@ public final class io/openhue/kmp/model/RoomPut$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/SceneExtendedEffects {
+	public static final field Companion Lio/openhue/kmp/model/SceneExtendedEffects$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/openhue/kmp/model/SceneExtendedEffectsAction;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/SceneExtendedEffectsAction;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/openhue/kmp/model/SceneExtendedEffectsAction;
+	public final fun copy (Lio/openhue/kmp/model/SceneExtendedEffectsAction;)Lio/openhue/kmp/model/SceneExtendedEffects;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/SceneExtendedEffects;Lio/openhue/kmp/model/SceneExtendedEffectsAction;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneExtendedEffects;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAction ()Lio/openhue/kmp/model/SceneExtendedEffectsAction;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/SceneExtendedEffects$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/SceneExtendedEffects$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/SceneExtendedEffects;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/SceneExtendedEffects;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/SceneExtendedEffects$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/SceneExtendedEffectsAction {
+	public static final field Companion Lio/openhue/kmp/model/SceneExtendedEffectsAction$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-YRgH6XI ()Ljava/lang/String;
+	public final fun component2 ()Lio/openhue/kmp/model/EffectsV2Parameters;
+	public final fun copy-8aOvqwg (Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;)Lio/openhue/kmp/model/SceneExtendedEffectsAction;
+	public static synthetic fun copy-8aOvqwg$default (Lio/openhue/kmp/model/SceneExtendedEffectsAction;Ljava/lang/String;Lio/openhue/kmp/model/EffectsV2Parameters;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneExtendedEffectsAction;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEffect-YRgH6XI ()Ljava/lang/String;
+	public final fun getParameters ()Lio/openhue/kmp/model/EffectsV2Parameters;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/SceneExtendedEffectsAction$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/SceneExtendedEffectsAction$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/SceneExtendedEffectsAction;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/SceneExtendedEffectsAction;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/SceneExtendedEffectsAction$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/SceneGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/SceneGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/SceneLastActionsUpdate;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/SceneLastActionsUpdate;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component10 ()Ljava/lang/Boolean;
 	public final fun component11 ()Lio/openhue/kmp/model/SceneStatus;
+	public final fun component12 ()Lkotlinx/serialization/json/JsonObject;
+	public final fun component13 ()Lio/openhue/kmp/model/SceneLastActionsUpdate;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
@@ -7866,17 +8136,19 @@ public final class io/openhue/kmp/model/SceneGet : io/openhue/kmp/model/HueResou
 	public final fun component7 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component8 ()Lio/openhue/kmp/model/ScenePalette;
 	public final fun component9 ()Ljava/lang/Double;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;)Lio/openhue/kmp/model/SceneGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/SceneGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneGet;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/SceneLastActionsUpdate;)Lio/openhue/kmp/model/SceneGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/SceneGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Lio/openhue/kmp/model/SceneMetadata;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/ScenePalette;Ljava/lang/Double;Ljava/lang/Boolean;Lio/openhue/kmp/model/SceneStatus;Lkotlinx/serialization/json/JsonObject;Lio/openhue/kmp/model/SceneLastActionsUpdate;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getActions ()Ljava/util/List;
 	public final fun getAutoDynamic ()Ljava/lang/Boolean;
 	public final fun getGroup ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
+	public final fun getLastActionsUpdate ()Lio/openhue/kmp/model/SceneLastActionsUpdate;
 	public final fun getMetadata ()Lio/openhue/kmp/model/SceneMetadata;
 	public final fun getOwner ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun getPalette ()Lio/openhue/kmp/model/ScenePalette;
+	public final fun getRecall ()Lkotlinx/serialization/json/JsonObject;
 	public final fun getSpeed ()Ljava/lang/Double;
 	public final fun getStatus ()Lio/openhue/kmp/model/SceneStatus;
 	public fun getType ()Ljava/lang/String;
@@ -7896,6 +8168,35 @@ public final synthetic class io/openhue/kmp/model/SceneGet$$serializer : kotlinx
 }
 
 public final class io/openhue/kmp/model/SceneGet$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/SceneLastActionsUpdate {
+	public static final field Companion Lio/openhue/kmp/model/SceneLastActionsUpdate$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/openhue/kmp/model/SceneLastActionsUpdate;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/SceneLastActionsUpdate;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneLastActionsUpdate;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSource ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/SceneLastActionsUpdate$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/SceneLastActionsUpdate$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/SceneLastActionsUpdate;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/SceneLastActionsUpdate;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/SceneLastActionsUpdate$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -7935,19 +8236,21 @@ public final class io/openhue/kmp/model/SceneMetadata$Companion {
 public final class io/openhue/kmp/model/ScenePalette {
 	public static final field Companion Lio/openhue/kmp/model/ScenePalette$Companion;
 	public fun <init> ()V
-	public fun <init> (Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
-	public synthetic fun <init> (Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/util/List;
 	public final fun component2 ()Ljava/util/List;
 	public final fun component3 ()Ljava/util/List;
 	public final fun component4 ()Ljava/util/List;
-	public final fun copy (Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)Lio/openhue/kmp/model/ScenePalette;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/ScenePalette;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/ScenePalette;
+	public final fun component5 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)Lio/openhue/kmp/model/ScenePalette;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/ScenePalette;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/ScenePalette;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getColor ()Ljava/util/List;
 	public final fun getColorTemperature ()Ljava/util/List;
 	public final fun getDimming ()Ljava/util/List;
 	public final fun getEffects ()Ljava/util/List;
+	public final fun getEffectsV2 ()Ljava/util/List;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -8147,13 +8450,15 @@ public final class io/openhue/kmp/model/SceneRecallAction$Companion {
 public final class io/openhue/kmp/model/SceneStatus {
 	public static final field Companion Lio/openhue/kmp/model/SceneStatus$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-Fcs9Gpk ()Ljava/lang/String;
-	public final fun copy-m-cJZsA (Ljava/lang/String;)Lio/openhue/kmp/model/SceneStatus;
-	public static synthetic fun copy-m-cJZsA$default (Lio/openhue/kmp/model/SceneStatus;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneStatus;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy-NOzd1jk (Ljava/lang/String;Ljava/lang/String;)Lio/openhue/kmp/model/SceneStatus;
+	public static synthetic fun copy-NOzd1jk$default (Lio/openhue/kmp/model/SceneStatus;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/SceneStatus;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getActive-Fcs9Gpk ()Ljava/lang/String;
+	public final fun getLastRecall ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -9193,6 +9498,7 @@ public final class io/openhue/kmp/model/SupportedGradientMode$Companion {
 	public final fun getInterpolatedPalette-ik0jzqg ()Ljava/lang/String;
 	public final fun getInterpolatedPaletteMirrored-ik0jzqg ()Ljava/lang/String;
 	public final fun getRandomPixelated-ik0jzqg ()Ljava/lang/String;
+	public final fun getSegmentedPalette-ik0jzqg ()Ljava/lang/String;
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 

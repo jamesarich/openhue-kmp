@@ -9,6 +9,7 @@ import io.openhue.kmp.model.ActionPost
 import io.openhue.kmp.model.Color
 import io.openhue.kmp.model.Dimming
 import io.openhue.kmp.model.Gradient
+import io.openhue.kmp.model.GradientPoints
 import io.openhue.kmp.model.LightGet
 import io.openhue.kmp.model.ResourceIdentifier
 import io.openhue.kmp.model.ResourceIdentifierRtype
@@ -242,7 +243,9 @@ private fun LightGet.captured(): ActionActionPost {
         color = if (inWhiteMode || hasGradient) null else color?.xy?.let { Color(xy = it) },
         colorTemperature = colorTemperature?.mirek?.takeIf { inWhiteMode }
             ?.let { ActionActionColorTemperature(mirek = it) },
-        gradient = gradient?.takeIf { hasGradient }?.let { Gradient(points = it.points, mode = it.mode) },
+        gradient = gradient?.takeIf { hasGradient }?.let { g ->
+            Gradient(points = g.points?.map { GradientPoints(color = it.color) }, mode = g.mode)
+        },
         effects = effects?.status?.takeIf { it != SupportedEffects.NoEffect }?.let { ActionActionEffects(effect = it) },
     )
 }

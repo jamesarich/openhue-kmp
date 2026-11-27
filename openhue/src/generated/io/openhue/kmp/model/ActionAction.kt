@@ -24,4 +24,6 @@ public data class ActionAction(
      */
     @SerialName("effects")
     public val effects: ActionActionEffects? = null,
+    @SerialName("effects_v2")
+    public val effectsV2: SceneExtendedEffects? = null,
 )
