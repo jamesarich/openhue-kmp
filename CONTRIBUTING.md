@@ -243,13 +243,21 @@ Update the Toolchain wrapper by hand, since it pins a checksum:
 
 ## Known Toolchain issues
 
-- `allWarningsAsErrors` set module-wide breaks `publish`, so it is set per leaf platform.
+- `allWarningsAsErrors` set module-wide breaks `publish`, so it is set per leaf platform: shared
+  metadata compiles get a `-no-endorsed-libs` warning, still passed on Toolchain `main`.
+- Kotlin `-dev-` and Ktor `-eap` builds are not on Maven Central. Move both to stable releases
+  before the first Central release, or consumers cannot resolve the published POMs.
 - JVM and Android tests run on the Toolchain's Kotlin 2.4 stdlib, so library code avoids
   2.5-only stdlib APIs.
 - Tests cannot read files on the iOS simulator, so `codegen-plugin` embeds
   `openhue/testResources/` as Kotlin constants.
 - On Linux, `build` skips Apple targets without a warning.
 - The klib half of the `abi` check reads release klibs: run `build -v release` on the Mac first.
+  It finds them under the internal `build/tasks/_<module>_compile<Target>Release` directories,
+  since plugins can reference only JVM artifacts, so a Toolchain update can move them.
+- Plugins see only a module's common settings, and `module.compileClasspath` leaves out sibling
+  modules: detekt and Dokka take those jars through `localJars`. `kotlin.languageVersion` is
+  `null` unless set, so detekt's `--language-version` is written in `detekt-plugin`.
 - The Mac needs Xcode's first-launch setup before any Apple build.
 - detekt analyzes only JVM main sources, and it does not load compiler plugins, so in `openhue`
   calls to generated `serializer()` functions stay unresolved and type-aware rules are weaker.
