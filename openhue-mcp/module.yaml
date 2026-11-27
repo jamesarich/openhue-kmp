@@ -14,6 +14,7 @@ dependencies:
 
 test-dependencies:
   - //openhue-testing
+  - $libs.ktor.client.mock
   - $libs.mcp.client
   - $libs.mcp.testing
   - $libs.kotlinx.coroutines.test

@@ -9,7 +9,7 @@ apply:
 
 dependencies:
   - //openhue: exported
-  - $libs.ktor.client.mock: exported
+  - $libs.ktor.client.mock
 
 test-dependencies:
   - $libs.kotlinx.coroutines.test
