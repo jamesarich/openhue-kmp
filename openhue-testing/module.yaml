@@ -9,7 +9,7 @@ apply:
   - //publishing.module-template.yaml
 
 dependencies:
-  - ../openhue: exported
+  - //openhue: exported
   - $libs.ktor.client.mock: exported
 
 test-dependencies:

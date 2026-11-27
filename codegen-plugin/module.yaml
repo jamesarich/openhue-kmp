@@ -1,7 +1,7 @@
 product: jvm/amper-plugin
 
 dependencies:
-  - ../codegen
+  - //codegen
 
 pluginInfo:
   settingsClass: io.openhue.codegen.plugin.Settings

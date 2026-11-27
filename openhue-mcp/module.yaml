@@ -10,11 +10,11 @@ apply:
   - //publishing.module-template.yaml
 
 dependencies:
-  - ../openhue: exported
+  - //openhue: exported
   - $libs.mcp.server: exported
 
 test-dependencies:
-  - ../openhue-testing
+  - //openhue-testing
   - $libs.mcp.client
   - $libs.mcp.testing
   - $libs.kotlinx.coroutines.test

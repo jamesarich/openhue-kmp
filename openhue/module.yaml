@@ -29,7 +29,7 @@ dependencies@apple:
   - $libs.ktor.client.darwin
 
 test-dependencies:
-  - ../openhue-testing
+  - //openhue-testing
   - $libs.ktor.client.mock
   - $libs.kotlinx.coroutines.test
 

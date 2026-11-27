@@ -4,9 +4,9 @@ apply:
   - //common.module-template.yaml
 
 dependencies:
-  - ../../openhue
-  - ../../openhue-credentials
-  - ../../openhue-entertainment
+  - //openhue
+  - //openhue-credentials
+  - //openhue-entertainment
 
 plugins:
   detekt-plugin:
