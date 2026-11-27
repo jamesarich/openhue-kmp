@@ -5,8 +5,7 @@ product:
 description: Kotlin Multiplatform client for the Philips Hue bridge CLIP v2 API.
 
 apply:
-  - //common.module-template.yaml
-  - //publishing.module-template.yaml
+  - //library.module-template.yaml
 
 aliases:
   - jvmAndAndroid: [jvm, android]
@@ -39,38 +38,15 @@ test-dependencies@jvm:
 
 settings:
   kotlin:
-    explicitApi: strict
     optIns: [kotlinx.serialization.ExperimentalSerializationApi]
-    serialization:
-      enabled: true
   android:
     namespace: io.openhue.kmp
-    minSdk: 26
   publishing:
     artifactId: openhue-kmp
     pom:
       name: openhue-kmp
 
-# -Werror on leaf platforms only: shared-fragment metadata compilation gets a CLI warning
-# ('-no-endorsed-libs' was removed in Kotlin 2.4.20) that -Werror would turn fatal.
-settings@jvm:
-  kotlin:
-    allWarningsAsErrors: true
-settings@android:
-  kotlin:
-    allWarningsAsErrors: true
-settings@iosArm64:
-  kotlin:
-    allWarningsAsErrors: true
-settings@iosSimulatorArm64:
-  kotlin:
-    allWarningsAsErrors: true
-settings@macosArm64:
-  kotlin:
-    allWarningsAsErrors: true
-
 plugins:
-  abi-plugin: enabled
   codegen-plugin: enabled
   detekt-plugin: enabled
   docs-plugin:

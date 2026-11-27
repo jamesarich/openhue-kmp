@@ -5,8 +5,7 @@ product:
 description: Secure credential stores for openhue-kmp - Android Keystore, Apple Keychain and an owner-only file on the JVM.
 
 apply:
-  - //common.module-template.yaml
-  - //publishing.module-template.yaml
+  - //library.module-template.yaml
 
 dependencies:
   - //openhue: exported
@@ -17,37 +16,14 @@ test-dependencies:
   - $libs.kotlinx.coroutines.test
 
 settings:
-  kotlin:
-    explicitApi: strict
-    serialization:
-      enabled: true
   android:
     namespace: io.openhue.kmp.credentials
-    minSdk: 26
   publishing:
     artifactId: openhue-kmp-credentials
     pom:
       name: openhue-kmp-credentials
 
-# -Werror on leaf platforms only (see openhue/module.yaml).
-settings@jvm:
-  kotlin:
-    allWarningsAsErrors: true
-settings@android:
-  kotlin:
-    allWarningsAsErrors: true
-settings@iosArm64:
-  kotlin:
-    allWarningsAsErrors: true
-settings@iosSimulatorArm64:
-  kotlin:
-    allWarningsAsErrors: true
-settings@macosArm64:
-  kotlin:
-    allWarningsAsErrors: true
-
 plugins:
-  abi-plugin: enabled
   detekt-plugin:
     enabled: true
     localJars:

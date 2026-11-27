@@ -50,6 +50,7 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 | `detekt-plugin/` | Toolchain plugin: the `detekt` check and `updateDetektBaseline`. |
 | `docs-plugin/` | Toolchain plugin: the `docs` command (Dokka). |
 | `config/detekt/` | detekt configuration. |
+| `library.module-template.yaml` | Settings every published library module shares: explicit API, serialization, `minSdk`, per-platform `-Werror` and the `abi` check. |
 | `libs.versions.toml` | Library versions. Kotlin and kotlinx.serialization versions live in `common.module-template.yaml`. |
 | `samples/cli/` | A JVM command-line client, used for live testing, fixture recording and streaming to an entertainment area. |
 | `samples/android/` | An Android app that checks bridge TLS trust on a real device. |
