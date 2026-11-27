@@ -28,4 +28,7 @@ interface DetektInputs {
     val localJars: List<CompilationArtifact>
     val detektClasspath: Classpath
     val configFile: Path
+
+    /** The module's `settings.jvm.release`, passed to detekt as `--jvm-target`. */
+    val jvmTarget: Int?
 }

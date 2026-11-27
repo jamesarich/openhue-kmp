@@ -104,7 +104,8 @@ The compiler runs with `-Xreturn-value-checker=full`, and the library modules tr
 errors on every platform.
 
 detekt runs with no baseline. Fix a finding, or, when the code is right as written, suppress it at
-the site with `@Suppress("<Rule>")` and a one-line reason.
+the site with `@Suppress("<Rule>")` and a one-line reason. Set `DETEKT_DEBUG=1` to pass `--debug`
+to detekt.
 
 ## API docs
 

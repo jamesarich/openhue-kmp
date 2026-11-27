@@ -8,6 +8,7 @@ tasks:
         detektClasspath:
           - $libs.detekt.cli
         configFile: ${project.rootDir}/${pluginSettings.configPath}
+        jvmTarget: ${module.settings.jvm.release}
       baselineFile: ${project.rootDir}/${pluginSettings.baselineDir}/baseline-${module.name}.xml
       reportDir: ${taskOutputDir}
 
