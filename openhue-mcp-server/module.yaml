@@ -4,8 +4,8 @@ apply:
   - //common.module-template.yaml
 
 dependencies:
-  - ../openhue-mcp
-  - ../openhue-credentials
+  - //openhue-mcp
+  - //openhue-credentials
   - $libs.ktor.server.core
   - $libs.ktor.server.cio
 

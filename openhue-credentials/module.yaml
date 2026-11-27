@@ -9,11 +9,11 @@ apply:
   - //publishing.module-template.yaml
 
 dependencies:
-  - ../openhue: exported
+  - //openhue: exported
   - $kotlin.serialization.json
 
 test-dependencies:
-  - ../openhue-testing
+  - //openhue-testing
   - $libs.kotlinx.coroutines.test
 
 settings:

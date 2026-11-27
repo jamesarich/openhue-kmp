@@ -4,8 +4,8 @@ apply:
   - //common.module-template.yaml
 
 dependencies:
-  - ../../openhue
-  - ../../openhue-credentials
+  - //openhue
+  - //openhue-credentials
 
 settings:
   android:

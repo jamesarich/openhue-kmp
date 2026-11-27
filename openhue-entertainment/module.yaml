@@ -12,12 +12,12 @@ aliases:
   - jvmAndAndroid: [jvm, android]
 
 dependencies:
-  - ../openhue: exported
+  - //openhue: exported
   - $libs.cryptography.core
   - $libs.cryptography.provider.optimal
 
 test-dependencies:
-  - ../openhue-testing
+  - //openhue-testing
   - $libs.kotlinx.coroutines.test
 
 # An independent DTLS server to interoperate with.
