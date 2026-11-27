@@ -5,8 +5,7 @@ product:
 description: In-memory fake Hue bridge for testing code that uses openhue-kmp.
 
 apply:
-  - //common.module-template.yaml
-  - //publishing.module-template.yaml
+  - //library.module-template.yaml
 
 dependencies:
   - //openhue: exported
@@ -16,37 +15,14 @@ test-dependencies:
   - $libs.kotlinx.coroutines.test
 
 settings:
-  kotlin:
-    explicitApi: strict
-    serialization:
-      enabled: true
   android:
     namespace: io.openhue.kmp.testing
-    minSdk: 26
   publishing:
     artifactId: openhue-kmp-testing
     pom:
       name: openhue-kmp-testing
 
-# -Werror on leaf platforms only (see openhue/module.yaml).
-settings@jvm:
-  kotlin:
-    allWarningsAsErrors: true
-settings@android:
-  kotlin:
-    allWarningsAsErrors: true
-settings@iosArm64:
-  kotlin:
-    allWarningsAsErrors: true
-settings@iosSimulatorArm64:
-  kotlin:
-    allWarningsAsErrors: true
-settings@macosArm64:
-  kotlin:
-    allWarningsAsErrors: true
-
 plugins:
-  abi-plugin: enabled
   detekt-plugin:
     enabled: true
     localJars:

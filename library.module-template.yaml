@@ -1,0 +1,33 @@
+# Shared by the published Kotlin Multiplatform library modules.
+apply:
+  - //common.module-template.yaml
+  - //publishing.module-template.yaml
+
+settings:
+  kotlin:
+    explicitApi: strict
+    serialization:
+      enabled: true
+  android:
+    minSdk: 26
+
+# -Werror on leaf platforms only: shared-fragment metadata compilation gets a CLI warning
+# ('-no-endorsed-libs' was removed in Kotlin 2.4.20) that -Werror would turn fatal.
+settings@jvm:
+  kotlin:
+    allWarningsAsErrors: true
+settings@android:
+  kotlin:
+    allWarningsAsErrors: true
+settings@iosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+settings@iosSimulatorArm64:
+  kotlin:
+    allWarningsAsErrors: true
+settings@macosArm64:
+  kotlin:
+    allWarningsAsErrors: true
+
+plugins:
+  abi-plugin: enabled
