@@ -7,6 +7,7 @@ import kotlin.String
 import kotlin.collections.List
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonObject
 
 @Serializable
 public data class SceneGet(
@@ -47,4 +48,14 @@ public data class SceneGet(
     public val autoDynamic: Boolean? = null,
     @SerialName("status")
     public val status: SceneStatus? = null,
+    /**
+     * Empty on GET. Recall the scene through ScenePut.
+     */
+    @SerialName("recall")
+    public val recall: JsonObject? = null,
+    /**
+     * What last changed the scene actions.
+     */
+    @SerialName("last_actions_update")
+    public val lastActionsUpdate: SceneLastActionsUpdate? = null,
 ) : HueResource

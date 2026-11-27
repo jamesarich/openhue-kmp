@@ -5,7 +5,6 @@ import kotlin.Int
 import kotlin.collections.List
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
-import kotlinx.serialization.json.JsonObject
 
 @Serializable
 public data class LightGradient(
@@ -13,7 +12,7 @@ public data class LightGradient(
      * Collection of gradients points. For control of the gradient points through a PUT a minimum of 2 points need to be provided.
      */
     @SerialName("points")
-    public val points: List<JsonObject>? = null,
+    public val points: List<LightGradientPoints>? = null,
     @SerialName("mode")
     public val mode: SupportedGradientMode? = null,
     /**

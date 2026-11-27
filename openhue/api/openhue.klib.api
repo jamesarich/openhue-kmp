@@ -521,7 +521,7 @@ final class io.openhue.kmp.discovery/DiscoveredBridge { // io.openhue.kmp.discov
 }
 
 final class io.openhue.kmp.model/ActionAction { // io.openhue.kmp.model/ActionAction|null[0]
-    constructor <init>(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ...) // io.openhue.kmp.model/ActionAction.<init>|<init>(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?){}[0]
+    constructor <init>(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ..., io.openhue.kmp.model/SceneExtendedEffects? = ...) // io.openhue.kmp.model/ActionAction.<init>|<init>(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?;io.openhue.kmp.model.SceneExtendedEffects?){}[0]
 
     final val color // io.openhue.kmp.model/ActionAction.color|{}color[0]
         final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/ActionAction.color.<get-color>|<get-color>(){}[0]
@@ -531,6 +531,8 @@ final class io.openhue.kmp.model/ActionAction { // io.openhue.kmp.model/ActionAc
         final fun <get-dimming>(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/ActionAction.dimming.<get-dimming>|<get-dimming>(){}[0]
     final val effects // io.openhue.kmp.model/ActionAction.effects|{}effects[0]
         final fun <get-effects>(): io.openhue.kmp.model/ActionActionEffects? // io.openhue.kmp.model/ActionAction.effects.<get-effects>|<get-effects>(){}[0]
+    final val effectsV2 // io.openhue.kmp.model/ActionAction.effectsV2|{}effectsV2[0]
+        final fun <get-effectsV2>(): io.openhue.kmp.model/SceneExtendedEffects? // io.openhue.kmp.model/ActionAction.effectsV2.<get-effectsV2>|<get-effectsV2>(){}[0]
     final val gradient // io.openhue.kmp.model/ActionAction.gradient|{}gradient[0]
         final fun <get-gradient>(): io.openhue.kmp.model/Gradient? // io.openhue.kmp.model/ActionAction.gradient.<get-gradient>|<get-gradient>(){}[0]
     final val on // io.openhue.kmp.model/ActionAction.on|{}on[0]
@@ -542,7 +544,8 @@ final class io.openhue.kmp.model/ActionAction { // io.openhue.kmp.model/ActionAc
     final fun component4(): io.openhue.kmp.model/ColorTemperature? // io.openhue.kmp.model/ActionAction.component4|component4(){}[0]
     final fun component5(): io.openhue.kmp.model/Gradient? // io.openhue.kmp.model/ActionAction.component5|component5(){}[0]
     final fun component6(): io.openhue.kmp.model/ActionActionEffects? // io.openhue.kmp.model/ActionAction.component6|component6(){}[0]
-    final fun copy(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ...): io.openhue.kmp.model/ActionAction // io.openhue.kmp.model/ActionAction.copy|copy(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?){}[0]
+    final fun component7(): io.openhue.kmp.model/SceneExtendedEffects? // io.openhue.kmp.model/ActionAction.component7|component7(){}[0]
+    final fun copy(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ..., io.openhue.kmp.model/SceneExtendedEffects? = ...): io.openhue.kmp.model/ActionAction // io.openhue.kmp.model/ActionAction.copy|copy(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?;io.openhue.kmp.model.SceneExtendedEffects?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ActionAction.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ActionAction.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ActionAction.toString|toString(){}[0]
@@ -614,7 +617,7 @@ final class io.openhue.kmp.model/ActionActionEffects { // io.openhue.kmp.model/A
 }
 
 final class io.openhue.kmp.model/ActionActionPost { // io.openhue.kmp.model/ActionActionPost|null[0]
-    constructor <init>(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ActionActionColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ..., io.openhue.kmp.model/Dynamics? = ...) // io.openhue.kmp.model/ActionActionPost.<init>|<init>(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ActionActionColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?;io.openhue.kmp.model.Dynamics?){}[0]
+    constructor <init>(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ActionActionColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ..., io.openhue.kmp.model/SceneExtendedEffects? = ..., io.openhue.kmp.model/Dynamics? = ...) // io.openhue.kmp.model/ActionActionPost.<init>|<init>(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ActionActionColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?;io.openhue.kmp.model.SceneExtendedEffects?;io.openhue.kmp.model.Dynamics?){}[0]
 
     final val color // io.openhue.kmp.model/ActionActionPost.color|{}color[0]
         final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/ActionActionPost.color.<get-color>|<get-color>(){}[0]
@@ -626,6 +629,8 @@ final class io.openhue.kmp.model/ActionActionPost { // io.openhue.kmp.model/Acti
         final fun <get-dynamics>(): io.openhue.kmp.model/Dynamics? // io.openhue.kmp.model/ActionActionPost.dynamics.<get-dynamics>|<get-dynamics>(){}[0]
     final val effects // io.openhue.kmp.model/ActionActionPost.effects|{}effects[0]
         final fun <get-effects>(): io.openhue.kmp.model/ActionActionEffects? // io.openhue.kmp.model/ActionActionPost.effects.<get-effects>|<get-effects>(){}[0]
+    final val effectsV2 // io.openhue.kmp.model/ActionActionPost.effectsV2|{}effectsV2[0]
+        final fun <get-effectsV2>(): io.openhue.kmp.model/SceneExtendedEffects? // io.openhue.kmp.model/ActionActionPost.effectsV2.<get-effectsV2>|<get-effectsV2>(){}[0]
     final val gradient // io.openhue.kmp.model/ActionActionPost.gradient|{}gradient[0]
         final fun <get-gradient>(): io.openhue.kmp.model/Gradient? // io.openhue.kmp.model/ActionActionPost.gradient.<get-gradient>|<get-gradient>(){}[0]
     final val on // io.openhue.kmp.model/ActionActionPost.on|{}on[0]
@@ -637,8 +642,9 @@ final class io.openhue.kmp.model/ActionActionPost { // io.openhue.kmp.model/Acti
     final fun component4(): io.openhue.kmp.model/ActionActionColorTemperature? // io.openhue.kmp.model/ActionActionPost.component4|component4(){}[0]
     final fun component5(): io.openhue.kmp.model/Gradient? // io.openhue.kmp.model/ActionActionPost.component5|component5(){}[0]
     final fun component6(): io.openhue.kmp.model/ActionActionEffects? // io.openhue.kmp.model/ActionActionPost.component6|component6(){}[0]
-    final fun component7(): io.openhue.kmp.model/Dynamics? // io.openhue.kmp.model/ActionActionPost.component7|component7(){}[0]
-    final fun copy(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ActionActionColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ..., io.openhue.kmp.model/Dynamics? = ...): io.openhue.kmp.model/ActionActionPost // io.openhue.kmp.model/ActionActionPost.copy|copy(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ActionActionColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?;io.openhue.kmp.model.Dynamics?){}[0]
+    final fun component7(): io.openhue.kmp.model/SceneExtendedEffects? // io.openhue.kmp.model/ActionActionPost.component7|component7(){}[0]
+    final fun component8(): io.openhue.kmp.model/Dynamics? // io.openhue.kmp.model/ActionActionPost.component8|component8(){}[0]
+    final fun copy(io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/Color? = ..., io.openhue.kmp.model/ActionActionColorTemperature? = ..., io.openhue.kmp.model/Gradient? = ..., io.openhue.kmp.model/ActionActionEffects? = ..., io.openhue.kmp.model/SceneExtendedEffects? = ..., io.openhue.kmp.model/Dynamics? = ...): io.openhue.kmp.model/ActionActionPost // io.openhue.kmp.model/ActionActionPost.copy|copy(io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.Color?;io.openhue.kmp.model.ActionActionColorTemperature?;io.openhue.kmp.model.Gradient?;io.openhue.kmp.model.ActionActionEffects?;io.openhue.kmp.model.SceneExtendedEffects?;io.openhue.kmp.model.Dynamics?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ActionActionPost.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ActionActionPost.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ActionActionPost.toString|toString(){}[0]
@@ -2983,16 +2989,19 @@ final class io.openhue.kmp.model/ExtendedEffects { // io.openhue.kmp.model/Exten
 }
 
 final class io.openhue.kmp.model/ExtendedEffectsAction { // io.openhue.kmp.model/ExtendedEffectsAction|null[0]
-    constructor <init>(io.openhue.kmp.model/SupportedEffects? = ..., io.openhue.kmp.model/EffectsV2Parameters? = ...) // io.openhue.kmp.model/ExtendedEffectsAction.<init>|<init>(io.openhue.kmp.model.SupportedEffects?;io.openhue.kmp.model.EffectsV2Parameters?){}[0]
+    constructor <init>(io.openhue.kmp.model/SupportedEffects? = ..., io.openhue.kmp.model/EffectsV2Parameters? = ..., kotlin.collections/List<io.openhue.kmp.model/SupportedEffects>? = ...) // io.openhue.kmp.model/ExtendedEffectsAction.<init>|<init>(io.openhue.kmp.model.SupportedEffects?;io.openhue.kmp.model.EffectsV2Parameters?;kotlin.collections.List<io.openhue.kmp.model.SupportedEffects>?){}[0]
 
     final val effect // io.openhue.kmp.model/ExtendedEffectsAction.effect|{}effect[0]
         final fun <get-effect>(): io.openhue.kmp.model/SupportedEffects? // io.openhue.kmp.model/ExtendedEffectsAction.effect.<get-effect>|<get-effect>(){}[0]
+    final val effectValues // io.openhue.kmp.model/ExtendedEffectsAction.effectValues|{}effectValues[0]
+        final fun <get-effectValues>(): kotlin.collections/List<io.openhue.kmp.model/SupportedEffects>? // io.openhue.kmp.model/ExtendedEffectsAction.effectValues.<get-effectValues>|<get-effectValues>(){}[0]
     final val parameters // io.openhue.kmp.model/ExtendedEffectsAction.parameters|{}parameters[0]
         final fun <get-parameters>(): io.openhue.kmp.model/EffectsV2Parameters? // io.openhue.kmp.model/ExtendedEffectsAction.parameters.<get-parameters>|<get-parameters>(){}[0]
 
     final fun component1(): io.openhue.kmp.model/SupportedEffects? // io.openhue.kmp.model/ExtendedEffectsAction.component1|component1(){}[0]
     final fun component2(): io.openhue.kmp.model/EffectsV2Parameters? // io.openhue.kmp.model/ExtendedEffectsAction.component2|component2(){}[0]
-    final fun copy(io.openhue.kmp.model/SupportedEffects? = ..., io.openhue.kmp.model/EffectsV2Parameters? = ...): io.openhue.kmp.model/ExtendedEffectsAction // io.openhue.kmp.model/ExtendedEffectsAction.copy|copy(io.openhue.kmp.model.SupportedEffects?;io.openhue.kmp.model.EffectsV2Parameters?){}[0]
+    final fun component3(): kotlin.collections/List<io.openhue.kmp.model/SupportedEffects>? // io.openhue.kmp.model/ExtendedEffectsAction.component3|component3(){}[0]
+    final fun copy(io.openhue.kmp.model/SupportedEffects? = ..., io.openhue.kmp.model/EffectsV2Parameters? = ..., kotlin.collections/List<io.openhue.kmp.model/SupportedEffects>? = ...): io.openhue.kmp.model/ExtendedEffectsAction // io.openhue.kmp.model/ExtendedEffectsAction.copy|copy(io.openhue.kmp.model.SupportedEffects?;io.openhue.kmp.model.EffectsV2Parameters?;kotlin.collections.List<io.openhue.kmp.model.SupportedEffects>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ExtendedEffectsAction.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ExtendedEffectsAction.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ExtendedEffectsAction.toString|toString(){}[0]
@@ -3007,6 +3016,8 @@ final class io.openhue.kmp.model/ExtendedEffectsAction { // io.openhue.kmp.model
     }
 
     final object Companion { // io.openhue.kmp.model/ExtendedEffectsAction.Companion|null[0]
+        final val $childSerializers // io.openhue.kmp.model/ExtendedEffectsAction.Companion.$childSerializers|{}$childSerializers[0]
+
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/ExtendedEffectsAction> // io.openhue.kmp.model/ExtendedEffectsAction.Companion.serializer|serializer(){}[0]
     }
 }
@@ -3206,16 +3217,16 @@ final class io.openhue.kmp.model/GeolocationPut { // io.openhue.kmp.model/Geoloc
 }
 
 final class io.openhue.kmp.model/Gradient { // io.openhue.kmp.model/Gradient|null[0]
-    constructor <init>(kotlin.collections/List<kotlinx.serialization.json/JsonObject>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ...) // io.openhue.kmp.model/Gradient.<init>|<init>(kotlin.collections.List<kotlinx.serialization.json.JsonObject>?;io.openhue.kmp.model.SupportedGradientMode?){}[0]
+    constructor <init>(kotlin.collections/List<io.openhue.kmp.model/GradientPoints>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ...) // io.openhue.kmp.model/Gradient.<init>|<init>(kotlin.collections.List<io.openhue.kmp.model.GradientPoints>?;io.openhue.kmp.model.SupportedGradientMode?){}[0]
 
     final val mode // io.openhue.kmp.model/Gradient.mode|{}mode[0]
         final fun <get-mode>(): io.openhue.kmp.model/SupportedGradientMode? // io.openhue.kmp.model/Gradient.mode.<get-mode>|<get-mode>(){}[0]
     final val points // io.openhue.kmp.model/Gradient.points|{}points[0]
-        final fun <get-points>(): kotlin.collections/List<kotlinx.serialization.json/JsonObject>? // io.openhue.kmp.model/Gradient.points.<get-points>|<get-points>(){}[0]
+        final fun <get-points>(): kotlin.collections/List<io.openhue.kmp.model/GradientPoints>? // io.openhue.kmp.model/Gradient.points.<get-points>|<get-points>(){}[0]
 
-    final fun component1(): kotlin.collections/List<kotlinx.serialization.json/JsonObject>? // io.openhue.kmp.model/Gradient.component1|component1(){}[0]
+    final fun component1(): kotlin.collections/List<io.openhue.kmp.model/GradientPoints>? // io.openhue.kmp.model/Gradient.component1|component1(){}[0]
     final fun component2(): io.openhue.kmp.model/SupportedGradientMode? // io.openhue.kmp.model/Gradient.component2|component2(){}[0]
-    final fun copy(kotlin.collections/List<kotlinx.serialization.json/JsonObject>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ...): io.openhue.kmp.model/Gradient // io.openhue.kmp.model/Gradient.copy|copy(kotlin.collections.List<kotlinx.serialization.json.JsonObject>?;io.openhue.kmp.model.SupportedGradientMode?){}[0]
+    final fun copy(kotlin.collections/List<io.openhue.kmp.model/GradientPoints>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ...): io.openhue.kmp.model/Gradient // io.openhue.kmp.model/Gradient.copy|copy(kotlin.collections.List<io.openhue.kmp.model.GradientPoints>?;io.openhue.kmp.model.SupportedGradientMode?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/Gradient.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/Gradient.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/Gradient.toString|toString(){}[0]
@@ -3233,6 +3244,32 @@ final class io.openhue.kmp.model/Gradient { // io.openhue.kmp.model/Gradient|nul
         final val $childSerializers // io.openhue.kmp.model/Gradient.Companion.$childSerializers|{}$childSerializers[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/Gradient> // io.openhue.kmp.model/Gradient.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/GradientPoints { // io.openhue.kmp.model/GradientPoints|null[0]
+    constructor <init>(io.openhue.kmp.model/Color? = ...) // io.openhue.kmp.model/GradientPoints.<init>|<init>(io.openhue.kmp.model.Color?){}[0]
+
+    final val color // io.openhue.kmp.model/GradientPoints.color|{}color[0]
+        final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/GradientPoints.color.<get-color>|<get-color>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/GradientPoints.component1|component1(){}[0]
+    final fun copy(io.openhue.kmp.model/Color? = ...): io.openhue.kmp.model/GradientPoints // io.openhue.kmp.model/GradientPoints.copy|copy(io.openhue.kmp.model.Color?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/GradientPoints.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/GradientPoints.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/GradientPoints.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/GradientPoints> { // io.openhue.kmp.model/GradientPoints.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/GradientPoints.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/GradientPoints.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/GradientPoints.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/GradientPoints // io.openhue.kmp.model/GradientPoints.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/GradientPoints) // io.openhue.kmp.model/GradientPoints.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.GradientPoints){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/GradientPoints.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/GradientPoints> // io.openhue.kmp.model/GradientPoints.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -3265,12 +3302,22 @@ final class io.openhue.kmp.model/GroupedLightAlert { // io.openhue.kmp.model/Gro
 }
 
 final class io.openhue.kmp.model/GroupedLightGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/GroupedLightGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/GroupedLightAlert? = ..., io.openhue.kmp.model/GroupedLightSignaling? = ...) // io.openhue.kmp.model/GroupedLightGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.GroupedLightAlert?;io.openhue.kmp.model.GroupedLightSignaling?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/GroupedLightAlert? = ..., io.openhue.kmp.model/GroupedLightSignaling? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ...) // io.openhue.kmp.model/GroupedLightGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.GroupedLightAlert?;io.openhue.kmp.model.GroupedLightSignaling?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?){}[0]
 
     final val alert // io.openhue.kmp.model/GroupedLightGet.alert|{}alert[0]
         final fun <get-alert>(): io.openhue.kmp.model/GroupedLightAlert? // io.openhue.kmp.model/GroupedLightGet.alert.<get-alert>|<get-alert>(){}[0]
+    final val color // io.openhue.kmp.model/GroupedLightGet.color|{}color[0]
+        final fun <get-color>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.color.<get-color>|<get-color>(){}[0]
+    final val colorTemperature // io.openhue.kmp.model/GroupedLightGet.colorTemperature|{}colorTemperature[0]
+        final fun <get-colorTemperature>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.colorTemperature.<get-colorTemperature>|<get-colorTemperature>(){}[0]
+    final val colorTemperatureDelta // io.openhue.kmp.model/GroupedLightGet.colorTemperatureDelta|{}colorTemperatureDelta[0]
+        final fun <get-colorTemperatureDelta>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.colorTemperatureDelta.<get-colorTemperatureDelta>|<get-colorTemperatureDelta>(){}[0]
     final val dimming // io.openhue.kmp.model/GroupedLightGet.dimming|{}dimming[0]
         final fun <get-dimming>(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/GroupedLightGet.dimming.<get-dimming>|<get-dimming>(){}[0]
+    final val dimmingDelta // io.openhue.kmp.model/GroupedLightGet.dimmingDelta|{}dimmingDelta[0]
+        final fun <get-dimmingDelta>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.dimmingDelta.<get-dimmingDelta>|<get-dimmingDelta>(){}[0]
+    final val dynamics // io.openhue.kmp.model/GroupedLightGet.dynamics|{}dynamics[0]
+        final fun <get-dynamics>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.dynamics.<get-dynamics>|<get-dynamics>(){}[0]
     final val id // io.openhue.kmp.model/GroupedLightGet.id|{}id[0]
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/GroupedLightGet.id.<get-id>|<get-id>(){}[0]
     final val idV1 // io.openhue.kmp.model/GroupedLightGet.idV1|{}idV1[0]
@@ -3285,6 +3332,10 @@ final class io.openhue.kmp.model/GroupedLightGet : io.openhue.kmp.model/HueResou
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/GroupedLightGet.type.<get-type>|<get-type>(){}[0]
 
     final fun component1(): kotlin/String // io.openhue.kmp.model/GroupedLightGet.component1|component1(){}[0]
+    final fun component10(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.component10|component10(){}[0]
+    final fun component11(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.component11|component11(){}[0]
+    final fun component12(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.component12|component12(){}[0]
+    final fun component13(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.component13|component13(){}[0]
     final fun component2(): kotlin/String // io.openhue.kmp.model/GroupedLightGet.component2|component2(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/GroupedLightGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/GroupedLightGet.component4|component4(){}[0]
@@ -3292,7 +3343,8 @@ final class io.openhue.kmp.model/GroupedLightGet : io.openhue.kmp.model/HueResou
     final fun component6(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/GroupedLightGet.component6|component6(){}[0]
     final fun component7(): io.openhue.kmp.model/GroupedLightAlert? // io.openhue.kmp.model/GroupedLightGet.component7|component7(){}[0]
     final fun component8(): io.openhue.kmp.model/GroupedLightSignaling? // io.openhue.kmp.model/GroupedLightGet.component8|component8(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/GroupedLightAlert? = ..., io.openhue.kmp.model/GroupedLightSignaling? = ...): io.openhue.kmp.model/GroupedLightGet // io.openhue.kmp.model/GroupedLightGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.GroupedLightAlert?;io.openhue.kmp.model.GroupedLightSignaling?){}[0]
+    final fun component9(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/GroupedLightGet.component9|component9(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/GroupedLightAlert? = ..., io.openhue.kmp.model/GroupedLightSignaling? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ...): io.openhue.kmp.model/GroupedLightGet // io.openhue.kmp.model/GroupedLightGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.On?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.GroupedLightAlert?;io.openhue.kmp.model.GroupedLightSignaling?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/GroupedLightGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/GroupedLightGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/GroupedLightGet.toString|toString(){}[0]
@@ -3801,6 +3853,128 @@ final class io.openhue.kmp.model/LightColorTemperatureMirekSchema { // io.openhu
     }
 }
 
+final class io.openhue.kmp.model/LightContentConfiguration { // io.openhue.kmp.model/LightContentConfiguration|null[0]
+    constructor <init>(io.openhue.kmp.model/LightContentConfigurationOrientation? = ..., io.openhue.kmp.model/LightContentConfigurationOrder? = ..., io.openhue.kmp.model/LightContentConfigurationAssociation? = ...) // io.openhue.kmp.model/LightContentConfiguration.<init>|<init>(io.openhue.kmp.model.LightContentConfigurationOrientation?;io.openhue.kmp.model.LightContentConfigurationOrder?;io.openhue.kmp.model.LightContentConfigurationAssociation?){}[0]
+
+    final val association // io.openhue.kmp.model/LightContentConfiguration.association|{}association[0]
+        final fun <get-association>(): io.openhue.kmp.model/LightContentConfigurationAssociation? // io.openhue.kmp.model/LightContentConfiguration.association.<get-association>|<get-association>(){}[0]
+    final val order // io.openhue.kmp.model/LightContentConfiguration.order|{}order[0]
+        final fun <get-order>(): io.openhue.kmp.model/LightContentConfigurationOrder? // io.openhue.kmp.model/LightContentConfiguration.order.<get-order>|<get-order>(){}[0]
+    final val orientation // io.openhue.kmp.model/LightContentConfiguration.orientation|{}orientation[0]
+        final fun <get-orientation>(): io.openhue.kmp.model/LightContentConfigurationOrientation? // io.openhue.kmp.model/LightContentConfiguration.orientation.<get-orientation>|<get-orientation>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/LightContentConfigurationOrientation? // io.openhue.kmp.model/LightContentConfiguration.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.model/LightContentConfigurationOrder? // io.openhue.kmp.model/LightContentConfiguration.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.model/LightContentConfigurationAssociation? // io.openhue.kmp.model/LightContentConfiguration.component3|component3(){}[0]
+    final fun copy(io.openhue.kmp.model/LightContentConfigurationOrientation? = ..., io.openhue.kmp.model/LightContentConfigurationOrder? = ..., io.openhue.kmp.model/LightContentConfigurationAssociation? = ...): io.openhue.kmp.model/LightContentConfiguration // io.openhue.kmp.model/LightContentConfiguration.copy|copy(io.openhue.kmp.model.LightContentConfigurationOrientation?;io.openhue.kmp.model.LightContentConfigurationOrder?;io.openhue.kmp.model.LightContentConfigurationAssociation?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightContentConfiguration.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightContentConfiguration.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightContentConfiguration.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightContentConfiguration> { // io.openhue.kmp.model/LightContentConfiguration.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightContentConfiguration.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightContentConfiguration.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightContentConfiguration.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightContentConfiguration // io.openhue.kmp.model/LightContentConfiguration.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightContentConfiguration) // io.openhue.kmp.model/LightContentConfiguration.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightContentConfiguration){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightContentConfiguration.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightContentConfiguration> // io.openhue.kmp.model/LightContentConfiguration.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/LightContentConfigurationAssociation { // io.openhue.kmp.model/LightContentConfigurationAssociation|null[0]
+    constructor <init>(kotlin/String? = ...) // io.openhue.kmp.model/LightContentConfigurationAssociation.<init>|<init>(kotlin.String?){}[0]
+
+    final val association // io.openhue.kmp.model/LightContentConfigurationAssociation.association|{}association[0]
+        final fun <get-association>(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationAssociation.association.<get-association>|<get-association>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationAssociation.component1|component1(){}[0]
+    final fun copy(kotlin/String? = ...): io.openhue.kmp.model/LightContentConfigurationAssociation // io.openhue.kmp.model/LightContentConfigurationAssociation.copy|copy(kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightContentConfigurationAssociation.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightContentConfigurationAssociation.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightContentConfigurationAssociation.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightContentConfigurationAssociation> { // io.openhue.kmp.model/LightContentConfigurationAssociation.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightContentConfigurationAssociation.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightContentConfigurationAssociation.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightContentConfigurationAssociation.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightContentConfigurationAssociation // io.openhue.kmp.model/LightContentConfigurationAssociation.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightContentConfigurationAssociation) // io.openhue.kmp.model/LightContentConfigurationAssociation.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightContentConfigurationAssociation){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightContentConfigurationAssociation.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightContentConfigurationAssociation> // io.openhue.kmp.model/LightContentConfigurationAssociation.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/LightContentConfigurationOrder { // io.openhue.kmp.model/LightContentConfigurationOrder|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/String? = ...) // io.openhue.kmp.model/LightContentConfigurationOrder.<init>|<init>(kotlin.String?;kotlin.Boolean?;kotlin.String?){}[0]
+
+    final val configurable // io.openhue.kmp.model/LightContentConfigurationOrder.configurable|{}configurable[0]
+        final fun <get-configurable>(): kotlin/Boolean? // io.openhue.kmp.model/LightContentConfigurationOrder.configurable.<get-configurable>|<get-configurable>(){}[0]
+    final val order // io.openhue.kmp.model/LightContentConfigurationOrder.order|{}order[0]
+        final fun <get-order>(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrder.order.<get-order>|<get-order>(){}[0]
+    final val status // io.openhue.kmp.model/LightContentConfigurationOrder.status|{}status[0]
+        final fun <get-status>(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrder.status.<get-status>|<get-status>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrder.component1|component1(){}[0]
+    final fun component2(): kotlin/Boolean? // io.openhue.kmp.model/LightContentConfigurationOrder.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrder.component3|component3(){}[0]
+    final fun copy(kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/String? = ...): io.openhue.kmp.model/LightContentConfigurationOrder // io.openhue.kmp.model/LightContentConfigurationOrder.copy|copy(kotlin.String?;kotlin.Boolean?;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightContentConfigurationOrder.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightContentConfigurationOrder.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightContentConfigurationOrder.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightContentConfigurationOrder> { // io.openhue.kmp.model/LightContentConfigurationOrder.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightContentConfigurationOrder.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightContentConfigurationOrder.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightContentConfigurationOrder.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightContentConfigurationOrder // io.openhue.kmp.model/LightContentConfigurationOrder.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightContentConfigurationOrder) // io.openhue.kmp.model/LightContentConfigurationOrder.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightContentConfigurationOrder){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightContentConfigurationOrder.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightContentConfigurationOrder> // io.openhue.kmp.model/LightContentConfigurationOrder.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/LightContentConfigurationOrientation { // io.openhue.kmp.model/LightContentConfigurationOrientation|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/String? = ...) // io.openhue.kmp.model/LightContentConfigurationOrientation.<init>|<init>(kotlin.String?;kotlin.Boolean?;kotlin.String?){}[0]
+
+    final val configurable // io.openhue.kmp.model/LightContentConfigurationOrientation.configurable|{}configurable[0]
+        final fun <get-configurable>(): kotlin/Boolean? // io.openhue.kmp.model/LightContentConfigurationOrientation.configurable.<get-configurable>|<get-configurable>(){}[0]
+    final val orientation // io.openhue.kmp.model/LightContentConfigurationOrientation.orientation|{}orientation[0]
+        final fun <get-orientation>(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrientation.orientation.<get-orientation>|<get-orientation>(){}[0]
+    final val status // io.openhue.kmp.model/LightContentConfigurationOrientation.status|{}status[0]
+        final fun <get-status>(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrientation.status.<get-status>|<get-status>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrientation.component1|component1(){}[0]
+    final fun component2(): kotlin/Boolean? // io.openhue.kmp.model/LightContentConfigurationOrientation.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.model/LightContentConfigurationOrientation.component3|component3(){}[0]
+    final fun copy(kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/String? = ...): io.openhue.kmp.model/LightContentConfigurationOrientation // io.openhue.kmp.model/LightContentConfigurationOrientation.copy|copy(kotlin.String?;kotlin.Boolean?;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightContentConfigurationOrientation.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightContentConfigurationOrientation.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightContentConfigurationOrientation.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightContentConfigurationOrientation> { // io.openhue.kmp.model/LightContentConfigurationOrientation.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightContentConfigurationOrientation.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightContentConfigurationOrientation.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightContentConfigurationOrientation.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightContentConfigurationOrientation // io.openhue.kmp.model/LightContentConfigurationOrientation.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightContentConfigurationOrientation) // io.openhue.kmp.model/LightContentConfigurationOrientation.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightContentConfigurationOrientation){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightContentConfigurationOrientation.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightContentConfigurationOrientation> // io.openhue.kmp.model/LightContentConfigurationOrientation.Companion.serializer|serializer(){}[0]
+    }
+}
+
 final class io.openhue.kmp.model/LightDimming { // io.openhue.kmp.model/LightDimming|null[0]
     constructor <init>(kotlin/Double? = ..., kotlin/Double? = ...) // io.openhue.kmp.model/LightDimming.<init>|<init>(kotlin.Double?;kotlin.Double?){}[0]
 
@@ -3994,7 +4168,7 @@ final class io.openhue.kmp.model/LightGeometryPixelPositions { // io.openhue.kmp
 }
 
 final class io.openhue.kmp.model/LightGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/LightGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/LightMetadata? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/Int? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/LightDimming? = ..., io.openhue.kmp.model/LightColorTemperature? = ..., io.openhue.kmp.model/LightColor? = ..., io.openhue.kmp.model/LightDynamicsGet? = ..., io.openhue.kmp.model/LightAlert? = ..., io.openhue.kmp.model/LightSignaling? = ..., io.openhue.kmp.model/LightMode? = ..., io.openhue.kmp.model/LightGradient? = ..., io.openhue.kmp.model/LightEffects? = ..., io.openhue.kmp.model/ExtendedEffects? = ..., io.openhue.kmp.model/LightTimedEffects? = ..., io.openhue.kmp.model/LightPowerup? = ..., io.openhue.kmp.model/LightProductData? = ..., io.openhue.kmp.model/LightGeometry? = ...) // io.openhue.kmp.model/LightGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.LightMetadata?;kotlinx.serialization.json.JsonObject?;kotlin.Int?;io.openhue.kmp.model.On?;io.openhue.kmp.model.LightDimming?;io.openhue.kmp.model.LightColorTemperature?;io.openhue.kmp.model.LightColor?;io.openhue.kmp.model.LightDynamicsGet?;io.openhue.kmp.model.LightAlert?;io.openhue.kmp.model.LightSignaling?;io.openhue.kmp.model.LightMode?;io.openhue.kmp.model.LightGradient?;io.openhue.kmp.model.LightEffects?;io.openhue.kmp.model.ExtendedEffects?;io.openhue.kmp.model.LightTimedEffects?;io.openhue.kmp.model.LightPowerup?;io.openhue.kmp.model.LightProductData?;io.openhue.kmp.model.LightGeometry?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/LightMetadata? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/Int? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/LightDimming? = ..., kotlinx.serialization.json/JsonObject? = ..., io.openhue.kmp.model/LightColorTemperature? = ..., kotlinx.serialization.json/JsonObject? = ..., io.openhue.kmp.model/LightColor? = ..., io.openhue.kmp.model/LightDynamicsGet? = ..., io.openhue.kmp.model/LightAlert? = ..., io.openhue.kmp.model/LightSignaling? = ..., io.openhue.kmp.model/LightMode? = ..., io.openhue.kmp.model/LightGradient? = ..., io.openhue.kmp.model/LightEffects? = ..., io.openhue.kmp.model/ExtendedEffects? = ..., io.openhue.kmp.model/LightTimedEffects? = ..., io.openhue.kmp.model/LightPowerup? = ..., io.openhue.kmp.model/LightProductData? = ..., io.openhue.kmp.model/LightGeometry? = ..., io.openhue.kmp.model/LightContentConfiguration? = ...) // io.openhue.kmp.model/LightGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.LightMetadata?;kotlinx.serialization.json.JsonObject?;kotlin.Int?;io.openhue.kmp.model.On?;io.openhue.kmp.model.LightDimming?;kotlinx.serialization.json.JsonObject?;io.openhue.kmp.model.LightColorTemperature?;kotlinx.serialization.json.JsonObject?;io.openhue.kmp.model.LightColor?;io.openhue.kmp.model.LightDynamicsGet?;io.openhue.kmp.model.LightAlert?;io.openhue.kmp.model.LightSignaling?;io.openhue.kmp.model.LightMode?;io.openhue.kmp.model.LightGradient?;io.openhue.kmp.model.LightEffects?;io.openhue.kmp.model.ExtendedEffects?;io.openhue.kmp.model.LightTimedEffects?;io.openhue.kmp.model.LightPowerup?;io.openhue.kmp.model.LightProductData?;io.openhue.kmp.model.LightGeometry?;io.openhue.kmp.model.LightContentConfiguration?){}[0]
 
     final val alert // io.openhue.kmp.model/LightGet.alert|{}alert[0]
         final fun <get-alert>(): io.openhue.kmp.model/LightAlert? // io.openhue.kmp.model/LightGet.alert.<get-alert>|<get-alert>(){}[0]
@@ -4002,8 +4176,14 @@ final class io.openhue.kmp.model/LightGet : io.openhue.kmp.model/HueResource { /
         final fun <get-color>(): io.openhue.kmp.model/LightColor? // io.openhue.kmp.model/LightGet.color.<get-color>|<get-color>(){}[0]
     final val colorTemperature // io.openhue.kmp.model/LightGet.colorTemperature|{}colorTemperature[0]
         final fun <get-colorTemperature>(): io.openhue.kmp.model/LightColorTemperature? // io.openhue.kmp.model/LightGet.colorTemperature.<get-colorTemperature>|<get-colorTemperature>(){}[0]
+    final val colorTemperatureDelta // io.openhue.kmp.model/LightGet.colorTemperatureDelta|{}colorTemperatureDelta[0]
+        final fun <get-colorTemperatureDelta>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/LightGet.colorTemperatureDelta.<get-colorTemperatureDelta>|<get-colorTemperatureDelta>(){}[0]
+    final val contentConfiguration // io.openhue.kmp.model/LightGet.contentConfiguration|{}contentConfiguration[0]
+        final fun <get-contentConfiguration>(): io.openhue.kmp.model/LightContentConfiguration? // io.openhue.kmp.model/LightGet.contentConfiguration.<get-contentConfiguration>|<get-contentConfiguration>(){}[0]
     final val dimming // io.openhue.kmp.model/LightGet.dimming|{}dimming[0]
         final fun <get-dimming>(): io.openhue.kmp.model/LightDimming? // io.openhue.kmp.model/LightGet.dimming.<get-dimming>|<get-dimming>(){}[0]
+    final val dimmingDelta // io.openhue.kmp.model/LightGet.dimmingDelta|{}dimmingDelta[0]
+        final fun <get-dimmingDelta>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/LightGet.dimmingDelta.<get-dimmingDelta>|<get-dimmingDelta>(){}[0]
     final val dynamics // io.openhue.kmp.model/LightGet.dynamics|{}dynamics[0]
         final fun <get-dynamics>(): io.openhue.kmp.model/LightDynamicsGet? // io.openhue.kmp.model/LightGet.dynamics.<get-dynamics>|<get-dynamics>(){}[0]
     final val effects // io.openhue.kmp.model/LightGet.effects|{}effects[0]
@@ -4042,20 +4222,23 @@ final class io.openhue.kmp.model/LightGet : io.openhue.kmp.model/HueResource { /
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/LightGet.type.<get-type>|<get-type>(){}[0]
 
     final fun component1(): kotlin/String // io.openhue.kmp.model/LightGet.component1|component1(){}[0]
-    final fun component10(): io.openhue.kmp.model/LightColorTemperature? // io.openhue.kmp.model/LightGet.component10|component10(){}[0]
-    final fun component11(): io.openhue.kmp.model/LightColor? // io.openhue.kmp.model/LightGet.component11|component11(){}[0]
-    final fun component12(): io.openhue.kmp.model/LightDynamicsGet? // io.openhue.kmp.model/LightGet.component12|component12(){}[0]
-    final fun component13(): io.openhue.kmp.model/LightAlert? // io.openhue.kmp.model/LightGet.component13|component13(){}[0]
-    final fun component14(): io.openhue.kmp.model/LightSignaling? // io.openhue.kmp.model/LightGet.component14|component14(){}[0]
-    final fun component15(): io.openhue.kmp.model/LightMode? // io.openhue.kmp.model/LightGet.component15|component15(){}[0]
-    final fun component16(): io.openhue.kmp.model/LightGradient? // io.openhue.kmp.model/LightGet.component16|component16(){}[0]
-    final fun component17(): io.openhue.kmp.model/LightEffects? // io.openhue.kmp.model/LightGet.component17|component17(){}[0]
-    final fun component18(): io.openhue.kmp.model/ExtendedEffects? // io.openhue.kmp.model/LightGet.component18|component18(){}[0]
-    final fun component19(): io.openhue.kmp.model/LightTimedEffects? // io.openhue.kmp.model/LightGet.component19|component19(){}[0]
+    final fun component10(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/LightGet.component10|component10(){}[0]
+    final fun component11(): io.openhue.kmp.model/LightColorTemperature? // io.openhue.kmp.model/LightGet.component11|component11(){}[0]
+    final fun component12(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/LightGet.component12|component12(){}[0]
+    final fun component13(): io.openhue.kmp.model/LightColor? // io.openhue.kmp.model/LightGet.component13|component13(){}[0]
+    final fun component14(): io.openhue.kmp.model/LightDynamicsGet? // io.openhue.kmp.model/LightGet.component14|component14(){}[0]
+    final fun component15(): io.openhue.kmp.model/LightAlert? // io.openhue.kmp.model/LightGet.component15|component15(){}[0]
+    final fun component16(): io.openhue.kmp.model/LightSignaling? // io.openhue.kmp.model/LightGet.component16|component16(){}[0]
+    final fun component17(): io.openhue.kmp.model/LightMode? // io.openhue.kmp.model/LightGet.component17|component17(){}[0]
+    final fun component18(): io.openhue.kmp.model/LightGradient? // io.openhue.kmp.model/LightGet.component18|component18(){}[0]
+    final fun component19(): io.openhue.kmp.model/LightEffects? // io.openhue.kmp.model/LightGet.component19|component19(){}[0]
     final fun component2(): kotlin/String // io.openhue.kmp.model/LightGet.component2|component2(){}[0]
-    final fun component20(): io.openhue.kmp.model/LightPowerup? // io.openhue.kmp.model/LightGet.component20|component20(){}[0]
-    final fun component21(): io.openhue.kmp.model/LightProductData? // io.openhue.kmp.model/LightGet.component21|component21(){}[0]
-    final fun component22(): io.openhue.kmp.model/LightGeometry? // io.openhue.kmp.model/LightGet.component22|component22(){}[0]
+    final fun component20(): io.openhue.kmp.model/ExtendedEffects? // io.openhue.kmp.model/LightGet.component20|component20(){}[0]
+    final fun component21(): io.openhue.kmp.model/LightTimedEffects? // io.openhue.kmp.model/LightGet.component21|component21(){}[0]
+    final fun component22(): io.openhue.kmp.model/LightPowerup? // io.openhue.kmp.model/LightGet.component22|component22(){}[0]
+    final fun component23(): io.openhue.kmp.model/LightProductData? // io.openhue.kmp.model/LightGet.component23|component23(){}[0]
+    final fun component24(): io.openhue.kmp.model/LightGeometry? // io.openhue.kmp.model/LightGet.component24|component24(){}[0]
+    final fun component25(): io.openhue.kmp.model/LightContentConfiguration? // io.openhue.kmp.model/LightGet.component25|component25(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/LightGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/LightGet.component4|component4(){}[0]
     final fun component5(): io.openhue.kmp.model/LightMetadata? // io.openhue.kmp.model/LightGet.component5|component5(){}[0]
@@ -4063,7 +4246,7 @@ final class io.openhue.kmp.model/LightGet : io.openhue.kmp.model/HueResource { /
     final fun component7(): kotlin/Int? // io.openhue.kmp.model/LightGet.component7|component7(){}[0]
     final fun component8(): io.openhue.kmp.model/On? // io.openhue.kmp.model/LightGet.component8|component8(){}[0]
     final fun component9(): io.openhue.kmp.model/LightDimming? // io.openhue.kmp.model/LightGet.component9|component9(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/LightMetadata? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/Int? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/LightDimming? = ..., io.openhue.kmp.model/LightColorTemperature? = ..., io.openhue.kmp.model/LightColor? = ..., io.openhue.kmp.model/LightDynamicsGet? = ..., io.openhue.kmp.model/LightAlert? = ..., io.openhue.kmp.model/LightSignaling? = ..., io.openhue.kmp.model/LightMode? = ..., io.openhue.kmp.model/LightGradient? = ..., io.openhue.kmp.model/LightEffects? = ..., io.openhue.kmp.model/ExtendedEffects? = ..., io.openhue.kmp.model/LightTimedEffects? = ..., io.openhue.kmp.model/LightPowerup? = ..., io.openhue.kmp.model/LightProductData? = ..., io.openhue.kmp.model/LightGeometry? = ...): io.openhue.kmp.model/LightGet // io.openhue.kmp.model/LightGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.LightMetadata?;kotlinx.serialization.json.JsonObject?;kotlin.Int?;io.openhue.kmp.model.On?;io.openhue.kmp.model.LightDimming?;io.openhue.kmp.model.LightColorTemperature?;io.openhue.kmp.model.LightColor?;io.openhue.kmp.model.LightDynamicsGet?;io.openhue.kmp.model.LightAlert?;io.openhue.kmp.model.LightSignaling?;io.openhue.kmp.model.LightMode?;io.openhue.kmp.model.LightGradient?;io.openhue.kmp.model.LightEffects?;io.openhue.kmp.model.ExtendedEffects?;io.openhue.kmp.model.LightTimedEffects?;io.openhue.kmp.model.LightPowerup?;io.openhue.kmp.model.LightProductData?;io.openhue.kmp.model.LightGeometry?){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/LightMetadata? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/Int? = ..., io.openhue.kmp.model/On? = ..., io.openhue.kmp.model/LightDimming? = ..., kotlinx.serialization.json/JsonObject? = ..., io.openhue.kmp.model/LightColorTemperature? = ..., kotlinx.serialization.json/JsonObject? = ..., io.openhue.kmp.model/LightColor? = ..., io.openhue.kmp.model/LightDynamicsGet? = ..., io.openhue.kmp.model/LightAlert? = ..., io.openhue.kmp.model/LightSignaling? = ..., io.openhue.kmp.model/LightMode? = ..., io.openhue.kmp.model/LightGradient? = ..., io.openhue.kmp.model/LightEffects? = ..., io.openhue.kmp.model/ExtendedEffects? = ..., io.openhue.kmp.model/LightTimedEffects? = ..., io.openhue.kmp.model/LightPowerup? = ..., io.openhue.kmp.model/LightProductData? = ..., io.openhue.kmp.model/LightGeometry? = ..., io.openhue.kmp.model/LightContentConfiguration? = ...): io.openhue.kmp.model/LightGet // io.openhue.kmp.model/LightGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.LightMetadata?;kotlinx.serialization.json.JsonObject?;kotlin.Int?;io.openhue.kmp.model.On?;io.openhue.kmp.model.LightDimming?;kotlinx.serialization.json.JsonObject?;io.openhue.kmp.model.LightColorTemperature?;kotlinx.serialization.json.JsonObject?;io.openhue.kmp.model.LightColor?;io.openhue.kmp.model.LightDynamicsGet?;io.openhue.kmp.model.LightAlert?;io.openhue.kmp.model.LightSignaling?;io.openhue.kmp.model.LightMode?;io.openhue.kmp.model.LightGradient?;io.openhue.kmp.model.LightEffects?;io.openhue.kmp.model.ExtendedEffects?;io.openhue.kmp.model.LightTimedEffects?;io.openhue.kmp.model.LightPowerup?;io.openhue.kmp.model.LightProductData?;io.openhue.kmp.model.LightGeometry?;io.openhue.kmp.model.LightContentConfiguration?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/LightGet.toString|toString(){}[0]
@@ -4083,7 +4266,7 @@ final class io.openhue.kmp.model/LightGet : io.openhue.kmp.model/HueResource { /
 }
 
 final class io.openhue.kmp.model/LightGradient { // io.openhue.kmp.model/LightGradient|null[0]
-    constructor <init>(kotlin.collections/List<kotlinx.serialization.json/JsonObject>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ..., kotlin/Int? = ..., kotlin.collections/List<io.openhue.kmp.model/SupportedGradientMode>? = ..., kotlin/Int? = ...) // io.openhue.kmp.model/LightGradient.<init>|<init>(kotlin.collections.List<kotlinx.serialization.json.JsonObject>?;io.openhue.kmp.model.SupportedGradientMode?;kotlin.Int?;kotlin.collections.List<io.openhue.kmp.model.SupportedGradientMode>?;kotlin.Int?){}[0]
+    constructor <init>(kotlin.collections/List<io.openhue.kmp.model/LightGradientPoints>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ..., kotlin/Int? = ..., kotlin.collections/List<io.openhue.kmp.model/SupportedGradientMode>? = ..., kotlin/Int? = ...) // io.openhue.kmp.model/LightGradient.<init>|<init>(kotlin.collections.List<io.openhue.kmp.model.LightGradientPoints>?;io.openhue.kmp.model.SupportedGradientMode?;kotlin.Int?;kotlin.collections.List<io.openhue.kmp.model.SupportedGradientMode>?;kotlin.Int?){}[0]
 
     final val mode // io.openhue.kmp.model/LightGradient.mode|{}mode[0]
         final fun <get-mode>(): io.openhue.kmp.model/SupportedGradientMode? // io.openhue.kmp.model/LightGradient.mode.<get-mode>|<get-mode>(){}[0]
@@ -4092,16 +4275,16 @@ final class io.openhue.kmp.model/LightGradient { // io.openhue.kmp.model/LightGr
     final val pixelCount // io.openhue.kmp.model/LightGradient.pixelCount|{}pixelCount[0]
         final fun <get-pixelCount>(): kotlin/Int? // io.openhue.kmp.model/LightGradient.pixelCount.<get-pixelCount>|<get-pixelCount>(){}[0]
     final val points // io.openhue.kmp.model/LightGradient.points|{}points[0]
-        final fun <get-points>(): kotlin.collections/List<kotlinx.serialization.json/JsonObject>? // io.openhue.kmp.model/LightGradient.points.<get-points>|<get-points>(){}[0]
+        final fun <get-points>(): kotlin.collections/List<io.openhue.kmp.model/LightGradientPoints>? // io.openhue.kmp.model/LightGradient.points.<get-points>|<get-points>(){}[0]
     final val pointsCapable // io.openhue.kmp.model/LightGradient.pointsCapable|{}pointsCapable[0]
         final fun <get-pointsCapable>(): kotlin/Int? // io.openhue.kmp.model/LightGradient.pointsCapable.<get-pointsCapable>|<get-pointsCapable>(){}[0]
 
-    final fun component1(): kotlin.collections/List<kotlinx.serialization.json/JsonObject>? // io.openhue.kmp.model/LightGradient.component1|component1(){}[0]
+    final fun component1(): kotlin.collections/List<io.openhue.kmp.model/LightGradientPoints>? // io.openhue.kmp.model/LightGradient.component1|component1(){}[0]
     final fun component2(): io.openhue.kmp.model/SupportedGradientMode? // io.openhue.kmp.model/LightGradient.component2|component2(){}[0]
     final fun component3(): kotlin/Int? // io.openhue.kmp.model/LightGradient.component3|component3(){}[0]
     final fun component4(): kotlin.collections/List<io.openhue.kmp.model/SupportedGradientMode>? // io.openhue.kmp.model/LightGradient.component4|component4(){}[0]
     final fun component5(): kotlin/Int? // io.openhue.kmp.model/LightGradient.component5|component5(){}[0]
-    final fun copy(kotlin.collections/List<kotlinx.serialization.json/JsonObject>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ..., kotlin/Int? = ..., kotlin.collections/List<io.openhue.kmp.model/SupportedGradientMode>? = ..., kotlin/Int? = ...): io.openhue.kmp.model/LightGradient // io.openhue.kmp.model/LightGradient.copy|copy(kotlin.collections.List<kotlinx.serialization.json.JsonObject>?;io.openhue.kmp.model.SupportedGradientMode?;kotlin.Int?;kotlin.collections.List<io.openhue.kmp.model.SupportedGradientMode>?;kotlin.Int?){}[0]
+    final fun copy(kotlin.collections/List<io.openhue.kmp.model/LightGradientPoints>? = ..., io.openhue.kmp.model/SupportedGradientMode? = ..., kotlin/Int? = ..., kotlin.collections/List<io.openhue.kmp.model/SupportedGradientMode>? = ..., kotlin/Int? = ...): io.openhue.kmp.model/LightGradient // io.openhue.kmp.model/LightGradient.copy|copy(kotlin.collections.List<io.openhue.kmp.model.LightGradientPoints>?;io.openhue.kmp.model.SupportedGradientMode?;kotlin.Int?;kotlin.collections.List<io.openhue.kmp.model.SupportedGradientMode>?;kotlin.Int?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightGradient.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightGradient.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/LightGradient.toString|toString(){}[0]
@@ -4119,6 +4302,32 @@ final class io.openhue.kmp.model/LightGradient { // io.openhue.kmp.model/LightGr
         final val $childSerializers // io.openhue.kmp.model/LightGradient.Companion.$childSerializers|{}$childSerializers[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightGradient> // io.openhue.kmp.model/LightGradient.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/LightGradientPoints { // io.openhue.kmp.model/LightGradientPoints|null[0]
+    constructor <init>(io.openhue.kmp.model/Color? = ...) // io.openhue.kmp.model/LightGradientPoints.<init>|<init>(io.openhue.kmp.model.Color?){}[0]
+
+    final val color // io.openhue.kmp.model/LightGradientPoints.color|{}color[0]
+        final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/LightGradientPoints.color.<get-color>|<get-color>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/LightGradientPoints.component1|component1(){}[0]
+    final fun copy(io.openhue.kmp.model/Color? = ...): io.openhue.kmp.model/LightGradientPoints // io.openhue.kmp.model/LightGradientPoints.copy|copy(io.openhue.kmp.model.Color?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightGradientPoints.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightGradientPoints.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightGradientPoints.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightGradientPoints> { // io.openhue.kmp.model/LightGradientPoints.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightGradientPoints.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightGradientPoints.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightGradientPoints.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightGradientPoints // io.openhue.kmp.model/LightGradientPoints.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightGradientPoints) // io.openhue.kmp.model/LightGradientPoints.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightGradientPoints){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightGradientPoints.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightGradientPoints> // io.openhue.kmp.model/LightGradientPoints.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -4289,8 +4498,10 @@ final class io.openhue.kmp.model/LightMetadata { // io.openhue.kmp.model/LightMe
 }
 
 final class io.openhue.kmp.model/LightPowerup { // io.openhue.kmp.model/LightPowerup|null[0]
-    constructor <init>(io.openhue.kmp.model/LightPowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/LightPowerupOn? = ..., io.openhue.kmp.model/LightPowerupDimming? = ...) // io.openhue.kmp.model/LightPowerup.<init>|<init>(io.openhue.kmp.model.LightPowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.LightPowerupOn?;io.openhue.kmp.model.LightPowerupDimming?){}[0]
+    constructor <init>(io.openhue.kmp.model/LightPowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/LightPowerupOn? = ..., io.openhue.kmp.model/LightPowerupDimming? = ..., io.openhue.kmp.model/LightPowerupColor? = ...) // io.openhue.kmp.model/LightPowerup.<init>|<init>(io.openhue.kmp.model.LightPowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.LightPowerupOn?;io.openhue.kmp.model.LightPowerupDimming?;io.openhue.kmp.model.LightPowerupColor?){}[0]
 
+    final val color // io.openhue.kmp.model/LightPowerup.color|{}color[0]
+        final fun <get-color>(): io.openhue.kmp.model/LightPowerupColor? // io.openhue.kmp.model/LightPowerup.color.<get-color>|<get-color>(){}[0]
     final val configured // io.openhue.kmp.model/LightPowerup.configured|{}configured[0]
         final fun <get-configured>(): kotlin/Boolean? // io.openhue.kmp.model/LightPowerup.configured.<get-configured>|<get-configured>(){}[0]
     final val dimming // io.openhue.kmp.model/LightPowerup.dimming|{}dimming[0]
@@ -4304,7 +4515,8 @@ final class io.openhue.kmp.model/LightPowerup { // io.openhue.kmp.model/LightPow
     final fun component2(): kotlin/Boolean? // io.openhue.kmp.model/LightPowerup.component2|component2(){}[0]
     final fun component3(): io.openhue.kmp.model/LightPowerupOn? // io.openhue.kmp.model/LightPowerup.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/LightPowerupDimming? // io.openhue.kmp.model/LightPowerup.component4|component4(){}[0]
-    final fun copy(io.openhue.kmp.model/LightPowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/LightPowerupOn? = ..., io.openhue.kmp.model/LightPowerupDimming? = ...): io.openhue.kmp.model/LightPowerup // io.openhue.kmp.model/LightPowerup.copy|copy(io.openhue.kmp.model.LightPowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.LightPowerupOn?;io.openhue.kmp.model.LightPowerupDimming?){}[0]
+    final fun component5(): io.openhue.kmp.model/LightPowerupColor? // io.openhue.kmp.model/LightPowerup.component5|component5(){}[0]
+    final fun copy(io.openhue.kmp.model/LightPowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/LightPowerupOn? = ..., io.openhue.kmp.model/LightPowerupDimming? = ..., io.openhue.kmp.model/LightPowerupColor? = ...): io.openhue.kmp.model/LightPowerup // io.openhue.kmp.model/LightPowerup.copy|copy(io.openhue.kmp.model.LightPowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.LightPowerupOn?;io.openhue.kmp.model.LightPowerupDimming?;io.openhue.kmp.model.LightPowerupColor?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerup.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerup.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerup.toString|toString(){}[0]
@@ -4323,11 +4535,67 @@ final class io.openhue.kmp.model/LightPowerup { // io.openhue.kmp.model/LightPow
     }
 }
 
-final class io.openhue.kmp.model/LightPowerupDimming { // io.openhue.kmp.model/LightPowerupDimming|null[0]
-    constructor <init>(io.openhue.kmp.model/LightPowerupDimmingMode? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/LightPowerupDimmingColor? = ...) // io.openhue.kmp.model/LightPowerupDimming.<init>|<init>(io.openhue.kmp.model.LightPowerupDimmingMode?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.LightPowerupDimmingColor?){}[0]
+final class io.openhue.kmp.model/LightPowerupColor { // io.openhue.kmp.model/LightPowerupColor|null[0]
+    constructor <init>(io.openhue.kmp.model/LightPowerupColorMode? = ..., io.openhue.kmp.model/LightPowerupColorColorTemperature? = ..., io.openhue.kmp.model/Color? = ...) // io.openhue.kmp.model/LightPowerupColor.<init>|<init>(io.openhue.kmp.model.LightPowerupColorMode?;io.openhue.kmp.model.LightPowerupColorColorTemperature?;io.openhue.kmp.model.Color?){}[0]
 
-    final val color // io.openhue.kmp.model/LightPowerupDimming.color|{}color[0]
-        final fun <get-color>(): io.openhue.kmp.model/LightPowerupDimmingColor? // io.openhue.kmp.model/LightPowerupDimming.color.<get-color>|<get-color>(){}[0]
+    final val color // io.openhue.kmp.model/LightPowerupColor.color|{}color[0]
+        final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/LightPowerupColor.color.<get-color>|<get-color>(){}[0]
+    final val colorTemperature // io.openhue.kmp.model/LightPowerupColor.colorTemperature|{}colorTemperature[0]
+        final fun <get-colorTemperature>(): io.openhue.kmp.model/LightPowerupColorColorTemperature? // io.openhue.kmp.model/LightPowerupColor.colorTemperature.<get-colorTemperature>|<get-colorTemperature>(){}[0]
+    final val mode // io.openhue.kmp.model/LightPowerupColor.mode|{}mode[0]
+        final fun <get-mode>(): io.openhue.kmp.model/LightPowerupColorMode? // io.openhue.kmp.model/LightPowerupColor.mode.<get-mode>|<get-mode>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/LightPowerupColorMode? // io.openhue.kmp.model/LightPowerupColor.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.model/LightPowerupColorColorTemperature? // io.openhue.kmp.model/LightPowerupColor.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/LightPowerupColor.component3|component3(){}[0]
+    final fun copy(io.openhue.kmp.model/LightPowerupColorMode? = ..., io.openhue.kmp.model/LightPowerupColorColorTemperature? = ..., io.openhue.kmp.model/Color? = ...): io.openhue.kmp.model/LightPowerupColor // io.openhue.kmp.model/LightPowerupColor.copy|copy(io.openhue.kmp.model.LightPowerupColorMode?;io.openhue.kmp.model.LightPowerupColorColorTemperature?;io.openhue.kmp.model.Color?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupColor.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupColor.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupColor.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightPowerupColor> { // io.openhue.kmp.model/LightPowerupColor.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightPowerupColor.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightPowerupColor.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightPowerupColor.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightPowerupColor // io.openhue.kmp.model/LightPowerupColor.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightPowerupColor) // io.openhue.kmp.model/LightPowerupColor.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightPowerupColor){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightPowerupColor.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupColor> // io.openhue.kmp.model/LightPowerupColor.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/LightPowerupColorColorTemperature { // io.openhue.kmp.model/LightPowerupColorColorTemperature|null[0]
+    constructor <init>(kotlin/Int? = ...) // io.openhue.kmp.model/LightPowerupColorColorTemperature.<init>|<init>(kotlin.Int?){}[0]
+
+    final val mirek // io.openhue.kmp.model/LightPowerupColorColorTemperature.mirek|{}mirek[0]
+        final fun <get-mirek>(): kotlin/Int? // io.openhue.kmp.model/LightPowerupColorColorTemperature.mirek.<get-mirek>|<get-mirek>(){}[0]
+
+    final fun component1(): kotlin/Int? // io.openhue.kmp.model/LightPowerupColorColorTemperature.component1|component1(){}[0]
+    final fun copy(kotlin/Int? = ...): io.openhue.kmp.model/LightPowerupColorColorTemperature // io.openhue.kmp.model/LightPowerupColorColorTemperature.copy|copy(kotlin.Int?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupColorColorTemperature.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupColorColorTemperature.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupColorColorTemperature.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightPowerupColorColorTemperature> { // io.openhue.kmp.model/LightPowerupColorColorTemperature.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightPowerupColorColorTemperature.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightPowerupColorColorTemperature.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightPowerupColorColorTemperature.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightPowerupColorColorTemperature // io.openhue.kmp.model/LightPowerupColorColorTemperature.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightPowerupColorColorTemperature) // io.openhue.kmp.model/LightPowerupColorColorTemperature.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightPowerupColorColorTemperature){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/LightPowerupColorColorTemperature.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupColorColorTemperature> // io.openhue.kmp.model/LightPowerupColorColorTemperature.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/LightPowerupDimming { // io.openhue.kmp.model/LightPowerupDimming|null[0]
+    constructor <init>(io.openhue.kmp.model/LightPowerupDimmingMode? = ..., io.openhue.kmp.model/Dimming? = ...) // io.openhue.kmp.model/LightPowerupDimming.<init>|<init>(io.openhue.kmp.model.LightPowerupDimmingMode?;io.openhue.kmp.model.Dimming?){}[0]
+
     final val dimming // io.openhue.kmp.model/LightPowerupDimming.dimming|{}dimming[0]
         final fun <get-dimming>(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/LightPowerupDimming.dimming.<get-dimming>|<get-dimming>(){}[0]
     final val mode // io.openhue.kmp.model/LightPowerupDimming.mode|{}mode[0]
@@ -4335,8 +4603,7 @@ final class io.openhue.kmp.model/LightPowerupDimming { // io.openhue.kmp.model/L
 
     final fun component1(): io.openhue.kmp.model/LightPowerupDimmingMode? // io.openhue.kmp.model/LightPowerupDimming.component1|component1(){}[0]
     final fun component2(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/LightPowerupDimming.component2|component2(){}[0]
-    final fun component3(): io.openhue.kmp.model/LightPowerupDimmingColor? // io.openhue.kmp.model/LightPowerupDimming.component3|component3(){}[0]
-    final fun copy(io.openhue.kmp.model/LightPowerupDimmingMode? = ..., io.openhue.kmp.model/Dimming? = ..., io.openhue.kmp.model/LightPowerupDimmingColor? = ...): io.openhue.kmp.model/LightPowerupDimming // io.openhue.kmp.model/LightPowerupDimming.copy|copy(io.openhue.kmp.model.LightPowerupDimmingMode?;io.openhue.kmp.model.Dimming?;io.openhue.kmp.model.LightPowerupDimmingColor?){}[0]
+    final fun copy(io.openhue.kmp.model/LightPowerupDimmingMode? = ..., io.openhue.kmp.model/Dimming? = ...): io.openhue.kmp.model/LightPowerupDimming // io.openhue.kmp.model/LightPowerupDimming.copy|copy(io.openhue.kmp.model.LightPowerupDimmingMode?;io.openhue.kmp.model.Dimming?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupDimming.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupDimming.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupDimming.toString|toString(){}[0]
@@ -4352,64 +4619,6 @@ final class io.openhue.kmp.model/LightPowerupDimming { // io.openhue.kmp.model/L
 
     final object Companion { // io.openhue.kmp.model/LightPowerupDimming.Companion|null[0]
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupDimming> // io.openhue.kmp.model/LightPowerupDimming.Companion.serializer|serializer(){}[0]
-    }
-}
-
-final class io.openhue.kmp.model/LightPowerupDimmingColor { // io.openhue.kmp.model/LightPowerupDimmingColor|null[0]
-    constructor <init>(io.openhue.kmp.model/LightPowerupDimmingColorMode? = ..., io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature? = ...) // io.openhue.kmp.model/LightPowerupDimmingColor.<init>|<init>(io.openhue.kmp.model.LightPowerupDimmingColorMode?;io.openhue.kmp.model.LightPowerupDimmingColorColorTemperature?){}[0]
-
-    final val colorTemperature // io.openhue.kmp.model/LightPowerupDimmingColor.colorTemperature|{}colorTemperature[0]
-        final fun <get-colorTemperature>(): io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature? // io.openhue.kmp.model/LightPowerupDimmingColor.colorTemperature.<get-colorTemperature>|<get-colorTemperature>(){}[0]
-    final val mode // io.openhue.kmp.model/LightPowerupDimmingColor.mode|{}mode[0]
-        final fun <get-mode>(): io.openhue.kmp.model/LightPowerupDimmingColorMode? // io.openhue.kmp.model/LightPowerupDimmingColor.mode.<get-mode>|<get-mode>(){}[0]
-
-    final fun component1(): io.openhue.kmp.model/LightPowerupDimmingColorMode? // io.openhue.kmp.model/LightPowerupDimmingColor.component1|component1(){}[0]
-    final fun component2(): io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature? // io.openhue.kmp.model/LightPowerupDimmingColor.component2|component2(){}[0]
-    final fun copy(io.openhue.kmp.model/LightPowerupDimmingColorMode? = ..., io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature? = ...): io.openhue.kmp.model/LightPowerupDimmingColor // io.openhue.kmp.model/LightPowerupDimmingColor.copy|copy(io.openhue.kmp.model.LightPowerupDimmingColorMode?;io.openhue.kmp.model.LightPowerupDimmingColorColorTemperature?){}[0]
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupDimmingColor.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupDimmingColor.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupDimmingColor.toString|toString(){}[0]
-
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightPowerupDimmingColor> { // io.openhue.kmp.model/LightPowerupDimmingColor.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/LightPowerupDimmingColor.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightPowerupDimmingColor.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
-
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightPowerupDimmingColor.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightPowerupDimmingColor // io.openhue.kmp.model/LightPowerupDimmingColor.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightPowerupDimmingColor) // io.openhue.kmp.model/LightPowerupDimmingColor.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightPowerupDimmingColor){}[0]
-    }
-
-    final object Companion { // io.openhue.kmp.model/LightPowerupDimmingColor.Companion|null[0]
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupDimmingColor> // io.openhue.kmp.model/LightPowerupDimmingColor.Companion.serializer|serializer(){}[0]
-    }
-}
-
-final class io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature { // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature|null[0]
-    constructor <init>(kotlin/Int? = ..., io.openhue.kmp.model/Color? = ...) // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.<init>|<init>(kotlin.Int?;io.openhue.kmp.model.Color?){}[0]
-
-    final val color // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.color|{}color[0]
-        final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.color.<get-color>|<get-color>(){}[0]
-    final val mirek // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.mirek|{}mirek[0]
-        final fun <get-mirek>(): kotlin/Int? // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.mirek.<get-mirek>|<get-mirek>(){}[0]
-
-    final fun component1(): kotlin/Int? // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.component1|component1(){}[0]
-    final fun component2(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.component2|component2(){}[0]
-    final fun copy(kotlin/Int? = ..., io.openhue.kmp.model/Color? = ...): io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.copy|copy(kotlin.Int?;io.openhue.kmp.model.Color?){}[0]
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.toString|toString(){}[0]
-
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature> { // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
-
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature) // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightPowerupDimmingColorColorTemperature){}[0]
-    }
-
-    final object Companion { // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.Companion|null[0]
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature> // io.openhue.kmp.model/LightPowerupDimmingColorColorTemperature.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -5197,8 +5406,10 @@ final class io.openhue.kmp.model/On { // io.openhue.kmp.model/On|null[0]
 }
 
 final class io.openhue.kmp.model/Powerup { // io.openhue.kmp.model/Powerup|null[0]
-    constructor <init>(io.openhue.kmp.model/PowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/PowerupOn? = ..., io.openhue.kmp.model/PowerupDimming? = ...) // io.openhue.kmp.model/Powerup.<init>|<init>(io.openhue.kmp.model.PowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.PowerupOn?;io.openhue.kmp.model.PowerupDimming?){}[0]
+    constructor <init>(io.openhue.kmp.model/PowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/PowerupOn? = ..., io.openhue.kmp.model/PowerupDimming? = ..., io.openhue.kmp.model/PowerupColor? = ...) // io.openhue.kmp.model/Powerup.<init>|<init>(io.openhue.kmp.model.PowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.PowerupOn?;io.openhue.kmp.model.PowerupDimming?;io.openhue.kmp.model.PowerupColor?){}[0]
 
+    final val color // io.openhue.kmp.model/Powerup.color|{}color[0]
+        final fun <get-color>(): io.openhue.kmp.model/PowerupColor? // io.openhue.kmp.model/Powerup.color.<get-color>|<get-color>(){}[0]
     final val configured // io.openhue.kmp.model/Powerup.configured|{}configured[0]
         final fun <get-configured>(): kotlin/Boolean? // io.openhue.kmp.model/Powerup.configured.<get-configured>|<get-configured>(){}[0]
     final val dimming // io.openhue.kmp.model/Powerup.dimming|{}dimming[0]
@@ -5212,7 +5423,8 @@ final class io.openhue.kmp.model/Powerup { // io.openhue.kmp.model/Powerup|null[
     final fun component2(): kotlin/Boolean? // io.openhue.kmp.model/Powerup.component2|component2(){}[0]
     final fun component3(): io.openhue.kmp.model/PowerupOn? // io.openhue.kmp.model/Powerup.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/PowerupDimming? // io.openhue.kmp.model/Powerup.component4|component4(){}[0]
-    final fun copy(io.openhue.kmp.model/PowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/PowerupOn? = ..., io.openhue.kmp.model/PowerupDimming? = ...): io.openhue.kmp.model/Powerup // io.openhue.kmp.model/Powerup.copy|copy(io.openhue.kmp.model.PowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.PowerupOn?;io.openhue.kmp.model.PowerupDimming?){}[0]
+    final fun component5(): io.openhue.kmp.model/PowerupColor? // io.openhue.kmp.model/Powerup.component5|component5(){}[0]
+    final fun copy(io.openhue.kmp.model/PowerupPreset? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/PowerupOn? = ..., io.openhue.kmp.model/PowerupDimming? = ..., io.openhue.kmp.model/PowerupColor? = ...): io.openhue.kmp.model/Powerup // io.openhue.kmp.model/Powerup.copy|copy(io.openhue.kmp.model.PowerupPreset?;kotlin.Boolean?;io.openhue.kmp.model.PowerupOn?;io.openhue.kmp.model.PowerupDimming?;io.openhue.kmp.model.PowerupColor?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/Powerup.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/Powerup.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/Powerup.toString|toString(){}[0]
@@ -5231,20 +5443,75 @@ final class io.openhue.kmp.model/Powerup { // io.openhue.kmp.model/Powerup|null[
     }
 }
 
-final class io.openhue.kmp.model/PowerupDimming { // io.openhue.kmp.model/PowerupDimming|null[0]
-    constructor <init>(io.openhue.kmp.model/PowerupDimmingMode? = ..., kotlin/Double? = ..., io.openhue.kmp.model/PowerupDimmingColor? = ...) // io.openhue.kmp.model/PowerupDimming.<init>|<init>(io.openhue.kmp.model.PowerupDimmingMode?;kotlin.Double?;io.openhue.kmp.model.PowerupDimmingColor?){}[0]
+final class io.openhue.kmp.model/PowerupColor { // io.openhue.kmp.model/PowerupColor|null[0]
+    constructor <init>(io.openhue.kmp.model/PowerupColorMode? = ..., io.openhue.kmp.model/PowerupColorColorTemperature? = ..., io.openhue.kmp.model/Color? = ...) // io.openhue.kmp.model/PowerupColor.<init>|<init>(io.openhue.kmp.model.PowerupColorMode?;io.openhue.kmp.model.PowerupColorColorTemperature?;io.openhue.kmp.model.Color?){}[0]
 
-    final val color // io.openhue.kmp.model/PowerupDimming.color|{}color[0]
-        final fun <get-color>(): io.openhue.kmp.model/PowerupDimmingColor? // io.openhue.kmp.model/PowerupDimming.color.<get-color>|<get-color>(){}[0]
+    final val color // io.openhue.kmp.model/PowerupColor.color|{}color[0]
+        final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/PowerupColor.color.<get-color>|<get-color>(){}[0]
+    final val colorTemperature // io.openhue.kmp.model/PowerupColor.colorTemperature|{}colorTemperature[0]
+        final fun <get-colorTemperature>(): io.openhue.kmp.model/PowerupColorColorTemperature? // io.openhue.kmp.model/PowerupColor.colorTemperature.<get-colorTemperature>|<get-colorTemperature>(){}[0]
+    final val mode // io.openhue.kmp.model/PowerupColor.mode|{}mode[0]
+        final fun <get-mode>(): io.openhue.kmp.model/PowerupColorMode? // io.openhue.kmp.model/PowerupColor.mode.<get-mode>|<get-mode>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/PowerupColorMode? // io.openhue.kmp.model/PowerupColor.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.model/PowerupColorColorTemperature? // io.openhue.kmp.model/PowerupColor.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/PowerupColor.component3|component3(){}[0]
+    final fun copy(io.openhue.kmp.model/PowerupColorMode? = ..., io.openhue.kmp.model/PowerupColorColorTemperature? = ..., io.openhue.kmp.model/Color? = ...): io.openhue.kmp.model/PowerupColor // io.openhue.kmp.model/PowerupColor.copy|copy(io.openhue.kmp.model.PowerupColorMode?;io.openhue.kmp.model.PowerupColorColorTemperature?;io.openhue.kmp.model.Color?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupColor.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupColor.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupColor.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/PowerupColor> { // io.openhue.kmp.model/PowerupColor.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/PowerupColor.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/PowerupColor.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/PowerupColor.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/PowerupColor // io.openhue.kmp.model/PowerupColor.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/PowerupColor) // io.openhue.kmp.model/PowerupColor.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.PowerupColor){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/PowerupColor.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupColor> // io.openhue.kmp.model/PowerupColor.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/PowerupColorColorTemperature { // io.openhue.kmp.model/PowerupColorColorTemperature|null[0]
+    constructor <init>(kotlin/Int? = ...) // io.openhue.kmp.model/PowerupColorColorTemperature.<init>|<init>(kotlin.Int?){}[0]
+
+    final val mirek // io.openhue.kmp.model/PowerupColorColorTemperature.mirek|{}mirek[0]
+        final fun <get-mirek>(): kotlin/Int? // io.openhue.kmp.model/PowerupColorColorTemperature.mirek.<get-mirek>|<get-mirek>(){}[0]
+
+    final fun component1(): kotlin/Int? // io.openhue.kmp.model/PowerupColorColorTemperature.component1|component1(){}[0]
+    final fun copy(kotlin/Int? = ...): io.openhue.kmp.model/PowerupColorColorTemperature // io.openhue.kmp.model/PowerupColorColorTemperature.copy|copy(kotlin.Int?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupColorColorTemperature.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupColorColorTemperature.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupColorColorTemperature.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/PowerupColorColorTemperature> { // io.openhue.kmp.model/PowerupColorColorTemperature.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/PowerupColorColorTemperature.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/PowerupColorColorTemperature.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/PowerupColorColorTemperature.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/PowerupColorColorTemperature // io.openhue.kmp.model/PowerupColorColorTemperature.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/PowerupColorColorTemperature) // io.openhue.kmp.model/PowerupColorColorTemperature.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.PowerupColorColorTemperature){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/PowerupColorColorTemperature.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupColorColorTemperature> // io.openhue.kmp.model/PowerupColorColorTemperature.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/PowerupDimming { // io.openhue.kmp.model/PowerupDimming|null[0]
+    constructor <init>(io.openhue.kmp.model/PowerupDimmingMode? = ..., io.openhue.kmp.model/Dimming? = ...) // io.openhue.kmp.model/PowerupDimming.<init>|<init>(io.openhue.kmp.model.PowerupDimmingMode?;io.openhue.kmp.model.Dimming?){}[0]
+
     final val dimming // io.openhue.kmp.model/PowerupDimming.dimming|{}dimming[0]
-        final fun <get-dimming>(): kotlin/Double? // io.openhue.kmp.model/PowerupDimming.dimming.<get-dimming>|<get-dimming>(){}[0]
+        final fun <get-dimming>(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/PowerupDimming.dimming.<get-dimming>|<get-dimming>(){}[0]
     final val mode // io.openhue.kmp.model/PowerupDimming.mode|{}mode[0]
         final fun <get-mode>(): io.openhue.kmp.model/PowerupDimmingMode? // io.openhue.kmp.model/PowerupDimming.mode.<get-mode>|<get-mode>(){}[0]
 
     final fun component1(): io.openhue.kmp.model/PowerupDimmingMode? // io.openhue.kmp.model/PowerupDimming.component1|component1(){}[0]
-    final fun component2(): kotlin/Double? // io.openhue.kmp.model/PowerupDimming.component2|component2(){}[0]
-    final fun component3(): io.openhue.kmp.model/PowerupDimmingColor? // io.openhue.kmp.model/PowerupDimming.component3|component3(){}[0]
-    final fun copy(io.openhue.kmp.model/PowerupDimmingMode? = ..., kotlin/Double? = ..., io.openhue.kmp.model/PowerupDimmingColor? = ...): io.openhue.kmp.model/PowerupDimming // io.openhue.kmp.model/PowerupDimming.copy|copy(io.openhue.kmp.model.PowerupDimmingMode?;kotlin.Double?;io.openhue.kmp.model.PowerupDimmingColor?){}[0]
+    final fun component2(): io.openhue.kmp.model/Dimming? // io.openhue.kmp.model/PowerupDimming.component2|component2(){}[0]
+    final fun copy(io.openhue.kmp.model/PowerupDimmingMode? = ..., io.openhue.kmp.model/Dimming? = ...): io.openhue.kmp.model/PowerupDimming // io.openhue.kmp.model/PowerupDimming.copy|copy(io.openhue.kmp.model.PowerupDimmingMode?;io.openhue.kmp.model.Dimming?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupDimming.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupDimming.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupDimming.toString|toString(){}[0]
@@ -5260,64 +5527,6 @@ final class io.openhue.kmp.model/PowerupDimming { // io.openhue.kmp.model/Poweru
 
     final object Companion { // io.openhue.kmp.model/PowerupDimming.Companion|null[0]
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupDimming> // io.openhue.kmp.model/PowerupDimming.Companion.serializer|serializer(){}[0]
-    }
-}
-
-final class io.openhue.kmp.model/PowerupDimmingColor { // io.openhue.kmp.model/PowerupDimmingColor|null[0]
-    constructor <init>(io.openhue.kmp.model/PowerupDimmingColorMode? = ..., io.openhue.kmp.model/PowerupDimmingColorColorTemperature? = ...) // io.openhue.kmp.model/PowerupDimmingColor.<init>|<init>(io.openhue.kmp.model.PowerupDimmingColorMode?;io.openhue.kmp.model.PowerupDimmingColorColorTemperature?){}[0]
-
-    final val colorTemperature // io.openhue.kmp.model/PowerupDimmingColor.colorTemperature|{}colorTemperature[0]
-        final fun <get-colorTemperature>(): io.openhue.kmp.model/PowerupDimmingColorColorTemperature? // io.openhue.kmp.model/PowerupDimmingColor.colorTemperature.<get-colorTemperature>|<get-colorTemperature>(){}[0]
-    final val mode // io.openhue.kmp.model/PowerupDimmingColor.mode|{}mode[0]
-        final fun <get-mode>(): io.openhue.kmp.model/PowerupDimmingColorMode? // io.openhue.kmp.model/PowerupDimmingColor.mode.<get-mode>|<get-mode>(){}[0]
-
-    final fun component1(): io.openhue.kmp.model/PowerupDimmingColorMode? // io.openhue.kmp.model/PowerupDimmingColor.component1|component1(){}[0]
-    final fun component2(): io.openhue.kmp.model/PowerupDimmingColorColorTemperature? // io.openhue.kmp.model/PowerupDimmingColor.component2|component2(){}[0]
-    final fun copy(io.openhue.kmp.model/PowerupDimmingColorMode? = ..., io.openhue.kmp.model/PowerupDimmingColorColorTemperature? = ...): io.openhue.kmp.model/PowerupDimmingColor // io.openhue.kmp.model/PowerupDimmingColor.copy|copy(io.openhue.kmp.model.PowerupDimmingColorMode?;io.openhue.kmp.model.PowerupDimmingColorColorTemperature?){}[0]
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupDimmingColor.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupDimmingColor.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupDimmingColor.toString|toString(){}[0]
-
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/PowerupDimmingColor> { // io.openhue.kmp.model/PowerupDimmingColor.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/PowerupDimmingColor.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/PowerupDimmingColor.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
-
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/PowerupDimmingColor.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/PowerupDimmingColor // io.openhue.kmp.model/PowerupDimmingColor.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/PowerupDimmingColor) // io.openhue.kmp.model/PowerupDimmingColor.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.PowerupDimmingColor){}[0]
-    }
-
-    final object Companion { // io.openhue.kmp.model/PowerupDimmingColor.Companion|null[0]
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupDimmingColor> // io.openhue.kmp.model/PowerupDimmingColor.Companion.serializer|serializer(){}[0]
-    }
-}
-
-final class io.openhue.kmp.model/PowerupDimmingColorColorTemperature { // io.openhue.kmp.model/PowerupDimmingColorColorTemperature|null[0]
-    constructor <init>(kotlin/Int? = ..., io.openhue.kmp.model/Color? = ...) // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.<init>|<init>(kotlin.Int?;io.openhue.kmp.model.Color?){}[0]
-
-    final val color // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.color|{}color[0]
-        final fun <get-color>(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.color.<get-color>|<get-color>(){}[0]
-    final val mirek // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.mirek|{}mirek[0]
-        final fun <get-mirek>(): kotlin/Int? // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.mirek.<get-mirek>|<get-mirek>(){}[0]
-
-    final fun component1(): kotlin/Int? // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.component1|component1(){}[0]
-    final fun component2(): io.openhue.kmp.model/Color? // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.component2|component2(){}[0]
-    final fun copy(kotlin/Int? = ..., io.openhue.kmp.model/Color? = ...): io.openhue.kmp.model/PowerupDimmingColorColorTemperature // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.copy|copy(kotlin.Int?;io.openhue.kmp.model.Color?){}[0]
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.toString|toString(){}[0]
-
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/PowerupDimmingColorColorTemperature> { // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
-
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/PowerupDimmingColorColorTemperature // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/PowerupDimmingColorColorTemperature) // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.PowerupDimmingColorColorTemperature){}[0]
-    }
-
-    final object Companion { // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.Companion|null[0]
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupDimmingColorColorTemperature> // io.openhue.kmp.model/PowerupDimmingColorColorTemperature.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -5878,8 +6087,63 @@ final class io.openhue.kmp.model/RoomPut { // io.openhue.kmp.model/RoomPut|null[
     }
 }
 
+final class io.openhue.kmp.model/SceneExtendedEffects { // io.openhue.kmp.model/SceneExtendedEffects|null[0]
+    constructor <init>(io.openhue.kmp.model/SceneExtendedEffectsAction? = ...) // io.openhue.kmp.model/SceneExtendedEffects.<init>|<init>(io.openhue.kmp.model.SceneExtendedEffectsAction?){}[0]
+
+    final val action // io.openhue.kmp.model/SceneExtendedEffects.action|{}action[0]
+        final fun <get-action>(): io.openhue.kmp.model/SceneExtendedEffectsAction? // io.openhue.kmp.model/SceneExtendedEffects.action.<get-action>|<get-action>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/SceneExtendedEffectsAction? // io.openhue.kmp.model/SceneExtendedEffects.component1|component1(){}[0]
+    final fun copy(io.openhue.kmp.model/SceneExtendedEffectsAction? = ...): io.openhue.kmp.model/SceneExtendedEffects // io.openhue.kmp.model/SceneExtendedEffects.copy|copy(io.openhue.kmp.model.SceneExtendedEffectsAction?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/SceneExtendedEffects.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/SceneExtendedEffects.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/SceneExtendedEffects.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/SceneExtendedEffects> { // io.openhue.kmp.model/SceneExtendedEffects.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/SceneExtendedEffects.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/SceneExtendedEffects.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/SceneExtendedEffects.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/SceneExtendedEffects // io.openhue.kmp.model/SceneExtendedEffects.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/SceneExtendedEffects) // io.openhue.kmp.model/SceneExtendedEffects.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.SceneExtendedEffects){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/SceneExtendedEffects.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/SceneExtendedEffects> // io.openhue.kmp.model/SceneExtendedEffects.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/SceneExtendedEffectsAction { // io.openhue.kmp.model/SceneExtendedEffectsAction|null[0]
+    constructor <init>(io.openhue.kmp.model/SupportedEffects? = ..., io.openhue.kmp.model/EffectsV2Parameters? = ...) // io.openhue.kmp.model/SceneExtendedEffectsAction.<init>|<init>(io.openhue.kmp.model.SupportedEffects?;io.openhue.kmp.model.EffectsV2Parameters?){}[0]
+
+    final val effect // io.openhue.kmp.model/SceneExtendedEffectsAction.effect|{}effect[0]
+        final fun <get-effect>(): io.openhue.kmp.model/SupportedEffects? // io.openhue.kmp.model/SceneExtendedEffectsAction.effect.<get-effect>|<get-effect>(){}[0]
+    final val parameters // io.openhue.kmp.model/SceneExtendedEffectsAction.parameters|{}parameters[0]
+        final fun <get-parameters>(): io.openhue.kmp.model/EffectsV2Parameters? // io.openhue.kmp.model/SceneExtendedEffectsAction.parameters.<get-parameters>|<get-parameters>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/SupportedEffects? // io.openhue.kmp.model/SceneExtendedEffectsAction.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.model/EffectsV2Parameters? // io.openhue.kmp.model/SceneExtendedEffectsAction.component2|component2(){}[0]
+    final fun copy(io.openhue.kmp.model/SupportedEffects? = ..., io.openhue.kmp.model/EffectsV2Parameters? = ...): io.openhue.kmp.model/SceneExtendedEffectsAction // io.openhue.kmp.model/SceneExtendedEffectsAction.copy|copy(io.openhue.kmp.model.SupportedEffects?;io.openhue.kmp.model.EffectsV2Parameters?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/SceneExtendedEffectsAction.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/SceneExtendedEffectsAction.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/SceneExtendedEffectsAction.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/SceneExtendedEffectsAction> { // io.openhue.kmp.model/SceneExtendedEffectsAction.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/SceneExtendedEffectsAction.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/SceneExtendedEffectsAction.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/SceneExtendedEffectsAction.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/SceneExtendedEffectsAction // io.openhue.kmp.model/SceneExtendedEffectsAction.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/SceneExtendedEffectsAction) // io.openhue.kmp.model/SceneExtendedEffectsAction.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.SceneExtendedEffectsAction){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/SceneExtendedEffectsAction.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/SceneExtendedEffectsAction> // io.openhue.kmp.model/SceneExtendedEffectsAction.Companion.serializer|serializer(){}[0]
+    }
+}
+
 final class io.openhue.kmp.model/SceneGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/SceneGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ActionGet>? = ..., io.openhue.kmp.model/SceneMetadata? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ScenePalette? = ..., kotlin/Double? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/SceneStatus? = ...) // io.openhue.kmp.model/SceneGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ActionGet>?;io.openhue.kmp.model.SceneMetadata?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ScenePalette?;kotlin.Double?;kotlin.Boolean?;io.openhue.kmp.model.SceneStatus?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ActionGet>? = ..., io.openhue.kmp.model/SceneMetadata? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ScenePalette? = ..., kotlin/Double? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/SceneStatus? = ..., kotlinx.serialization.json/JsonObject? = ..., io.openhue.kmp.model/SceneLastActionsUpdate? = ...) // io.openhue.kmp.model/SceneGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ActionGet>?;io.openhue.kmp.model.SceneMetadata?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ScenePalette?;kotlin.Double?;kotlin.Boolean?;io.openhue.kmp.model.SceneStatus?;kotlinx.serialization.json.JsonObject?;io.openhue.kmp.model.SceneLastActionsUpdate?){}[0]
 
     final val actions // io.openhue.kmp.model/SceneGet.actions|{}actions[0]
         final fun <get-actions>(): kotlin.collections/List<io.openhue.kmp.model/ActionGet>? // io.openhue.kmp.model/SceneGet.actions.<get-actions>|<get-actions>(){}[0]
@@ -5891,12 +6155,16 @@ final class io.openhue.kmp.model/SceneGet : io.openhue.kmp.model/HueResource { /
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/SceneGet.id.<get-id>|<get-id>(){}[0]
     final val idV1 // io.openhue.kmp.model/SceneGet.idV1|{}idV1[0]
         final fun <get-idV1>(): kotlin/String? // io.openhue.kmp.model/SceneGet.idV1.<get-idV1>|<get-idV1>(){}[0]
+    final val lastActionsUpdate // io.openhue.kmp.model/SceneGet.lastActionsUpdate|{}lastActionsUpdate[0]
+        final fun <get-lastActionsUpdate>(): io.openhue.kmp.model/SceneLastActionsUpdate? // io.openhue.kmp.model/SceneGet.lastActionsUpdate.<get-lastActionsUpdate>|<get-lastActionsUpdate>(){}[0]
     final val metadata // io.openhue.kmp.model/SceneGet.metadata|{}metadata[0]
         final fun <get-metadata>(): io.openhue.kmp.model/SceneMetadata? // io.openhue.kmp.model/SceneGet.metadata.<get-metadata>|<get-metadata>(){}[0]
     final val owner // io.openhue.kmp.model/SceneGet.owner|{}owner[0]
         final fun <get-owner>(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/SceneGet.owner.<get-owner>|<get-owner>(){}[0]
     final val palette // io.openhue.kmp.model/SceneGet.palette|{}palette[0]
         final fun <get-palette>(): io.openhue.kmp.model/ScenePalette? // io.openhue.kmp.model/SceneGet.palette.<get-palette>|<get-palette>(){}[0]
+    final val recall // io.openhue.kmp.model/SceneGet.recall|{}recall[0]
+        final fun <get-recall>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/SceneGet.recall.<get-recall>|<get-recall>(){}[0]
     final val speed // io.openhue.kmp.model/SceneGet.speed|{}speed[0]
         final fun <get-speed>(): kotlin/Double? // io.openhue.kmp.model/SceneGet.speed.<get-speed>|<get-speed>(){}[0]
     final val status // io.openhue.kmp.model/SceneGet.status|{}status[0]
@@ -5907,6 +6175,8 @@ final class io.openhue.kmp.model/SceneGet : io.openhue.kmp.model/HueResource { /
     final fun component1(): kotlin/String // io.openhue.kmp.model/SceneGet.component1|component1(){}[0]
     final fun component10(): kotlin/Boolean? // io.openhue.kmp.model/SceneGet.component10|component10(){}[0]
     final fun component11(): io.openhue.kmp.model/SceneStatus? // io.openhue.kmp.model/SceneGet.component11|component11(){}[0]
+    final fun component12(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/SceneGet.component12|component12(){}[0]
+    final fun component13(): io.openhue.kmp.model/SceneLastActionsUpdate? // io.openhue.kmp.model/SceneGet.component13|component13(){}[0]
     final fun component2(): kotlin/String // io.openhue.kmp.model/SceneGet.component2|component2(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/SceneGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/SceneGet.component4|component4(){}[0]
@@ -5915,7 +6185,7 @@ final class io.openhue.kmp.model/SceneGet : io.openhue.kmp.model/HueResource { /
     final fun component7(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/SceneGet.component7|component7(){}[0]
     final fun component8(): io.openhue.kmp.model/ScenePalette? // io.openhue.kmp.model/SceneGet.component8|component8(){}[0]
     final fun component9(): kotlin/Double? // io.openhue.kmp.model/SceneGet.component9|component9(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ActionGet>? = ..., io.openhue.kmp.model/SceneMetadata? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ScenePalette? = ..., kotlin/Double? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/SceneStatus? = ...): io.openhue.kmp.model/SceneGet // io.openhue.kmp.model/SceneGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ActionGet>?;io.openhue.kmp.model.SceneMetadata?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ScenePalette?;kotlin.Double?;kotlin.Boolean?;io.openhue.kmp.model.SceneStatus?){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ActionGet>? = ..., io.openhue.kmp.model/SceneMetadata? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ScenePalette? = ..., kotlin/Double? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/SceneStatus? = ..., kotlinx.serialization.json/JsonObject? = ..., io.openhue.kmp.model/SceneLastActionsUpdate? = ...): io.openhue.kmp.model/SceneGet // io.openhue.kmp.model/SceneGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ActionGet>?;io.openhue.kmp.model.SceneMetadata?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ScenePalette?;kotlin.Double?;kotlin.Boolean?;io.openhue.kmp.model.SceneStatus?;kotlinx.serialization.json.JsonObject?;io.openhue.kmp.model.SceneLastActionsUpdate?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/SceneGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/SceneGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/SceneGet.toString|toString(){}[0]
@@ -5933,6 +6203,32 @@ final class io.openhue.kmp.model/SceneGet : io.openhue.kmp.model/HueResource { /
         final val $childSerializers // io.openhue.kmp.model/SceneGet.Companion.$childSerializers|{}$childSerializers[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/SceneGet> // io.openhue.kmp.model/SceneGet.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/SceneLastActionsUpdate { // io.openhue.kmp.model/SceneLastActionsUpdate|null[0]
+    constructor <init>(kotlin/String? = ...) // io.openhue.kmp.model/SceneLastActionsUpdate.<init>|<init>(kotlin.String?){}[0]
+
+    final val source // io.openhue.kmp.model/SceneLastActionsUpdate.source|{}source[0]
+        final fun <get-source>(): kotlin/String? // io.openhue.kmp.model/SceneLastActionsUpdate.source.<get-source>|<get-source>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.model/SceneLastActionsUpdate.component1|component1(){}[0]
+    final fun copy(kotlin/String? = ...): io.openhue.kmp.model/SceneLastActionsUpdate // io.openhue.kmp.model/SceneLastActionsUpdate.copy|copy(kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/SceneLastActionsUpdate.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/SceneLastActionsUpdate.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/SceneLastActionsUpdate.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/SceneLastActionsUpdate> { // io.openhue.kmp.model/SceneLastActionsUpdate.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/SceneLastActionsUpdate.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/SceneLastActionsUpdate.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/SceneLastActionsUpdate.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/SceneLastActionsUpdate // io.openhue.kmp.model/SceneLastActionsUpdate.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/SceneLastActionsUpdate) // io.openhue.kmp.model/SceneLastActionsUpdate.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.SceneLastActionsUpdate){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/SceneLastActionsUpdate.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/SceneLastActionsUpdate> // io.openhue.kmp.model/SceneLastActionsUpdate.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -5969,7 +6265,7 @@ final class io.openhue.kmp.model/SceneMetadata { // io.openhue.kmp.model/SceneMe
 }
 
 final class io.openhue.kmp.model/ScenePalette { // io.openhue.kmp.model/ScenePalette|null[0]
-    constructor <init>(kotlin.collections/List<io.openhue.kmp.model/ColorPaletteGet>? = ..., kotlin.collections/List<io.openhue.kmp.model/Dimming>? = ..., kotlin.collections/List<io.openhue.kmp.model/ColorTemperaturePalettePost>? = ..., kotlin.collections/List<io.openhue.kmp.model/ScenePaletteEffects>? = ...) // io.openhue.kmp.model/ScenePalette.<init>|<init>(kotlin.collections.List<io.openhue.kmp.model.ColorPaletteGet>?;kotlin.collections.List<io.openhue.kmp.model.Dimming>?;kotlin.collections.List<io.openhue.kmp.model.ColorTemperaturePalettePost>?;kotlin.collections.List<io.openhue.kmp.model.ScenePaletteEffects>?){}[0]
+    constructor <init>(kotlin.collections/List<io.openhue.kmp.model/ColorPaletteGet>? = ..., kotlin.collections/List<io.openhue.kmp.model/Dimming>? = ..., kotlin.collections/List<io.openhue.kmp.model/ColorTemperaturePalettePost>? = ..., kotlin.collections/List<io.openhue.kmp.model/ScenePaletteEffects>? = ..., kotlin.collections/List<io.openhue.kmp.model/SceneExtendedEffects>? = ...) // io.openhue.kmp.model/ScenePalette.<init>|<init>(kotlin.collections.List<io.openhue.kmp.model.ColorPaletteGet>?;kotlin.collections.List<io.openhue.kmp.model.Dimming>?;kotlin.collections.List<io.openhue.kmp.model.ColorTemperaturePalettePost>?;kotlin.collections.List<io.openhue.kmp.model.ScenePaletteEffects>?;kotlin.collections.List<io.openhue.kmp.model.SceneExtendedEffects>?){}[0]
 
     final val color // io.openhue.kmp.model/ScenePalette.color|{}color[0]
         final fun <get-color>(): kotlin.collections/List<io.openhue.kmp.model/ColorPaletteGet>? // io.openhue.kmp.model/ScenePalette.color.<get-color>|<get-color>(){}[0]
@@ -5979,12 +6275,15 @@ final class io.openhue.kmp.model/ScenePalette { // io.openhue.kmp.model/ScenePal
         final fun <get-dimming>(): kotlin.collections/List<io.openhue.kmp.model/Dimming>? // io.openhue.kmp.model/ScenePalette.dimming.<get-dimming>|<get-dimming>(){}[0]
     final val effects // io.openhue.kmp.model/ScenePalette.effects|{}effects[0]
         final fun <get-effects>(): kotlin.collections/List<io.openhue.kmp.model/ScenePaletteEffects>? // io.openhue.kmp.model/ScenePalette.effects.<get-effects>|<get-effects>(){}[0]
+    final val effectsV2 // io.openhue.kmp.model/ScenePalette.effectsV2|{}effectsV2[0]
+        final fun <get-effectsV2>(): kotlin.collections/List<io.openhue.kmp.model/SceneExtendedEffects>? // io.openhue.kmp.model/ScenePalette.effectsV2.<get-effectsV2>|<get-effectsV2>(){}[0]
 
     final fun component1(): kotlin.collections/List<io.openhue.kmp.model/ColorPaletteGet>? // io.openhue.kmp.model/ScenePalette.component1|component1(){}[0]
     final fun component2(): kotlin.collections/List<io.openhue.kmp.model/Dimming>? // io.openhue.kmp.model/ScenePalette.component2|component2(){}[0]
     final fun component3(): kotlin.collections/List<io.openhue.kmp.model/ColorTemperaturePalettePost>? // io.openhue.kmp.model/ScenePalette.component3|component3(){}[0]
     final fun component4(): kotlin.collections/List<io.openhue.kmp.model/ScenePaletteEffects>? // io.openhue.kmp.model/ScenePalette.component4|component4(){}[0]
-    final fun copy(kotlin.collections/List<io.openhue.kmp.model/ColorPaletteGet>? = ..., kotlin.collections/List<io.openhue.kmp.model/Dimming>? = ..., kotlin.collections/List<io.openhue.kmp.model/ColorTemperaturePalettePost>? = ..., kotlin.collections/List<io.openhue.kmp.model/ScenePaletteEffects>? = ...): io.openhue.kmp.model/ScenePalette // io.openhue.kmp.model/ScenePalette.copy|copy(kotlin.collections.List<io.openhue.kmp.model.ColorPaletteGet>?;kotlin.collections.List<io.openhue.kmp.model.Dimming>?;kotlin.collections.List<io.openhue.kmp.model.ColorTemperaturePalettePost>?;kotlin.collections.List<io.openhue.kmp.model.ScenePaletteEffects>?){}[0]
+    final fun component5(): kotlin.collections/List<io.openhue.kmp.model/SceneExtendedEffects>? // io.openhue.kmp.model/ScenePalette.component5|component5(){}[0]
+    final fun copy(kotlin.collections/List<io.openhue.kmp.model/ColorPaletteGet>? = ..., kotlin.collections/List<io.openhue.kmp.model/Dimming>? = ..., kotlin.collections/List<io.openhue.kmp.model/ColorTemperaturePalettePost>? = ..., kotlin.collections/List<io.openhue.kmp.model/ScenePaletteEffects>? = ..., kotlin.collections/List<io.openhue.kmp.model/SceneExtendedEffects>? = ...): io.openhue.kmp.model/ScenePalette // io.openhue.kmp.model/ScenePalette.copy|copy(kotlin.collections.List<io.openhue.kmp.model.ColorPaletteGet>?;kotlin.collections.List<io.openhue.kmp.model.Dimming>?;kotlin.collections.List<io.openhue.kmp.model.ColorTemperaturePalettePost>?;kotlin.collections.List<io.openhue.kmp.model.ScenePaletteEffects>?;kotlin.collections.List<io.openhue.kmp.model.SceneExtendedEffects>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ScenePalette.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ScenePalette.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ScenePalette.toString|toString(){}[0]
@@ -6156,13 +6455,16 @@ final class io.openhue.kmp.model/SceneRecall { // io.openhue.kmp.model/SceneReca
 }
 
 final class io.openhue.kmp.model/SceneStatus { // io.openhue.kmp.model/SceneStatus|null[0]
-    constructor <init>(io.openhue.kmp.model/SceneStatusActive? = ...) // io.openhue.kmp.model/SceneStatus.<init>|<init>(io.openhue.kmp.model.SceneStatusActive?){}[0]
+    constructor <init>(io.openhue.kmp.model/SceneStatusActive? = ..., kotlin/String? = ...) // io.openhue.kmp.model/SceneStatus.<init>|<init>(io.openhue.kmp.model.SceneStatusActive?;kotlin.String?){}[0]
 
     final val active // io.openhue.kmp.model/SceneStatus.active|{}active[0]
         final fun <get-active>(): io.openhue.kmp.model/SceneStatusActive? // io.openhue.kmp.model/SceneStatus.active.<get-active>|<get-active>(){}[0]
+    final val lastRecall // io.openhue.kmp.model/SceneStatus.lastRecall|{}lastRecall[0]
+        final fun <get-lastRecall>(): kotlin/String? // io.openhue.kmp.model/SceneStatus.lastRecall.<get-lastRecall>|<get-lastRecall>(){}[0]
 
     final fun component1(): io.openhue.kmp.model/SceneStatusActive? // io.openhue.kmp.model/SceneStatus.component1|component1(){}[0]
-    final fun copy(io.openhue.kmp.model/SceneStatusActive? = ...): io.openhue.kmp.model/SceneStatus // io.openhue.kmp.model/SceneStatus.copy|copy(io.openhue.kmp.model.SceneStatusActive?){}[0]
+    final fun component2(): kotlin/String? // io.openhue.kmp.model/SceneStatus.component2|component2(){}[0]
+    final fun copy(io.openhue.kmp.model/SceneStatusActive? = ..., kotlin/String? = ...): io.openhue.kmp.model/SceneStatus // io.openhue.kmp.model/SceneStatus.copy|copy(io.openhue.kmp.model.SceneStatusActive?;kotlin.String?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/SceneStatus.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/SceneStatus.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/SceneStatus.toString|toString(){}[0]
@@ -8669,34 +8971,34 @@ final value class io.openhue.kmp.model/LightMode { // io.openhue.kmp.model/Light
     }
 }
 
-final value class io.openhue.kmp.model/LightPowerupDimmingColorMode { // io.openhue.kmp.model/LightPowerupDimmingColorMode|null[0]
-    constructor <init>(kotlin/String) // io.openhue.kmp.model/LightPowerupDimmingColorMode.<init>|<init>(kotlin.String){}[0]
+final value class io.openhue.kmp.model/LightPowerupColorMode { // io.openhue.kmp.model/LightPowerupColorMode|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.model/LightPowerupColorMode.<init>|<init>(kotlin.String){}[0]
 
-    final val value // io.openhue.kmp.model/LightPowerupDimmingColorMode.value|{}value[0]
-        final fun <get-value>(): kotlin/String // io.openhue.kmp.model/LightPowerupDimmingColorMode.value.<get-value>|<get-value>(){}[0]
+    final val value // io.openhue.kmp.model/LightPowerupColorMode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.model/LightPowerupColorMode.value.<get-value>|<get-value>(){}[0]
 
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupDimmingColorMode.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupDimmingColorMode.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupDimmingColorMode.toString|toString(){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/LightPowerupColorMode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/LightPowerupColorMode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/LightPowerupColorMode.toString|toString(){}[0]
 
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightPowerupDimmingColorMode> { // io.openhue.kmp.model/LightPowerupDimmingColorMode.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/LightPowerupDimmingColorMode.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightPowerupDimmingColorMode.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/LightPowerupColorMode> { // io.openhue.kmp.model/LightPowerupColorMode.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/LightPowerupColorMode.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/LightPowerupColorMode.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
 
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightPowerupDimmingColorMode.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightPowerupDimmingColorMode // io.openhue.kmp.model/LightPowerupDimmingColorMode.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightPowerupDimmingColorMode) // io.openhue.kmp.model/LightPowerupDimmingColorMode.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightPowerupDimmingColorMode){}[0]
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/LightPowerupColorMode.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/LightPowerupColorMode // io.openhue.kmp.model/LightPowerupColorMode.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/LightPowerupColorMode) // io.openhue.kmp.model/LightPowerupColorMode.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.LightPowerupColorMode){}[0]
     }
 
-    final object Companion { // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion|null[0]
-        final val Color // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.Color|{}Color[0]
-            final fun <get-Color>(): io.openhue.kmp.model/LightPowerupDimmingColorMode // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.Color.<get-Color>|<get-Color>(){}[0]
-        final val ColorTemperature // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.ColorTemperature|{}ColorTemperature[0]
-            final fun <get-ColorTemperature>(): io.openhue.kmp.model/LightPowerupDimmingColorMode // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.ColorTemperature.<get-ColorTemperature>|<get-ColorTemperature>(){}[0]
-        final val Previous // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.Previous|{}Previous[0]
-            final fun <get-Previous>(): io.openhue.kmp.model/LightPowerupDimmingColorMode // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.Previous.<get-Previous>|<get-Previous>(){}[0]
+    final object Companion { // io.openhue.kmp.model/LightPowerupColorMode.Companion|null[0]
+        final val Color // io.openhue.kmp.model/LightPowerupColorMode.Companion.Color|{}Color[0]
+            final fun <get-Color>(): io.openhue.kmp.model/LightPowerupColorMode // io.openhue.kmp.model/LightPowerupColorMode.Companion.Color.<get-Color>|<get-Color>(){}[0]
+        final val ColorTemperature // io.openhue.kmp.model/LightPowerupColorMode.Companion.ColorTemperature|{}ColorTemperature[0]
+            final fun <get-ColorTemperature>(): io.openhue.kmp.model/LightPowerupColorMode // io.openhue.kmp.model/LightPowerupColorMode.Companion.ColorTemperature.<get-ColorTemperature>|<get-ColorTemperature>(){}[0]
+        final val Previous // io.openhue.kmp.model/LightPowerupColorMode.Companion.Previous|{}Previous[0]
+            final fun <get-Previous>(): io.openhue.kmp.model/LightPowerupColorMode // io.openhue.kmp.model/LightPowerupColorMode.Companion.Previous.<get-Previous>|<get-Previous>(){}[0]
 
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupDimmingColorMode> // io.openhue.kmp.model/LightPowerupDimmingColorMode.Companion.serializer|serializer(){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/LightPowerupColorMode> // io.openhue.kmp.model/LightPowerupColorMode.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -8911,34 +9213,34 @@ final value class io.openhue.kmp.model/MotionSensitivityStatus { // io.openhue.k
     }
 }
 
-final value class io.openhue.kmp.model/PowerupDimmingColorMode { // io.openhue.kmp.model/PowerupDimmingColorMode|null[0]
-    constructor <init>(kotlin/String) // io.openhue.kmp.model/PowerupDimmingColorMode.<init>|<init>(kotlin.String){}[0]
+final value class io.openhue.kmp.model/PowerupColorMode { // io.openhue.kmp.model/PowerupColorMode|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.model/PowerupColorMode.<init>|<init>(kotlin.String){}[0]
 
-    final val value // io.openhue.kmp.model/PowerupDimmingColorMode.value|{}value[0]
-        final fun <get-value>(): kotlin/String // io.openhue.kmp.model/PowerupDimmingColorMode.value.<get-value>|<get-value>(){}[0]
+    final val value // io.openhue.kmp.model/PowerupColorMode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.model/PowerupColorMode.value.<get-value>|<get-value>(){}[0]
 
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupDimmingColorMode.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupDimmingColorMode.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupDimmingColorMode.toString|toString(){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/PowerupColorMode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/PowerupColorMode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/PowerupColorMode.toString|toString(){}[0]
 
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/PowerupDimmingColorMode> { // io.openhue.kmp.model/PowerupDimmingColorMode.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/PowerupDimmingColorMode.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/PowerupDimmingColorMode.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/PowerupColorMode> { // io.openhue.kmp.model/PowerupColorMode.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/PowerupColorMode.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/PowerupColorMode.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
 
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/PowerupDimmingColorMode.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/PowerupDimmingColorMode // io.openhue.kmp.model/PowerupDimmingColorMode.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/PowerupDimmingColorMode) // io.openhue.kmp.model/PowerupDimmingColorMode.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.PowerupDimmingColorMode){}[0]
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/PowerupColorMode.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/PowerupColorMode // io.openhue.kmp.model/PowerupColorMode.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/PowerupColorMode) // io.openhue.kmp.model/PowerupColorMode.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.PowerupColorMode){}[0]
     }
 
-    final object Companion { // io.openhue.kmp.model/PowerupDimmingColorMode.Companion|null[0]
-        final val Color // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.Color|{}Color[0]
-            final fun <get-Color>(): io.openhue.kmp.model/PowerupDimmingColorMode // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.Color.<get-Color>|<get-Color>(){}[0]
-        final val ColorTemperature // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.ColorTemperature|{}ColorTemperature[0]
-            final fun <get-ColorTemperature>(): io.openhue.kmp.model/PowerupDimmingColorMode // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.ColorTemperature.<get-ColorTemperature>|<get-ColorTemperature>(){}[0]
-        final val Previous // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.Previous|{}Previous[0]
-            final fun <get-Previous>(): io.openhue.kmp.model/PowerupDimmingColorMode // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.Previous.<get-Previous>|<get-Previous>(){}[0]
+    final object Companion { // io.openhue.kmp.model/PowerupColorMode.Companion|null[0]
+        final val Color // io.openhue.kmp.model/PowerupColorMode.Companion.Color|{}Color[0]
+            final fun <get-Color>(): io.openhue.kmp.model/PowerupColorMode // io.openhue.kmp.model/PowerupColorMode.Companion.Color.<get-Color>|<get-Color>(){}[0]
+        final val ColorTemperature // io.openhue.kmp.model/PowerupColorMode.Companion.ColorTemperature|{}ColorTemperature[0]
+            final fun <get-ColorTemperature>(): io.openhue.kmp.model/PowerupColorMode // io.openhue.kmp.model/PowerupColorMode.Companion.ColorTemperature.<get-ColorTemperature>|<get-ColorTemperature>(){}[0]
+        final val Previous // io.openhue.kmp.model/PowerupColorMode.Companion.Previous|{}Previous[0]
+            final fun <get-Previous>(): io.openhue.kmp.model/PowerupColorMode // io.openhue.kmp.model/PowerupColorMode.Companion.Previous.<get-Previous>|<get-Previous>(){}[0]
 
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupDimmingColorMode> // io.openhue.kmp.model/PowerupDimmingColorMode.Companion.serializer|serializer(){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/PowerupColorMode> // io.openhue.kmp.model/PowerupColorMode.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -9872,6 +10174,8 @@ final value class io.openhue.kmp.model/SupportedGradientMode { // io.openhue.kmp
             final fun <get-InterpolatedPaletteMirrored>(): io.openhue.kmp.model/SupportedGradientMode // io.openhue.kmp.model/SupportedGradientMode.Companion.InterpolatedPaletteMirrored.<get-InterpolatedPaletteMirrored>|<get-InterpolatedPaletteMirrored>(){}[0]
         final val RandomPixelated // io.openhue.kmp.model/SupportedGradientMode.Companion.RandomPixelated|{}RandomPixelated[0]
             final fun <get-RandomPixelated>(): io.openhue.kmp.model/SupportedGradientMode // io.openhue.kmp.model/SupportedGradientMode.Companion.RandomPixelated.<get-RandomPixelated>|<get-RandomPixelated>(){}[0]
+        final val SegmentedPalette // io.openhue.kmp.model/SupportedGradientMode.Companion.SegmentedPalette|{}SegmentedPalette[0]
+            final fun <get-SegmentedPalette>(): io.openhue.kmp.model/SupportedGradientMode // io.openhue.kmp.model/SupportedGradientMode.Companion.SegmentedPalette.<get-SegmentedPalette>|<get-SegmentedPalette>(){}[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/SupportedGradientMode> // io.openhue.kmp.model/SupportedGradientMode.Companion.serializer|serializer(){}[0]
     }

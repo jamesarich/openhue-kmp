@@ -4,6 +4,7 @@ package io.openhue.kmp.model
 import kotlin.String
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonObject
 
 @Serializable
 public data class GroupedLightGet(
@@ -38,4 +39,29 @@ public data class GroupedLightGet(
      */
     @SerialName("signaling")
     public val signaling: GroupedLightSignaling? = null,
+    /**
+     * Empty on GET. Write relative dimming through GroupedLightPut.
+     */
+    @SerialName("dimming_delta")
+    public val dimmingDelta: JsonObject? = null,
+    /**
+     * Empty on GET. Write color through GroupedLightPut.
+     */
+    @SerialName("color")
+    public val color: JsonObject? = null,
+    /**
+     * Empty on GET. Write color temperature through GroupedLightPut.
+     */
+    @SerialName("color_temperature")
+    public val colorTemperature: JsonObject? = null,
+    /**
+     * Empty on GET. Write relative color temperature through GroupedLightPut.
+     */
+    @SerialName("color_temperature_delta")
+    public val colorTemperatureDelta: JsonObject? = null,
+    /**
+     * Empty on GET. Write transition duration through GroupedLightPut.
+     */
+    @SerialName("dynamics")
+    public val dynamics: JsonObject? = null,
 ) : HueResource

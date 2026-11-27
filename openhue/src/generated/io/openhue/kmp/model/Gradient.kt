@@ -4,7 +4,6 @@ package io.openhue.kmp.model
 import kotlin.collections.List
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
-import kotlinx.serialization.json.JsonObject
 
 /**
  * Basic feature containing gradient properties.
@@ -15,7 +14,7 @@ public data class Gradient(
      * Collection of gradients points. For control of the gradient points through a PUT a minimum of 2 points need to be provided.
      */
     @SerialName("points")
-    public val points: List<JsonObject>? = null,
+    public val points: List<GradientPoints>? = null,
     @SerialName("mode")
     public val mode: SupportedGradientMode? = null,
 )

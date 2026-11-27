@@ -11,8 +11,8 @@ Status: experimental. Nothing is published to a remote repository yet and the AP
 
 ## Features
 
-- **Full CLIP v2 coverage.** Models and endpoints are generated from openhue-api `1.2`, one
-  endpoint group per resource type (`client.lights`, `client.scenes`, ...).
+- **Full CLIP v2 coverage.** Models and endpoints are generated from openhue-api `1.2+0871765`
+  (`main` after 1.2), one endpoint group per resource type (`client.lights`, `client.scenes`, ...).
 - **Lenient decoding.** Unknown enum values, unknown resource types and extra fields decode
   without failing and keep their original values.
 - **Pinned TLS on every target.** The client trusts only the Hue root CAs and checks the
@@ -302,7 +302,7 @@ requires `OPENHUE_MCP_TOKEN` (or `OPENHUE_MCP_TOKEN_FILE`) as a bearer token.
 ## Documentation
 
 - API reference: run `./kotlin do docs` and open `build/dokka/html/openhue/index.html`.
-- Spec: openhue-api `1.2`, vendored as `spec/openhue.yaml`. The version is in `spec/SPEC_VERSION`
+- Spec: openhue-api `1.2+0871765`, vendored as `spec/openhue.yaml`. The version is in `spec/SPEC_VERSION`
   and in the `SPEC_VERSION` constant.
 - Where real bridges differ from the spec: [docs/spec-defects.md](docs/spec-defects.md).
 - Samples: `samples/cli` is a JVM command-line client and `samples/android` checks bridge TLS on

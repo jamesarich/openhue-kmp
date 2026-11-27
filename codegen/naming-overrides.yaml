@@ -7,13 +7,12 @@ schemaNames:
   LightGet.dynamics: LightDynamicsGet
   # fullSpecBuilds rejects names ending in a digit; the spec describes this as "extended effect control".
   EffectsV2: ExtendedEffects
+  SceneEffectsV2: SceneExtendedEffects
 
 # Key: the dotted location of a property whose spec type the bridge contradicts badly enough that decoding fails.
 # It becomes a JsonObject (List<JsonObject> for an array); the value says what the bridge sends. See docs/spec-defects.md.
 freeForm:
   BehaviorInstanceGet.dependees: "items {target: ResourceIdentifier, level, type}, not ResourceIdentifier"
-  Gradient.points: "items {color: {xy}}, not Color {xy}"
-  LightGet.gradient.points: "items {color: {xy}}, not Color {xy}"
 
 # Key: the `{rtype}` of `/clip/v2/resource/{rtype}` (`resource` for `/clip/v2/resource` itself).
 # Value: the property on the client, read as `client.<value>.list()`.

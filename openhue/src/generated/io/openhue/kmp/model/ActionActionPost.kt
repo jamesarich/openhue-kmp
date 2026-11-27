@@ -24,6 +24,8 @@ public data class ActionActionPost(
      */
     @SerialName("effects")
     public val effects: ActionActionEffects? = null,
+    @SerialName("effects_v2")
+    public val effectsV2: SceneExtendedEffects? = null,
     @SerialName("dynamics")
     public val dynamics: Dynamics? = null,
 )

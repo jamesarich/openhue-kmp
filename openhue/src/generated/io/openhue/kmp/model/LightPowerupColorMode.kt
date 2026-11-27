@@ -10,15 +10,15 @@ import kotlinx.serialization.Serializable
  */
 @Serializable
 @JvmInline
-public value class PowerupDimmingColorMode(
+public value class LightPowerupColorMode(
     public val `value`: String,
 ) {
     public companion object {
-        public val ColorTemperature: PowerupDimmingColorMode =
-                PowerupDimmingColorMode("color_temperature")
+        public val ColorTemperature: LightPowerupColorMode =
+                LightPowerupColorMode("color_temperature")
 
-        public val Color: PowerupDimmingColorMode = PowerupDimmingColorMode("color")
+        public val Color: LightPowerupColorMode = LightPowerupColorMode("color")
 
-        public val Previous: PowerupDimmingColorMode = PowerupDimmingColorMode("previous")
+        public val Previous: LightPowerupColorMode = LightPowerupColorMode("previous")
     }
 }

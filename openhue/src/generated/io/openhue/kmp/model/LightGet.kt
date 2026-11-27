@@ -45,8 +45,18 @@ public data class LightGet(
     public val on: On? = null,
     @SerialName("dimming")
     public val dimming: LightDimming? = null,
+    /**
+     * Present on dimmable lights and empty on GET. Write relative dimming through LightPut.
+     */
+    @SerialName("dimming_delta")
+    public val dimmingDelta: JsonObject? = null,
     @SerialName("color_temperature")
     public val colorTemperature: LightColorTemperature? = null,
+    /**
+     * Present on color temperature lights and empty on GET. Write relative color temperature through LightPut.
+     */
+    @SerialName("color_temperature_delta")
+    public val colorTemperatureDelta: JsonObject? = null,
     @SerialName("color")
     public val color: LightColor? = null,
     @SerialName("dynamics")
@@ -92,4 +102,9 @@ public data class LightGet(
      */
     @SerialName("geometry")
     public val geometry: LightGeometry? = null,
+    /**
+     * Mounting configuration of the light, reported by lights such as wall washers and lightstrips.
+     */
+    @SerialName("content_configuration")
+    public val contentConfiguration: LightContentConfiguration? = null,
 ) : HueResource

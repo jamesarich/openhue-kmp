@@ -16,6 +16,7 @@ import io.openhue.kmp.model.Dynamics
 import io.openhue.kmp.model.Effects
 import io.openhue.kmp.model.GamutPosition
 import io.openhue.kmp.model.Gradient
+import io.openhue.kmp.model.GradientPoints
 import io.openhue.kmp.model.GroupedLightPut
 import io.openhue.kmp.model.LightDynamics
 import io.openhue.kmp.model.LightPut
@@ -29,8 +30,6 @@ import io.openhue.kmp.model.SupportedEffects
 import io.openhue.kmp.model.SupportedGradientMode
 import io.openhue.kmp.model.SupportedTimedEffects
 import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.buildJsonObject
-import kotlinx.serialization.json.put
 
 // Ranges from spec/openhue.yaml: Dimming, DimmingDelta, ColorTemperature (mirek), ColorTemperatureDelta, Signaling,
 // LightTimedEffectsPut and Gradient.
@@ -290,18 +289,4 @@ internal class LightState private constructor(private val args: JsonObject, priv
 private fun JsonObject.enumOf(name: String, values: List<String>): String =
     optEnum(name.substringAfterLast('.'), values) ?: throw IllegalArgumentException("$name is required")
 
-/** A gradient point as the bridge takes it: `{color: {xy}}` (see docs/spec-defects.md). */
-private fun pointOf(xy: GamutPosition): JsonObject = buildJsonObject {
-    put(
-        "color",
-        buildJsonObject {
-            put(
-                "xy",
-                buildJsonObject {
-                    put("x", xy.x)
-                    put("y", xy.y)
-                },
-            )
-        },
-    )
-}
+private fun pointOf(xy: GamutPosition): GradientPoints = GradientPoints(color = Color(xy = xy))
