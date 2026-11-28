@@ -48,15 +48,14 @@ this repository:
 ./kotlin publish mavenLocal -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing
 ```
 
-The library depends on a Ktor EAP build and on the Kotlin 2.5.20 dev `kotlin-stdlib`, so consumers
-also need the Ktor EAP repository and JetBrains' Kotlin bootstrap repository.
+The library depends on the Kotlin 2.5.20 dev `kotlin-stdlib`, so consumers also need JetBrains'
+Kotlin bootstrap repository.
 
 With the [Kotlin Toolchain](https://kotlin-toolchain.org), in `module.yaml`:
 
 ```yaml
 repositories:
   - url: mavenLocal
-  - url: https://redirector.kotlinlang.org/maven/ktor-eap
   - url: https://packages.jetbrains.team/maven/p/kt/bootstrap
 
 dependencies:
@@ -74,7 +73,6 @@ repositories {
     mavenLocal()
     mavenCentral()
     google()
-    maven("https://redirector.kotlinlang.org/maven/ktor-eap")
     maven("https://packages.jetbrains.team/maven/p/kt/bootstrap")
 }
 

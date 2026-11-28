@@ -245,8 +245,8 @@ Update the Toolchain wrapper by hand, since it pins a checksum:
 
 - `allWarningsAsErrors` set module-wide breaks `publish`, so it is set per leaf platform: shared
   metadata compiles get a `-no-endorsed-libs` warning, still passed on Toolchain `main`.
-- Kotlin `-dev-` and Ktor `-eap` builds are not on Maven Central. Move both to stable releases
-  before the first Central release, or consumers cannot resolve the published POMs.
+- Kotlin `-dev-` builds are not on Maven Central. Move to a stable release before the first
+  Central release, or consumers cannot resolve the published POMs.
 - JVM and Android tests run on the Toolchain's Kotlin 2.4 stdlib, so library code avoids
   2.5-only stdlib APIs.
 - Tests cannot read files on the iOS simulator, so `codegen-plugin` embeds
