@@ -25,6 +25,11 @@ scripts/format.sh --check      # needs Docker; drop --check to rewrite
 
 detekt has no baseline: fix a finding or `@Suppress` it at the site with a one-line reason.
 
+Prerequisites: JDK 25 for the wrapper (the Toolchain rejects a `JAVA_HOME` of another major version
+and then tries to download one), and the Android SDK with its license accepted. Running as root
+makes `FileCredentialStoreTest.failedWriteKeepsOldContent` fail, because root ignores the read-only
+directory the test creates; that is not a code bug.
+
 Use `--include-test=<fqn>` for one test method. Apple targets build only on a Mac. From Linux, `scripts/mac-check.sh <kotlin args...>` runs
 `./kotlin` on the Mac against a copy of the working tree. ABI baselines are updated there:
 `scripts/mac-check.sh build -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing -v release`, then
@@ -89,12 +94,21 @@ Use `--include-test=<fqn>` for one test method. Apple targets build only on a Ma
   `./kotlin run -m cli -- record`. Run `scripts/scan-secrets.sh` before any push; it must be
   clean.
 
-## Commits
+## Spec bumps
+
+Replacing `spec/openhue.yaml` is a multi-step change (`spec/SPEC_VERSION`, `Version.kt`, regenerate,
+spec-defects, ABI baseline). Follow `CONTRIBUTING.md` → Generated code.
+
+## Commits and pull requests
 
 Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `build:`, `ci:`, `refactor:`,
 `chore:`). One change per commit, with regenerated code and `api/` baseline updates in the commit
 that caused them. Add a `CHANGELOG.md` line under Unreleased for user-visible
 changes.
+
+Add no attribution to commits or pull requests: no `Co-Authored-By` or `Claude-Session` trailers, no
+"Generated with Claude Code" footer, no "Requested by" line. Fill in only the headings of
+`.github/pull_request_template.md`.
 
 ## Where things live
 
