@@ -5,6 +5,7 @@ import io.openhue.kmp.HueCredentialStoreException
 import io.openhue.kmp.StoredBridge
 import io.openhue.kmp.testing.verifyCredentialStoreContract
 import kotlinx.coroutines.test.runTest
+import org.junit.jupiter.api.Assumptions.assumeFalse
 import java.nio.file.Files
 import java.nio.file.Path
 import java.nio.file.attribute.PosixFilePermissions
@@ -82,6 +83,8 @@ class FileCredentialStoreTest {
         val before = file.readText()
         file.parent.toFile().setWritable(false)
         try {
+            // Root ignores directory permissions (some containers run as root), so the write can't fail there.
+            assumeFalse(Files.isWritable(file.parent), "directory is still writable, likely running as root")
             assertFailsWith<HueCredentialStoreException> { store.save(bridge.copy(host = "192.0.2.11")) }
         } finally {
             file.parent.toFile().setWritable(true)
