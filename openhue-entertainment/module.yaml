@@ -37,3 +37,13 @@ plugins:
     localJars:
       - from: ../openhue
         kind: jar
+  docs-plugin:
+    enabled: true
+    repositoryUrl: https://github.com/openhue/openhue-kmp
+    localJars:
+      - from: ../openhue
+        kind: jar
+    sourceSets:
+      - name: common
+        platform: jvm
+        directory: src

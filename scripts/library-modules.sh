@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Prints the `-m` flags for the published library modules, so that build, release and docs share one
-# list. Dropping or adding a published module is a change to this file only.
+# Prints the `-m` flags for the published library modules, so that build, release and publishing
+# share one list. Detaching a module also needs `project.yaml` and its dependents; see CONTRIBUTING.md.
 #   ./kotlin publish mavenLocal $(scripts/library-modules.sh)
 set -euo pipefail
 

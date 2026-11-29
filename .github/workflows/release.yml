@@ -26,18 +26,24 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-
-      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/Library/Caches/JetBrains/Kotlin
-          key: kotlin-${{ runner.os }}-${{ hashFiles('kotlin', 'project.yaml', '*.module-template.yaml', '**/module.yaml', 'libs.versions.toml') }}
-          restore-keys: kotlin-${{ runner.os }}-
+          fetch-depth: 0
 
       - name: Check the tag matches the published version
         run: |
           version="${GITHUB_REF_NAME#v}"
-          if ! grep -Eq "^[[:space:]]+version:[[:space:]]+${version}[[:space:]]*$" publishing.module-template.yaml; then
+          case "$version" in
+            *-SNAPSHOT) echo "::error::refusing to publish a SNAPSHOT ($version)"; exit 1 ;;
+          esac
+          if ! grep -Fxq "    version: $version" publishing.module-template.yaml; then
             echo "::error file=publishing.module-template.yaml::publishing version is not $version"
+            exit 1
+          fi
+          if grep -Eq 'version: .*-dev-' common.module-template.yaml; then
+            echo "::error file=common.module-template.yaml::Kotlin dev builds are not on Maven Central"
+            exit 1
+          fi
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "::error::the tag is not on main"
             exit 1
           fi
 

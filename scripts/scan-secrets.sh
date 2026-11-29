@@ -130,6 +130,10 @@ scan "Hue bridge id" -i -E -e "$generic"
 scan "Hue key shape" -i -E -e "$keys"
 grep_to_scratch --untracked -i -E -e "$mac" -- . ':!scripts/scan-secrets.sh' ':!**/test/**' ':!**/test@*/**'
 report "Hue MAC address" <"$scratch"
+if [[ ${#revs[@]} -gt 0 ]]; then
+  grep_to_scratch -i -E -e "$mac" "${revs[@]}" -- . ':!scripts/scan-secrets.sh' ':!**/test/**' ':!**/test@*/**'
+  report "Hue MAC address" <"$scratch"
+fi
 
 if [[ $hits -gt 0 ]]; then
   echo "scan-secrets: $hits match(es); remove them, and rewrite history before any push" >&2

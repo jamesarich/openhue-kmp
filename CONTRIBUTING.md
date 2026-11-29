@@ -20,8 +20,8 @@ Changes that are never accepted:
 
 ## Prerequisites
 
-- A JDK to start the wrapper. The Toolchain provisions the JDK 25 it compiles with, targeting
-  Java 17 bytecode.
+- JDK 25 as `JAVA_HOME`. The Toolchain compiles with JDK 25, targeting Java 17 bytecode, and rejects
+  a `JAVA_HOME` of another major version before trying to download one.
 - The Android SDK, with `ANDROID_HOME` set.
 - A Mac with Xcode for the Apple targets (`iosArm64`, `iosSimulatorArm64`, `macosArm64`). Run
   `sudo xcodebuild -runFirstLaunch` once after installing or updating Xcode.
@@ -34,8 +34,10 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 ## Project layout
 
 `openhue`, `openhue-credentials` and `openhue-testing` are the core. `openhue-entertainment` and
-`openhue-mcp` are experimental, optional modules: they depend only on `openhue`, and removing one from
-`scripts/library-modules.sh` detaches it from build, release and publishing.
+`openhue-mcp` are experimental, optional modules: they depend only on `openhue`. To detach one,
+remove it from `scripts/library-modules.sh` (build, release, publishing and `mac-check.sh`) and
+from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entertainment` and
+`openhue-mcp-server` uses `openhue-mcp`.
 
 | Path | What it is |
 |---|---|
@@ -59,7 +61,7 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 | `samples/cli/` | A JVM command-line client, used for live testing, fixture recording and streaming to an entertainment area. |
 | `samples/android/` | An Android app that checks bridge TLS trust on a real device. |
 | `spec/` | The vendored openhue-api spec and `SPEC_VERSION`. |
-| `scripts/` | `mac-check.sh`, `live-env.sh`, `format.sh`, `scan-secrets.sh` and `gen-test-certs.sh`. |
+| `scripts/` | `library-modules.sh`, `mac-check.sh`, `live-env.sh`, `format.sh`, `scan-secrets.sh` and `gen-test-certs.sh`. |
 | `docs/` | `spec-defects.md`: where real bridges differ from the spec. |
 
 ## Everyday commands
@@ -117,7 +119,7 @@ to detekt.
 ./kotlin do docs
 ```
 
-Dokka writes one HTML reference per module to `build/dokka/html/<module>/`.
+Dokka writes one HTML reference per published library module to `build/dokka/html/<module>/`.
 
 ## Generated code
 
@@ -163,7 +165,10 @@ Commit the baseline with the change that caused it.
 
 Tests against a real bridge run only with `OPENHUE_LIVE=1` and the bridge variables.
 `scripts/live-env.sh` reads them from `~/.config/openhue-kmp/bridge.json` (or
-`OPENHUE_BRIDGE_JSON`), which `./kotlin run -m cli -- pair` writes:
+`OPENHUE_BRIDGE_JSON`), a JSON object with `host`, `bridgeId`, `appKey` and an optional `clientKey`.
+You write it by hand. Without it, the script falls back to the credential store that
+`./kotlin run -m cli -- pair` fills (`$XDG_CONFIG_HOME/openhue-kmp/credentials.json`) when that
+holds exactly one bridge:
 
 ```sh
 eval "$(scripts/live-env.sh)"
