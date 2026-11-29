@@ -4,6 +4,10 @@ import io.openhue.kmp.AppCredentials
 import io.openhue.kmp.HueCredentialStoreException
 import io.openhue.kmp.StoredBridge
 import io.openhue.kmp.testing.verifyCredentialStoreContract
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.Assumptions.assumeFalse
 import java.nio.file.Files
@@ -65,14 +69,34 @@ class FileCredentialStoreTest {
         assertFailsWith<HueCredentialStoreException> { FileCredentialStore(file).list() }
     }
 
-    // Catches a write that leaves a temporary copy of the keys next to the store.
+    // Catches a write that leaves a temporary copy of the keys next to the store. The empty lock file is the only
+    // other file the store keeps.
     @Test
     fun writeLeavesNoTemporaryFile() = runTest {
         val store = FileCredentialStore(file)
         store.save(bridge)
         store.save(bridge.copy(host = "192.0.2.11"))
 
-        assertEquals(listOf(file), file.parent.listDirectoryEntries())
+        val lock = file.resolveSibling(".credentials.json.lock")
+        assertEquals(setOf(file, lock), file.parent.listDirectoryEntries().toSet())
+        assertEquals(0L, Files.size(lock))
+    }
+
+    // Catches two stores on one file (two processes pairing different bridges) overwriting each other's entries:
+    // each save reads the file, adds one bridge and replaces it, so unserialized writers lose updates.
+    @Test
+    fun concurrentStoresKeepEveryEntry() = runBlocking {
+        val first = FileCredentialStore(file)
+        val second = FileCredentialStore(file)
+
+        coroutineScope {
+            repeat(COUNT) { index ->
+                launch(Dispatchers.IO) { first.save(bridge.copy(bridgeId = "a$index")) }
+                launch(Dispatchers.IO) { second.save(bridge.copy(bridgeId = "b$index")) }
+            }
+        }
+
+        assertEquals(2 * COUNT, FileCredentialStore(file).list().size)
     }
 
     // Catches a failed write destroying what was stored before it.
@@ -135,5 +159,9 @@ class FileCredentialStoreTest {
         store.save(bridge)
         assertEquals("{not json", aside.readText())
         assertEquals(listOf(bridge), store.list())
+    }
+
+    private companion object {
+        const val COUNT = 20
     }
 }

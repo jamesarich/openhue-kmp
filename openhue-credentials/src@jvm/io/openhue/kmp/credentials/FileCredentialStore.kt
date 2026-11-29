@@ -11,6 +11,8 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.builtins.ListSerializer
 import java.io.IOException
 import java.nio.channels.FileChannel
+import java.nio.channels.FileLock
+import java.nio.channels.OverlappingFileLockException
 import java.nio.file.FileAlreadyExistsException
 import java.nio.file.Files
 import java.nio.file.LinkOption
@@ -31,7 +33,9 @@ import java.nio.file.attribute.PosixFilePermissions
  * systems, an owner-only ACL on Windows. The file is not encrypted; its protection is the file system's.
  *
  * Writes go to a temporary file in the same directory that is created owner-only, then replace the store atomically.
- * The store refuses a symlinked file or one that other users can read, with [Reason.Denied]. On a file system with
+ * The store refuses a symlinked file, and on POSIX one that group or others can access, with [Reason.Denied]. Writers
+ * take an exclusive lock on a sibling `.<name>.lock` file, so two processes pairing different bridges both keep
+ * their entries. On a file system with
  * neither POSIX permissions nor ACLs it refuses to write unless [allowInsecurePermissions] is set. A file that does not
  * parse is reported as [Reason.Corrupted]; the next write keeps it beside the store as `<name>.corrupt`, replacing any
  * earlier one, so the keys it holds can still be recovered by hand.
@@ -48,7 +52,7 @@ public class FileCredentialStore(
         locked { read().firstOrNull { it.bridgeId == bridgeId }?.toStoredBridge() }
 
     override suspend fun save(bridge: StoredBridge) {
-        locked {
+        lockedForWrite {
             val entries = readForWrite()
             if (entries == null) setAsideCorrupt()
             write(entries.orEmpty().filterNot { it.bridgeId == bridge.bridgeId } + StoredEntry.of(bridge))
@@ -56,7 +60,7 @@ public class FileCredentialStore(
     }
 
     override suspend fun delete(bridgeId: String) {
-        locked {
+        lockedForWrite {
             val entries = readForWrite()
             if (entries == null || entries.any { it.bridgeId == bridgeId }) {
                 if (entries == null) setAsideCorrupt()
@@ -91,6 +95,64 @@ public class FileCredentialStore(
     }
 
     private suspend fun <T> locked(block: () -> T): T = withContext(Dispatchers.IO) { mutex.withLock { block() } }
+
+    /**
+     * [locked], plus an exclusive lock on a sibling lock file, so that two processes (or two stores on one path) that
+     * read, change and replace the file take turns instead of dropping each other's entries.
+     */
+    private suspend fun <T> lockedForWrite(block: () -> T): T = locked { withFileLock(block) }
+
+    private fun <T> withFileLock(block: () -> T): T {
+        val directory = path.toAbsolutePath().parent
+        val channel = try {
+            ensureDirectory(directory)
+            FileChannel.open(ensureLockFile(directory), StandardOpenOption.WRITE)
+        } catch (e: IOException) {
+            throw HueCredentialStoreException(Reason.IO, cause = e)
+        }
+        return channel.use {
+            val lock = acquire(channel)
+            try {
+                block()
+            } finally {
+                lock.release()
+            }
+        }
+    }
+
+    private fun ensureLockFile(directory: Path): Path {
+        val lockFile = directory.resolve(".${path.fileName}.lock")
+        if (!Files.exists(lockFile, LinkOption.NOFOLLOW_LINKS)) {
+            try {
+                if (posix(directory)) {
+                    Files.createFile(lockFile, PosixFilePermissions.asFileAttribute(OWNER_FILE))
+                } else {
+                    Files.createFile(lockFile)
+                    restrictWithAcl(lockFile)
+                }
+            } catch (_: FileAlreadyExistsException) {
+                // Another writer created it first.
+            }
+        }
+        return lockFile
+    }
+
+    /** `tryLock` in a loop: a lock held by another store in this JVM throws instead of blocking. */
+    private fun acquire(channel: FileChannel): FileLock {
+        val deadline = System.nanoTime() + LOCK_TIMEOUT_NANOS
+        while (true) {
+            val lock = try {
+                channel.tryLock()
+            } catch (_: OverlappingFileLockException) {
+                null
+            } catch (e: IOException) {
+                throw HueCredentialStoreException(Reason.IO, cause = e)
+            }
+            if (lock != null) return lock
+            if (System.nanoTime() > deadline) throw HueCredentialStoreException(Reason.IO)
+            Thread.sleep(LOCK_POLL_MILLIS)
+        }
+    }
 
     private fun read(): List<StoredEntry> {
         if (!Files.exists(path, LinkOption.NOFOLLOW_LINKS)) return emptyList()
@@ -146,7 +208,14 @@ public class FileCredentialStore(
                 return if (posix(directory)) {
                     Files.createFile(candidate, PosixFilePermissions.asFileAttribute(OWNER_FILE))
                 } else {
-                    Files.createFile(candidate).also { restrictWithAcl(it) }
+                    Files.createFile(candidate).also {
+                        try {
+                            restrictWithAcl(it)
+                        } catch (e: HueCredentialStoreException) {
+                            Files.deleteIfExists(it)
+                            throw e
+                        }
+                    }
                 }
             } catch (_: FileAlreadyExistsException) {
                 // Another writer left a temp file with this name; try the next one.
@@ -189,6 +258,8 @@ public class FileCredentialStore(
 
     private companion object {
         const val TEMP_ATTEMPTS = 8
+        const val LOCK_POLL_MILLIS = 10L
+        const val LOCK_TIMEOUT_NANOS = 10_000_000_000L
         val OWNER_FILE: Set<PosixFilePermission> = PosixFilePermissions.fromString("rw-------")
         val OWNER_DIRECTORY: Set<PosixFilePermission> = PosixFilePermissions.fromString("rwx------")
         val GROUP_OR_OTHER: Set<PosixFilePermission> = setOf(
