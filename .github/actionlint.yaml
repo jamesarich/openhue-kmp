@@ -1,4 +1,4 @@
-# GitHub-hosted labels that actionlint does not know yet.
+# GitHub-hosted labels that actionlint does not know yet. Used by a local actionlint run; CI does not run it.
 self-hosted-runner:
   labels:
     - ubuntu-26.04

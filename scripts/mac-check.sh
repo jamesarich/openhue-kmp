@@ -20,8 +20,9 @@ elif [ "$first_launch" -ne 0 ]; then
   exit 3
 fi
 
-ssh "$host" "mkdir -p $dir"
-rsync -a --delete --exclude build --exclude .kotlin --exclude .claude --exclude .git ./ "$host:$dir/"
+qdir=$(printf %q "$dir")
+ssh "$host" "mkdir -p $qdir"
+rsync -a --delete --exclude build --exclude .kotlin --exclude .claude --exclude .git ./ "$host:$qdir/"
 
 bridge_json="$HOME/.config/openhue-kmp/bridge.json"
 if [ -f "$bridge_json" ]; then
@@ -35,15 +36,15 @@ if [ "${OPENHUE_LIVE:-}" = "1" ]; then
 fi
 
 status=0
-ssh "$host" "cd $dir && ${live}ANDROID_HOME=\$HOME/Library/Android/sdk KOTLIN_CLI_NO_WELCOME_BANNER=1 ./kotlin $(printf '%q ' "$@")" || status=$?
+ssh "$host" "cd $qdir && ${live}ANDROID_HOME=\${ANDROID_HOME:-\$HOME/Library/Android/sdk} KOTLIN_CLI_NO_WELCOME_BANNER=1 ./kotlin $(printf '%q ' "$@")" || status=$?
 
 case " $* " in
   *" updateAbi "*)
     if [ "$status" -eq 0 ]; then
-      for m in openhue openhue-credentials openhue-entertainment openhue-mcp openhue-testing; do
-        if ssh "$host" "test -d $dir/$m/api"; then
+      for m in $(scripts/library-modules.sh | sed 's/-m //g'); do
+        if ssh "$host" "test -d $qdir/$m/api"; then
           mkdir -p "$m/api"
-          rsync -a --delete "$host:$dir/$m/api/" "$m/api/"
+          rsync -a --delete "$host:$qdir/$m/api/" "$m/api/"
           echo "synced $m/api/ from the Mac"
         fi
       done

@@ -7,12 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-
-- Ktor moved from an EAP build to the stable 3.6.2.
-- `openhue-kmp-entertainment` and `openhue-kmp-mcp` are marked experimental and optional.
-
 ### Added
+
+- `openhue-kmp-entertainment` and `openhue-kmp-mcp` are experimental, optional modules.
 
 - Models and endpoints generated from openhue-api `1.2+0871765` for every CLIP v2 resource, with open
   enums and a `HueResource` type that decodes unknown resources to `HueResource.Unknown`.
