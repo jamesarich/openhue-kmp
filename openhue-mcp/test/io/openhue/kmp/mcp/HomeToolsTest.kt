@@ -33,8 +33,8 @@ class HomeToolsTest {
 
         client.callTool("search_new_devices", emptyMap()).assertRefused("confirm")
         client.callTool("set_sensor", mapOf("sensor" to "motion-1", "enabled" to false)).assertRefused("confirm")
-        client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to false))
-            .assertRefused("confirm")
+        val disable = mapOf("automation" to "wake up", "enabled" to false)
+        client.callTool("set_automation_enabled", disable).assertRefused("confirm")
         client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to true)).assertOk()
 
         assertEquals(1, home.writes().size)
@@ -60,8 +60,8 @@ class HomeToolsTest {
         client.callTool("set_sensor", mapOf("sensor" to "motion-1", "sensitivity" to 3)).assertOk()
         client.callTool("set_sensor", mapOf("sensor" to "ll-1", "sensitivity" to 3)).assertRefused("only motion")
         client.callTool("set_sensor", mapOf("sensor" to "light-1", "enabled" to false)).assertRefused("not a sensor")
-        client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to false, "confirm" to true))
-            .assertOk()
+        val disableConfirmed = mapOf("automation" to "wake up", "enabled" to false, "confirm" to true)
+        client.callTool("set_automation_enabled", disableConfirmed).assertOk()
         client.callTool("stop_entertainment", mapOf("area" to "TV")).assertOk()
 
         val (sensor, automation, entertainment) = home.writes()
