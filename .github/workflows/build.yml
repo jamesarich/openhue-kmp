@@ -72,35 +72,18 @@ jobs:
       - name: Xcode first launch
         run: sudo xcodebuild -runFirstLaunch
 
-      # Kotlin/Native probes Xcode with xcrun and xcodebuild; a hang there stalls the whole job.
-      - name: Xcode diagnostics
-        timeout-minutes: 5
-        run: |
-          xcode-select -p
-          xcodebuild -version
-          xcodebuild -showsdks
-          xcrun --sdk macosx --show-sdk-path
-          xcrun --sdk iphoneos --show-sdk-path
-          xcrun --sdk iphonesimulator --show-sdk-path
-
-      # The klib half of the abi check reads the release klibs.
+      # The klib half of the abi check reads the release klibs. Building all five modules in one
+      # invocation links thirteen release executables at once, which stalls the macOS runner for
+      # over an hour, so build one module at a time.
       - name: Build release klibs
-        timeout-minutes: 60
+        timeout-minutes: 45
         run: |
-          # Experiment: print what is running every two minutes, so a stall shows its process.
-          (while true; do
-            sleep 120
-            echo "::group::processes"
-            ps -axo pid,ppid,etime,%cpu,rss,command | grep -E 'java|konan|clang|ld64|kotlin' | grep -v grep | cut -c1-220
-            echo "::endgroup::"
-          done) &
-          # One module at a time: all five at once links thirteen release executables together and
-          # stalls the macOS runner, while a single module builds in about seven minutes.
           for module in $(scripts/library-modules.sh | sed 's/-m //g'); do
-            ./kotlin --log-level=debug build -m "$module" -v release
+            ./kotlin build -m "$module" -v release
           done
 
       - name: Check
+        timeout-minutes: 60
         run: ./kotlin check
 
       - name: Upload reports
@@ -108,9 +91,7 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reports-apple
-          path: |
-            build/reports
-            build/logs
+          path: build/reports
           if-no-files-found: ignore
 
   format:
