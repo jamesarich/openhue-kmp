@@ -85,7 +85,7 @@ jobs:
 
       # The klib half of the abi check reads the release klibs.
       - name: Build release klibs
-        timeout-minutes: 40
+        timeout-minutes: 60
         run: |
           # Experiment: print what is running every two minutes, so a stall shows its process.
           (while true; do
@@ -94,9 +94,11 @@ jobs:
             ps -axo pid,ppid,etime,%cpu,rss,command | grep -E 'java|konan|clang|ld64|kotlin' | grep -v grep | cut -c1-220
             echo "::endgroup::"
           done) &
-          # Experiment: one module links three release executables instead of thirteen at once, to
-          # tell a stall from load apart.
-          ./kotlin --log-level=debug build -m openhue-credentials -v release
+          # One module at a time: all five at once links thirteen release executables together and
+          # stalls the macOS runner, while a single module builds in about seven minutes.
+          for module in $(scripts/library-modules.sh | sed 's/-m //g'); do
+            ./kotlin --log-level=debug build -m "$module" -v release
+          done
 
       - name: Check
         run: ./kotlin check
