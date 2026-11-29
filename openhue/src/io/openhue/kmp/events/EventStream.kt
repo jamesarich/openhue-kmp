@@ -35,6 +35,7 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.FlowCollector
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.produceIn
+import kotlinx.io.IOException
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.SerializationException
@@ -78,11 +79,12 @@ internal fun eventFlow(http: HueHttp, resyncAfter: Duration, clock: TimeSource):
         http.log.log(HueLogLevel.INFO) { "event stream connected" }
         var delivered = false
         val since = lostAt
-        if (since != null && (lastId == null || since.elapsedNow() > resyncAfter)) {
-            emit(HueEvent.ResyncNeeded)
-            lostAt = null
-        }
         try {
+            // Inside the try: a collector that stops at the resync must still close the session.
+            if (since != null && (lastId == null || since.elapsedNow() > resyncAfter)) {
+                emit(HueEvent.ResyncNeeded)
+                lostAt = null
+            }
             readUntilDropped(session, http.pinned) { event ->
                 lostAt = null
                 if (event.data != null || event.id != null) {
@@ -116,12 +118,22 @@ private suspend fun connect(http: HueHttp, lastId: String?): ClientSSESession? =
     }
 } catch (e: SSEClientException) {
     val response = e.response
+    if (response != null && response.status.isRetryableStatus()) {
+        http.log.log(HueLogLevel.INFO) { "event stream refused with ${response.status.value}, retrying" }
+        return null
+    }
     if (response != null && response.status != HttpStatusCode.OK) {
         throw HueApiException(response.status.value, errorsOf(response), http.log::redact)
     }
     retryOrThrow(e, http.pinned)
     null
 }
+
+private const val FIRST_SERVER_ERROR_STATUS = 500
+
+/** A bridge restarting or shedding load answers 429 or 5xx: that ends the connection, not the flow. */
+private fun HttpStatusCode.isRetryableStatus(): Boolean =
+    value == HttpStatusCode.TooManyRequests.value || value >= FIRST_SERVER_ERROR_STATUS
 
 /** Returns when [e] is a transport failure worth retrying, and throws the [HueException] it maps to otherwise. */
 private fun retryOrThrow(e: SSEClientException, pinned: PinnedBridgeId?) {
@@ -156,6 +168,8 @@ private suspend fun FlowCollector<HueEvent>.readUntilDropped(
 private suspend fun errorsOf(response: HttpResponse): List<HueError> = try {
     HueJson.decodeFromString(HueResponse.serializer(JsonElement.serializer()), response.bodyAsText()).errors
 } catch (_: SerializationException) {
+    emptyList()
+} catch (_: IOException) {
     emptyList()
 }
 

@@ -19,7 +19,7 @@ import io.openhue.codegen.Operation
 internal val MUST_USE_RETURN_VALUES = ClassName("kotlin", "MustUseReturnValues")
 internal val IGNORABLE_RETURN_VALUE = ClassName("kotlin", "IgnorableReturnValue")
 private val HTTP_METHOD = ClassName("io.ktor.http", "HttpMethod")
-private val ENCODE_PATH_PART = MemberName("io.ktor.http", "encodeURLPathPart", isExtension = true)
+private val ENCODE_PATH_PART = MemberName("io.openhue.kmp", "encodePathId", isExtension = true)
 
 /**
  * Emits one `<Rtype>Api` class per endpoint group, with exactly the operations the spec defines on its paths, and

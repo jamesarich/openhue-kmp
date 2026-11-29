@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.EntertainmentConfigurationGet
 import io.openhue.kmp.model.EntertainmentConfigurationPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class EntertainmentConfigurationApi internal constructor(
     /**
      * `GET /clip/v2/resource/entertainment_configuration/{id}`
      */
-    public suspend fun `get`(id: String): EntertainmentConfigurationGet = http.single("/clip/v2/resource/entertainment_configuration/" + id.encodeURLPathPart(), EntertainmentConfigurationGet.serializer())
+    public suspend fun `get`(id: String): EntertainmentConfigurationGet = http.single("/clip/v2/resource/entertainment_configuration/" + id.encodePathId(), EntertainmentConfigurationGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/entertainment_configuration/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: EntertainmentConfigurationPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/entertainment_configuration/" + id.encodeURLPathPart(), body, EntertainmentConfigurationPut.serializer())
+    public suspend fun update(id: String, body: EntertainmentConfigurationPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/entertainment_configuration/" + id.encodePathId(), body, EntertainmentConfigurationPut.serializer())
 }

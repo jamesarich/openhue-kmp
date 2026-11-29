@@ -103,6 +103,19 @@ class ConnectTest {
         assertEquals(0, pairingRequests())
     }
 
+    // Catches an environment host without a bridge id being ignored: discovery would then hand the app key to the
+    // first bridge it finds, whatever host the user configured.
+    @Test
+    fun environmentHostWithoutBridgeIdConnectsToThatHost() = realTimeTest {
+        val env = HueEnvironment(host = fake.host, appKey = "fake-app-key")
+
+        val connection = connector(EnvironmentCredentialStore(env), discover = { error("discovery must not run") })
+            .connect(null)
+
+        assertEquals(fake.bridgeId, connection.bridge.bridgeId)
+        assertEquals(0, pairingRequests())
+    }
+
     // Catches discovery picking an unknown bridge over one the app already has credentials for.
     @Test
     fun storedBridgeIsPreferredAmongDiscovered() = realTimeTest {

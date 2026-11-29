@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.ZigbeeDeviceDiscoveryGet
 import io.openhue.kmp.model.ZigbeeDeviceDiscoveryPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class ZigbeeDeviceDiscoveryApi internal constructor(
     /**
      * `GET /clip/v2/resource/zigbee_device_discovery/{id}`
      */
-    public suspend fun `get`(id: String): ZigbeeDeviceDiscoveryGet = http.single("/clip/v2/resource/zigbee_device_discovery/" + id.encodeURLPathPart(), ZigbeeDeviceDiscoveryGet.serializer())
+    public suspend fun `get`(id: String): ZigbeeDeviceDiscoveryGet = http.single("/clip/v2/resource/zigbee_device_discovery/" + id.encodePathId(), ZigbeeDeviceDiscoveryGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/zigbee_device_discovery/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: ZigbeeDeviceDiscoveryPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/zigbee_device_discovery/" + id.encodeURLPathPart(), body, ZigbeeDeviceDiscoveryPut.serializer())
+    public suspend fun update(id: String, body: ZigbeeDeviceDiscoveryPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/zigbee_device_discovery/" + id.encodePathId(), body, ZigbeeDeviceDiscoveryPut.serializer())
 }

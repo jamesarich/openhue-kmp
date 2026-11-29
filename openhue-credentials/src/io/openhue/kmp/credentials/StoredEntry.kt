@@ -2,6 +2,7 @@ package io.openhue.kmp.credentials
 
 import io.openhue.kmp.AppCredentials
 import io.openhue.kmp.StoredBridge
+import kotlinx.serialization.ExperimentalSerializationApi
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
@@ -27,7 +28,10 @@ internal class StoredEntry(
     }
 }
 
+@OptIn(ExperimentalSerializationApi::class)
 internal val StoreJson: Json = Json {
     ignoreUnknownKeys = true
     explicitNulls = false
+    // Decoding errors must not quote the JSON, which holds the keys.
+    exceptionsWithDebugInfo = false
 }

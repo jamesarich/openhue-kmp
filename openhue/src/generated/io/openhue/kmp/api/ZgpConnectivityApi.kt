@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.ZgpConnectivityGet
 import io.openhue.kmp.model.ZgpConnectivityPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class ZgpConnectivityApi internal constructor(
     /**
      * `GET /clip/v2/resource/zgp_connectivity/{id}`
      */
-    public suspend fun `get`(id: String): ZgpConnectivityGet = http.single("/clip/v2/resource/zgp_connectivity/" + id.encodeURLPathPart(), ZgpConnectivityGet.serializer())
+    public suspend fun `get`(id: String): ZgpConnectivityGet = http.single("/clip/v2/resource/zgp_connectivity/" + id.encodePathId(), ZgpConnectivityGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/zgp_connectivity/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: ZgpConnectivityPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/zgp_connectivity/" + id.encodeURLPathPart(), body, ZgpConnectivityPut.serializer())
+    public suspend fun update(id: String, body: ZgpConnectivityPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/zgp_connectivity/" + id.encodePathId(), body, ZgpConnectivityPut.serializer())
 }

@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.RelativeRotaryGet
 import io.openhue.kmp.model.RelativeRotaryPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class RelativeRotaryApi internal constructor(
     /**
      * `GET /clip/v2/resource/relative_rotary/{id}`
      */
-    public suspend fun `get`(id: String): RelativeRotaryGet = http.single("/clip/v2/resource/relative_rotary/" + id.encodeURLPathPart(), RelativeRotaryGet.serializer())
+    public suspend fun `get`(id: String): RelativeRotaryGet = http.single("/clip/v2/resource/relative_rotary/" + id.encodePathId(), RelativeRotaryGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/relative_rotary/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: RelativeRotaryPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/relative_rotary/" + id.encodeURLPathPart(), body, RelativeRotaryPut.serializer())
+    public suspend fun update(id: String, body: RelativeRotaryPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/relative_rotary/" + id.encodePathId(), body, RelativeRotaryPut.serializer())
 }

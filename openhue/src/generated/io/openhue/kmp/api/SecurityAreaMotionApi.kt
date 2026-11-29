@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.SecurityAreaMotionGet
 import io.openhue.kmp.model.SecurityAreaMotionPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class SecurityAreaMotionApi internal constructor(
     /**
      * `GET /clip/v2/resource/security_area_motion/{id}`
      */
-    public suspend fun `get`(id: String): SecurityAreaMotionGet = http.single("/clip/v2/resource/security_area_motion/" + id.encodeURLPathPart(), SecurityAreaMotionGet.serializer())
+    public suspend fun `get`(id: String): SecurityAreaMotionGet = http.single("/clip/v2/resource/security_area_motion/" + id.encodePathId(), SecurityAreaMotionGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/security_area_motion/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: SecurityAreaMotionPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/security_area_motion/" + id.encodeURLPathPart(), body, SecurityAreaMotionPut.serializer())
+    public suspend fun update(id: String, body: SecurityAreaMotionPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/security_area_motion/" + id.encodePathId(), body, SecurityAreaMotionPut.serializer())
 }

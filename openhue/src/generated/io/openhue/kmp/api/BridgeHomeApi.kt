@@ -3,8 +3,8 @@
 
 package io.openhue.kmp.api
 
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.BridgeHomeGet
 import kotlin.MustUseReturnValues
 import kotlin.String
@@ -24,5 +24,5 @@ public class BridgeHomeApi internal constructor(
     /**
      * `GET /clip/v2/resource/bridge_home/{id}`
      */
-    public suspend fun `get`(id: String): BridgeHomeGet = http.single("/clip/v2/resource/bridge_home/" + id.encodeURLPathPart(), BridgeHomeGet.serializer())
+    public suspend fun `get`(id: String): BridgeHomeGet = http.single("/clip/v2/resource/bridge_home/" + id.encodePathId(), BridgeHomeGet.serializer())
 }

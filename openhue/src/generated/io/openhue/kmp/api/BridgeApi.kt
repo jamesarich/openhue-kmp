@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.BridgeGet
 import io.openhue.kmp.model.BridgePut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class BridgeApi internal constructor(
     /**
      * `GET /clip/v2/resource/bridge/{id}`
      */
-    public suspend fun `get`(id: String): BridgeGet = http.single("/clip/v2/resource/bridge/" + id.encodeURLPathPart(), BridgeGet.serializer())
+    public suspend fun `get`(id: String): BridgeGet = http.single("/clip/v2/resource/bridge/" + id.encodePathId(), BridgeGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/bridge/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: BridgePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/bridge/" + id.encodeURLPathPart(), body, BridgePut.serializer())
+    public suspend fun update(id: String, body: BridgePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/bridge/" + id.encodePathId(), body, BridgePut.serializer())
 }

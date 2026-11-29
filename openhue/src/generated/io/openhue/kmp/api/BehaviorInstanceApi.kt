@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.BehaviorInstanceGet
 import io.openhue.kmp.model.BehaviorInstancePut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class BehaviorInstanceApi internal constructor(
     /**
      * `GET /clip/v2/resource/behavior_instance/{id}`
      */
-    public suspend fun `get`(id: String): BehaviorInstanceGet = http.single("/clip/v2/resource/behavior_instance/" + id.encodeURLPathPart(), BehaviorInstanceGet.serializer())
+    public suspend fun `get`(id: String): BehaviorInstanceGet = http.single("/clip/v2/resource/behavior_instance/" + id.encodePathId(), BehaviorInstanceGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/behavior_instance/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: BehaviorInstancePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/behavior_instance/" + id.encodeURLPathPart(), body, BehaviorInstancePut.serializer())
+    public suspend fun update(id: String, body: BehaviorInstancePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/behavior_instance/" + id.encodePathId(), body, BehaviorInstancePut.serializer())
 }
