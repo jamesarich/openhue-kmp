@@ -32,7 +32,7 @@ directory the test creates; that is not a code bug.
 
 Use `--include-test=<fqn>` for one test method. Apple targets build only on a Mac. From Linux, `scripts/mac-check.sh <kotlin args...>` runs
 `./kotlin` on the Mac against a copy of the working tree. ABI baselines are updated there:
-`scripts/mac-check.sh build -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing -v release`, then
+`scripts/mac-check.sh build $(scripts/library-modules.sh) -v release`, then
 `scripts/mac-check.sh do updateAbi`.
 
 ## Architecture
