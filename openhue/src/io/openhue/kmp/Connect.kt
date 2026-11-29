@@ -91,6 +91,8 @@ internal class Connector(
 
     suspend fun connect(bridge: BridgeAddress?): HueConnection {
         if (bridge != null) return connectTo(withId(bridge))
+        // A host from the environment without a bridge id still names the bridge: never send its key to another one.
+        if (store is EnvironmentCredentialStore) store.unidentifiedAddress?.let { return connectTo(withId(it)) }
         val known = knownBridges()
         if (known.size == 1) {
             try {
@@ -183,7 +185,14 @@ internal class Connector(
         if (store is EnvironmentCredentialStore) throw HueCredentialStoreException(Reason.Denied)
         onState(ConnectState.PressLinkButton(address.host))
         val credentials =
-            pair(address.copy(bridgeId = id), options.deviceType, options.pairingTimeout, options.pollInterval, config)
+            pair(
+                address.copy(bridgeId = id),
+                options.deviceType,
+                options.pairingTimeout,
+                options.pollInterval,
+                config,
+                anchorsPem,
+            )
         return StoredBridge(id, address.host, address.port, credentials).also { store.save(it) }
     }
 
