@@ -33,6 +33,10 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 
 ## Project layout
 
+`openhue`, `openhue-credentials` and `openhue-testing` are the core. `openhue-entertainment` and
+`openhue-mcp` are experimental, optional modules: they depend only on `openhue`, and removing one from
+`scripts/library-modules.sh` detaches it from build, release and publishing.
+
 | Path | What it is |
 |---|---|
 | `openhue/` | The library (`io.openhue:openhue-kmp`): generated models and endpoints, `HueClient`, TLS trust, discovery, pairing, events, `HueHome`. |
@@ -65,7 +69,7 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 ./kotlin test -m openhue -p jvm         # one module, one platform
 ./kotlin check                          # everything CI checks
 ./kotlin run -m cli -- discover         # the CLI sample
-./kotlin publish mavenLocal -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing
+./kotlin publish mavenLocal $(scripts/library-modules.sh)
 ```
 
 On Linux, `build` skips the Apple targets without a warning. `scripts/mac-check.sh <kotlin args...>`
@@ -147,7 +151,7 @@ Any change to the public API changes the baseline in each published module's `ap
 The klib half reads release klibs, which only build on a Mac:
 
 ```sh
-scripts/mac-check.sh build -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing -v release
+scripts/mac-check.sh build $(scripts/library-modules.sh) -v release
 scripts/mac-check.sh do updateAbi
 ```
 
@@ -245,8 +249,8 @@ Update the Toolchain wrapper by hand, since it pins a checksum:
 
 - `allWarningsAsErrors` set module-wide breaks `publish`, so it is set per leaf platform: shared
   metadata compiles get a `-no-endorsed-libs` warning, still passed on Toolchain `main`.
-- Kotlin `-dev-` and Ktor `-eap` builds are not on Maven Central. Move both to stable releases
-  before the first Central release, or consumers cannot resolve the published POMs.
+- Kotlin `-dev-` builds are not on Maven Central. Move to a stable release before the first
+  Central release, or consumers cannot resolve the published POMs.
 - JVM and Android tests run on the Toolchain's Kotlin 2.4 stdlib, so library code avoids
   2.5-only stdlib APIs.
 - Tests cannot read files on the iOS simulator, so `codegen-plugin` embeds

@@ -1,7 +1,7 @@
 [versions]
 # Must match settings.kotlin.version in common.module-template.yaml.
 kotlin = "2.5.20-dev-5146"
-ktor = "3.6.1-eap-1705"
+ktor = "3.6.2"
 kotlinx-coroutines = "1.11.0"
 okhttp = "5.5.1"
 jmdns = "3.6.5"

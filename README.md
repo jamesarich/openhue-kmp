@@ -30,9 +30,9 @@ Status: experimental. Nothing is published to a remote repository yet and the AP
   you when to refetch.
 - **`HueHome`.** A thin convenience layer for rooms, zones, scenes and common light actions.
 - **`FakeHueBridge`.** An in-memory bridge for your own unit tests.
-- **Entertainment streaming.** Drive an entertainment area at 50 frames a second over the
+- **Entertainment streaming (experimental, optional module).** Drive an entertainment area at 50 frames a second over the
   Entertainment API, with a DTLS 1.2 PSK client written in common Kotlin.
-- **MCP server.** Lets AI assistants read and control lights through the Model Context Protocol.
+- **MCP server (experimental, optional module).** Lets AI assistants read and control lights through the Model Context Protocol.
 - **Targets:** `jvm`, `android`, `iosArm64`, `iosSimulatorArm64`, `macosArm64`.
 
 ## Installation
@@ -45,18 +45,17 @@ The library is not on Maven Central yet. Publish it to your local Maven reposito
 this repository:
 
 ```sh
-./kotlin publish mavenLocal -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing
+./kotlin publish mavenLocal $(scripts/library-modules.sh)
 ```
 
-The library depends on a Ktor EAP build and on the Kotlin 2.5.20 dev `kotlin-stdlib`, so consumers
-also need the Ktor EAP repository and JetBrains' Kotlin bootstrap repository.
+The library depends on the Kotlin 2.5.20 dev `kotlin-stdlib`, so consumers also need JetBrains'
+Kotlin bootstrap repository.
 
 With the [Kotlin Toolchain](https://kotlin-toolchain.org), in `module.yaml`:
 
 ```yaml
 repositories:
   - url: mavenLocal
-  - url: https://redirector.kotlinlang.org/maven/ktor-eap
   - url: https://packages.jetbrains.team/maven/p/kt/bootstrap
 
 dependencies:
@@ -74,7 +73,6 @@ repositories {
     mavenLocal()
     mavenCentral()
     google()
-    maven("https://redirector.kotlinlang.org/maven/ktor-eap")
     maven("https://packages.jetbrains.team/maven/p/kt/bootstrap")
 }
 
