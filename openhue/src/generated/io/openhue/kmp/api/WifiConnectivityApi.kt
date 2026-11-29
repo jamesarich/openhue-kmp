@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.WifiConnectivityGet
 import io.openhue.kmp.model.WifiConnectivityPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class WifiConnectivityApi internal constructor(
     /**
      * `GET /clip/v2/resource/wifi_connectivity/{id}`
      */
-    public suspend fun `get`(id: String): WifiConnectivityGet = http.single("/clip/v2/resource/wifi_connectivity/" + id.encodeURLPathPart(), WifiConnectivityGet.serializer())
+    public suspend fun `get`(id: String): WifiConnectivityGet = http.single("/clip/v2/resource/wifi_connectivity/" + id.encodePathId(), WifiConnectivityGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/wifi_connectivity/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: WifiConnectivityPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/wifi_connectivity/" + id.encodeURLPathPart(), body, WifiConnectivityPut.serializer())
+    public suspend fun update(id: String, body: WifiConnectivityPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/wifi_connectivity/" + id.encodePathId(), body, WifiConnectivityPut.serializer())
 }

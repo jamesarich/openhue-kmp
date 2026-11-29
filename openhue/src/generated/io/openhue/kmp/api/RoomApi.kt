@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.RoomGet
 import io.openhue.kmp.model.RoomPut
 import kotlin.IgnorableReturnValue
@@ -35,17 +35,17 @@ public class RoomApi internal constructor(
     /**
      * `GET /clip/v2/resource/room/{id}`
      */
-    public suspend fun `get`(id: String): RoomGet = http.single("/clip/v2/resource/room/" + id.encodeURLPathPart(), RoomGet.serializer())
+    public suspend fun `get`(id: String): RoomGet = http.single("/clip/v2/resource/room/" + id.encodePathId(), RoomGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/room/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: RoomPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/room/" + id.encodeURLPathPart(), body, RoomPut.serializer())
+    public suspend fun update(id: String, body: RoomPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/room/" + id.encodePathId(), body, RoomPut.serializer())
 
     /**
      * `DELETE /clip/v2/resource/room/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun delete(id: String): HueWriteResult = http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/room/" + id.encodeURLPathPart(), null, null)
+    public suspend fun delete(id: String): HueWriteResult = http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/room/" + id.encodePathId(), null, null)
 }

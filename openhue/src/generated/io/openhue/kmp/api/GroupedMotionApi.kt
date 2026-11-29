@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.GroupedMotionGet
 import io.openhue.kmp.model.GroupedMotionPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class GroupedMotionApi internal constructor(
     /**
      * `GET /clip/v2/resource/grouped_motion/{id}`
      */
-    public suspend fun `get`(id: String): GroupedMotionGet = http.single("/clip/v2/resource/grouped_motion/" + id.encodeURLPathPart(), GroupedMotionGet.serializer())
+    public suspend fun `get`(id: String): GroupedMotionGet = http.single("/clip/v2/resource/grouped_motion/" + id.encodePathId(), GroupedMotionGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/grouped_motion/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: GroupedMotionPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/grouped_motion/" + id.encodeURLPathPart(), body, GroupedMotionPut.serializer())
+    public suspend fun update(id: String, body: GroupedMotionPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/grouped_motion/" + id.encodePathId(), body, GroupedMotionPut.serializer())
 }

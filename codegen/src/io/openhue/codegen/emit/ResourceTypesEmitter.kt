@@ -20,7 +20,7 @@ import io.openhue.codegen.OpKind
 import io.openhue.codegen.Operation
 
 private val HTTP_METHOD = ClassName("io.ktor.http", "HttpMethod")
-private val ENCODE_PATH_PART = MemberName("io.ktor.http", "encodeURLPathPart", isExtension = true)
+private val ENCODE_PATH_PART = MemberName("io.openhue.kmp", "encodePathId", isExtension = true)
 private val STRING_SET = SET.parameterizedBy(STRING)
 
 /**

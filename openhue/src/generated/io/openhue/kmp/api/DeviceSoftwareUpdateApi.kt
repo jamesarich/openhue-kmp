@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.DeviceSoftwareUpdateGet
 import io.openhue.kmp.model.DeviceSoftwareUpdatePut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class DeviceSoftwareUpdateApi internal constructor(
     /**
      * `GET /clip/v2/resource/device_software_update/{id}`
      */
-    public suspend fun `get`(id: String): DeviceSoftwareUpdateGet = http.single("/clip/v2/resource/device_software_update/" + id.encodeURLPathPart(), DeviceSoftwareUpdateGet.serializer())
+    public suspend fun `get`(id: String): DeviceSoftwareUpdateGet = http.single("/clip/v2/resource/device_software_update/" + id.encodePathId(), DeviceSoftwareUpdateGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/device_software_update/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: DeviceSoftwareUpdatePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/device_software_update/" + id.encodeURLPathPart(), body, DeviceSoftwareUpdatePut.serializer())
+    public suspend fun update(id: String, body: DeviceSoftwareUpdatePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/device_software_update/" + id.encodePathId(), body, DeviceSoftwareUpdatePut.serializer())
 }

@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.BehaviorScriptGet
 import io.openhue.kmp.model.BehaviorScriptPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class BehaviorScriptApi internal constructor(
     /**
      * `GET /clip/v2/resource/behavior_script/{id}`
      */
-    public suspend fun `get`(id: String): BehaviorScriptGet = http.single("/clip/v2/resource/behavior_script/" + id.encodeURLPathPart(), BehaviorScriptGet.serializer())
+    public suspend fun `get`(id: String): BehaviorScriptGet = http.single("/clip/v2/resource/behavior_script/" + id.encodePathId(), BehaviorScriptGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/behavior_script/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: BehaviorScriptPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/behavior_script/" + id.encodeURLPathPart(), body, BehaviorScriptPut.serializer())
+    public suspend fun update(id: String, body: BehaviorScriptPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/behavior_script/" + id.encodePathId(), body, BehaviorScriptPut.serializer())
 }

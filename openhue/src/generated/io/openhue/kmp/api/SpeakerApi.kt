@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.SpeakerGet
 import io.openhue.kmp.model.SpeakerPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class SpeakerApi internal constructor(
     /**
      * `GET /clip/v2/resource/speaker/{id}`
      */
-    public suspend fun `get`(id: String): SpeakerGet = http.single("/clip/v2/resource/speaker/" + id.encodeURLPathPart(), SpeakerGet.serializer())
+    public suspend fun `get`(id: String): SpeakerGet = http.single("/clip/v2/resource/speaker/" + id.encodePathId(), SpeakerGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/speaker/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: SpeakerPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/speaker/" + id.encodeURLPathPart(), body, SpeakerPut.serializer())
+    public suspend fun update(id: String, body: SpeakerPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/speaker/" + id.encodePathId(), body, SpeakerPut.serializer())
 }

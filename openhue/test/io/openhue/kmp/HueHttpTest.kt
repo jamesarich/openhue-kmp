@@ -12,6 +12,7 @@ import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpMethod
 import io.ktor.http.HttpStatusCode
 import io.ktor.http.headersOf
+import io.openhue.kmp.api.LightApi
 import io.openhue.kmp.model.LightGet
 import io.openhue.kmp.model.LightPut
 import io.openhue.kmp.model.On
@@ -40,6 +41,17 @@ class HueHttpTest {
 
     private fun MockRequestHandleScope.json(body: String, status: HttpStatusCode = HttpStatusCode.OK) =
         respond(body, status, headersOf(HttpHeaders.ContentType, ContentType.Application.Json.toString()))
+
+    // Catches an empty id reaching the wire: `get("")` would request the whole collection and return its first
+    // light, so `HueHome.toggle("")` would flip an arbitrary one.
+    @Test
+    fun emptyResourceIdIsRefusedBeforeAnyRequest() = runTest {
+        val http = http { json("""{"errors":[],"data":[]}""") }
+
+        assertFailsWith<IllegalArgumentException> { LightApi(http).get("") }
+        assertFailsWith<IllegalArgumentException> { LightApi(http).update("", LightPut()) }
+        assertEquals(0, requests.size)
+    }
 
     // Catches: the `data` array of the CLIP v2 envelope not unwrapped, or items not decoded with the given serializer.
     @Test

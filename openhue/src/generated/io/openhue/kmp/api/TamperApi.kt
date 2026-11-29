@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.TamperGet
 import io.openhue.kmp.model.TamperPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class TamperApi internal constructor(
     /**
      * `GET /clip/v2/resource/tamper/{id}`
      */
-    public suspend fun `get`(id: String): TamperGet = http.single("/clip/v2/resource/tamper/" + id.encodeURLPathPart(), TamperGet.serializer())
+    public suspend fun `get`(id: String): TamperGet = http.single("/clip/v2/resource/tamper/" + id.encodePathId(), TamperGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/tamper/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: TamperPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/tamper/" + id.encodeURLPathPart(), body, TamperPut.serializer())
+    public suspend fun update(id: String, body: TamperPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/tamper/" + id.encodePathId(), body, TamperPut.serializer())
 }
