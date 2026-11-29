@@ -14,6 +14,7 @@ import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 import kotlin.test.assertFalse
 import kotlin.test.assertTrue
+import kotlin.time.Duration
 import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 
@@ -24,13 +25,14 @@ class ConnectTest {
     private fun connector(
         store: HueCredentialStore,
         discover: () -> Flow<DiscoveredBridge> = { flowOf(fake.discovered) },
+        pairingTimeout: Duration = 30.seconds,
     ) = Connector(
         store = store,
         options = ConnectOptions(
             deviceType = "openhue-test#ci",
             selectBridge = { it.firstOrNull() },
             onState = { states += it },
-            pairingTimeout = 2.seconds,
+            pairingTimeout = pairingTimeout,
             pollInterval = 100.milliseconds,
         ),
         config = HueClientConfig().apply { engine = fake.engine },
@@ -143,7 +145,9 @@ class ConnectTest {
     // Catches pairing that never ends, or ends with the wrong error, when nobody presses the button.
     @Test
     fun pairingTimeoutIsReported() = realTimeTest {
-        assertFailsWith<LinkButtonNotPressedException> { connector(InMemoryCredentialStore()).connect(null) }
+        assertFailsWith<LinkButtonNotPressedException> {
+            connector(InMemoryCredentialStore(), pairingTimeout = 2.seconds).connect(null)
+        }
     }
 
     // Catches an unreadable stored entry bricking connect instead of being dropped and paired again.

@@ -63,18 +63,27 @@ jobs:
 
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: ~/Library/Caches/JetBrains/Kotlin
+          path: |
+            ~/Library/Caches/JetBrains/Kotlin
+            ~/.konan
           key: kotlin-${{ runner.os }}-${{ hashFiles('kotlin', 'project.yaml', '*.module-template.yaml', '**/module.yaml', 'libs.versions.toml') }}
           restore-keys: kotlin-${{ runner.os }}-
 
       - name: Xcode first launch
         run: sudo xcodebuild -runFirstLaunch
 
-      # The klib half of the abi check reads the release klibs.
+      # The klib half of the abi check reads the release klibs. Building all five modules in one
+      # invocation links thirteen release executables at once, which stalls the macOS runner for
+      # over an hour, so build one module at a time.
       - name: Build release klibs
-        run: ./kotlin build $(scripts/library-modules.sh) -v release
+        timeout-minutes: 45
+        run: |
+          for module in $(scripts/library-modules.sh | sed 's/-m //g'); do
+            ./kotlin build -m "$module" -v release
+          done
 
       - name: Check
+        timeout-minutes: 60
         run: ./kotlin check
 
       - name: Upload reports
