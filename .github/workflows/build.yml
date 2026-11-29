@@ -86,9 +86,6 @@ jobs:
       # The klib half of the abi check reads the release klibs.
       - name: Build release klibs
         timeout-minutes: 40
-        env:
-          # Experiment: one available processor keeps the compiler's worker pools at one thread.
-          JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1
         run: |
           # Experiment: print what is running every two minutes, so a stall shows its process.
           (while true; do
@@ -97,7 +94,9 @@ jobs:
             ps -axo pid,ppid,etime,%cpu,rss,command | grep -E 'java|konan|clang|ld64|kotlin' | grep -v grep | cut -c1-220
             echo "::endgroup::"
           done) &
-          ./kotlin --log-level=debug build $(scripts/library-modules.sh) -v release
+          # Experiment: one module links three release executables instead of thirteen at once, to
+          # tell a stall from load apart.
+          ./kotlin --log-level=debug build -m openhue-credentials -v release
 
       - name: Check
         run: ./kotlin check
@@ -107,7 +106,9 @@ jobs:
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reports-apple
-          path: build/reports
+          path: |
+            build/reports
+            build/logs
           if-no-files-found: ignore
 
   format:
