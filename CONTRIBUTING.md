@@ -33,6 +33,10 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 
 ## Project layout
 
+`openhue`, `openhue-credentials` and `openhue-testing` are the core. `openhue-entertainment` and
+`openhue-mcp` are experimental, optional modules: they depend only on `openhue`, and removing one from
+`scripts/library-modules.sh` detaches it from build, release and publishing.
+
 | Path | What it is |
 |---|---|
 | `openhue/` | The library (`io.openhue:openhue-kmp`): generated models and endpoints, `HueClient`, TLS trust, discovery, pairing, events, `HueHome`. |
@@ -65,7 +69,7 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 ./kotlin test -m openhue -p jvm         # one module, one platform
 ./kotlin check                          # everything CI checks
 ./kotlin run -m cli -- discover         # the CLI sample
-./kotlin publish mavenLocal -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing
+./kotlin publish mavenLocal $(scripts/library-modules.sh)
 ```
 
 On Linux, `build` skips the Apple targets without a warning. `scripts/mac-check.sh <kotlin args...>`
@@ -147,7 +151,7 @@ Any change to the public API changes the baseline in each published module's `ap
 The klib half reads release klibs, which only build on a Mac:
 
 ```sh
-scripts/mac-check.sh build -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing -v release
+scripts/mac-check.sh build $(scripts/library-modules.sh) -v release
 scripts/mac-check.sh do updateAbi
 ```
 
