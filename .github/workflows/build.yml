@@ -70,8 +70,20 @@ jobs:
       - name: Xcode first launch
         run: sudo xcodebuild -runFirstLaunch
 
+      # Kotlin/Native probes Xcode with xcrun and xcodebuild; a hang there stalls the whole job.
+      - name: Xcode diagnostics
+        timeout-minutes: 5
+        run: |
+          xcode-select -p
+          xcodebuild -version
+          xcodebuild -showsdks
+          xcrun --sdk macosx --show-sdk-path
+          xcrun --sdk iphoneos --show-sdk-path
+          xcrun --sdk iphonesimulator --show-sdk-path
+
       # The klib half of the abi check reads the release klibs.
       - name: Build release klibs
+        timeout-minutes: 40
         run: ./kotlin build $(scripts/library-modules.sh) -v release
 
       - name: Check
