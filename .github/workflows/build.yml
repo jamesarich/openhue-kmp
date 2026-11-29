@@ -63,7 +63,9 @@ jobs:
 
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: ~/Library/Caches/JetBrains/Kotlin
+          path: |
+            ~/Library/Caches/JetBrains/Kotlin
+            ~/.konan
           key: kotlin-${{ runner.os }}-${{ hashFiles('kotlin', 'project.yaml', '*.module-template.yaml', '**/module.yaml', 'libs.versions.toml') }}
           restore-keys: kotlin-${{ runner.os }}-
 
@@ -84,7 +86,18 @@ jobs:
       # The klib half of the abi check reads the release klibs.
       - name: Build release klibs
         timeout-minutes: 40
-        run: ./kotlin build $(scripts/library-modules.sh) -v release
+        env:
+          # Experiment: one available processor keeps the compiler's worker pools at one thread.
+          JAVA_TOOL_OPTIONS: -XX:ActiveProcessorCount=1
+        run: |
+          # Experiment: print what is running every two minutes, so a stall shows its process.
+          (while true; do
+            sleep 120
+            echo "::group::processes"
+            ps -axo pid,ppid,etime,%cpu,rss,command | grep -E 'java|konan|clang|ld64|kotlin' | grep -v grep | cut -c1-220
+            echo "::endgroup::"
+          done) &
+          ./kotlin --log-level=debug build $(scripts/library-modules.sh) -v release
 
       - name: Check
         run: ./kotlin check
