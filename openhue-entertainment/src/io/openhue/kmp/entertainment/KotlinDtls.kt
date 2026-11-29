@@ -282,9 +282,11 @@ private class DtlsHandshake(
             val end = offset + HANDSHAKE_HEADER + fragmentLength
             if (end > fragment.size || fragmentOffset + fragmentLength > length) break
             if (length <= MAX_HANDSHAKE_MESSAGE && sequence in readSequence until readSequence + REORDER_WINDOW) {
-                pending.getOrPut(sequence) { Reassembly(type, length) }
-                    .takeIf { it.type == type && it.body.size == length }
-                    ?.add(fragmentOffset, fragment, offset + HANDSHAKE_HEADER, fragmentLength)
+                // A fragment that disagrees with the slot replaces it: before keys exist anyone on the network can
+                // send one, and a forgery must not hold the slot against the real message.
+                val slot = pending[sequence]?.takeIf { it.type == type && it.body.size == length }
+                    ?: Reassembly(type, length).also { pending[sequence] = it }
+                slot.add(fragmentOffset, fragment, offset + HANDSHAKE_HEADER, fragmentLength)
             }
             offset = end
         }

@@ -3,6 +3,7 @@ package io.openhue.kmp.cli
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.int
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
@@ -145,6 +146,33 @@ class SanitizeTest {
         assertEquals("2026-01-01T00:00:00.000Z", scene["status"]!!.jsonObject.string("last_recall"))
         assertEquals("inactive", scene["status"]!!.jsonObject.string("active"))
         assertEquals("2026-01-01T00:00:00Z", fabric.string("creation_time"))
+    }
+
+    // Catches a household's automation schedule (wake-up or go-to-sleep time) and a user-chosen fabric label
+    // surviving into a committed fixture. Shapes as recorded in behavior_instance and matter_fabric fixtures.
+    @Test
+    fun scheduleTimesAndFabricLabelReplaced() {
+        val instance = item(
+            sanitize(
+                parse(
+                    """{"errors":[],"data":[{"id":"$lightId","type":"behavior_instance",
+                      "configuration":{"when":{"time_point":{"type":"time","time":{"hour":6,"minute":44}}}}}]}""",
+                ),
+                IdMap(bridgeId),
+            ),
+        )
+        val fabric = item(
+            sanitize(
+                parse("""{"errors":[],"data":[{"id":"$lightId","type":"matter_fabric","fabric_data":{"label":"Our home"}}]}"""),
+                IdMap(bridgeId),
+            ),
+        )
+
+        val time = instance["configuration"]!!.jsonObject["when"]!!.jsonObject["time_point"]!!.jsonObject["time"]!!
+            .jsonObject
+        assertEquals(0, time["hour"]!!.jsonPrimitive.int)
+        assertEquals(0, time["minute"]!!.jsonPrimitive.int)
+        assertEquals("label-1", fabric["fabric_data"]!!.jsonObject.string("label"))
     }
 
     // Catches: sanitizing that rewrites anything else (numbers re-rendered, key order, enums, arrays), which would

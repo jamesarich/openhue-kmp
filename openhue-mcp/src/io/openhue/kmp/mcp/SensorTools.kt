@@ -29,11 +29,12 @@ internal fun registerSensorTools(server: Server, client: HueClient) {
     }
     server.tool(
         "set_sensor",
-        "Turn a sensor on or off, or set a motion sensor's sensitivity.",
+        "Turn a sensor on or off, or set a motion sensor's sensitivity. Turning one off requires confirm: true.",
         SETTING,
         properties = mapOf(
             "sensor" to stringProp("The sensor's id from list_sensors."),
-            "enabled" to boolProp("false stops the sensor reporting."),
+            "enabled" to boolProp("false stops the sensor reporting; it also needs confirm: true."),
+            confirmProp("a sensor is turned off, which can disable the automations and alarms that use it."),
             "sensitivity" to intProp("Motion sensitivity, from 0 to the sensor's sensitivity_max.", 0),
         ),
         required = listOf("sensor"),
@@ -42,6 +43,9 @@ internal fun registerSensorTools(server: Server, client: HueClient) {
         val type = client.resources.list().firstOrNull { it.id == id }?.type
             ?: return@tool error("no resource has the id \"$id\"")
         require(type in SENSOR_TYPES) { "\"$id\" is a $type, not a sensor" }
+        if (args.optBoolean("enabled") == false) {
+            args.requireConfirm("set_sensor enabled: false stops the sensor reporting")
+        }
         val body = buildJsonObject {
             args.optBoolean("enabled")?.let { put("enabled", it) }
             args.optInt("sensitivity", 0..Int.MAX_VALUE)?.let { s ->
@@ -67,11 +71,13 @@ internal fun registerAutomationTools(server: Server, client: HueClient) {
     }
     server.tool(
         "set_automation_enabled",
-        "Enable or disable an automation. Automations are created in the Hue app.",
+        "Enable or disable an automation. Automations are created in the Hue app. Disabling one requires " +
+            "confirm: true.",
         SETTING,
         properties = mapOf(
             "automation" to stringProp("The automation's id or name."),
-            "enabled" to boolProp("true to enable, false to disable."),
+            "enabled" to boolProp("true to enable, false to disable; disabling also needs confirm: true."),
+            confirmProp("an automation is disabled, so what it does (alarms, schedules) stops happening."),
         ),
         required = listOf("automation", "enabled"),
     ) { args ->
@@ -81,6 +87,7 @@ internal fun registerAutomationTools(server: Server, client: HueClient) {
             .let { if (it.size == 1) it.single() else null }
         ?: return@tool error("no single automation has the id or name \"$ref\"")
         val enabled = args.optBoolean("enabled") ?: throw IllegalArgumentException("enabled is required")
+        if (!enabled) args.requireConfirm("set_automation_enabled enabled: false stops the automation")
         written(client.behaviorInstances.update(match.id, BehaviorInstancePut(enabled = enabled)))
     }
     server.tool(

@@ -207,6 +207,7 @@ private suspend fun sceneActions(
             colorTemperature = action.colorTemperature?.mirek?.let { ActionActionColorTemperature(mirek = it) },
             gradient = action.gradient,
             effects = action.effects?.effect?.let { ActionActionEffects(effect = it) },
+            effectsV2 = action.effectsV2,
         )
     }
     if (args.optBoolean("capture") == true) {

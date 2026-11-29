@@ -24,6 +24,7 @@ class KotlinDtlsScriptedTest {
         private val tamperFinished: Boolean = false,
         private val refuseWithUserCancelled: Boolean = false,
         private val forgeAlertBeforeFinished: Boolean = false,
+        private val forgeServerHelloFragment: Boolean = false,
     ) : Datagrams {
         private val outbox = ArrayDeque<ByteArray>()
         private val transcript = mutableListOf<ByteArray>()
@@ -70,6 +71,13 @@ class KotlinDtlsScriptedTest {
                     val done = message(SERVER_HELLO_DONE, 1, ByteArray(0))
                     transcript += hello
                     transcript += done
+                    if (forgeServerHelloFragment) {
+                        // The first two bytes of a ServerHello that claims 10 bytes: same type and sequence as the
+                        // real one, a different length, and incomplete.
+                        val forged = byteArrayOf(SERVER_HELLO.toByte()) + u24(10) + u16(0) + u24(0) + u24(2) +
+                            byteArrayOf(0, 0)
+                        outbox.addLast(record(0, HANDSHAKE, forged))
+                    }
                     outbox.addLast(record(0, HANDSHAKE, hello) + record(0, HANDSHAKE, done))
                 }
 
@@ -165,6 +173,17 @@ class KotlinDtlsScriptedTest {
     @Test
     fun plaintextAlertDuringFinalFlightIsIgnored() {
         val server = ScriptedServer(psk, forgeAlertBeforeFinished = true)
+        val channel = connect(server)
+        channel.send(byteArrayOf(1))
+
+        assertContentEquals(byteArrayOf(1), server.applicationData.single())
+    }
+
+    // Catches a forged handshake fragment taking the reassembly slot of the real ServerHello: before keys exist anyone
+    // on the network can send one, and a client that keeps the forgery drops the real message and fails every attempt.
+    @Test
+    fun forgedFragmentDoesNotBlockTheRealServerHello() {
+        val server = ScriptedServer(psk, forgeServerHelloFragment = true)
         val channel = connect(server)
         channel.send(byteArrayOf(1))
 

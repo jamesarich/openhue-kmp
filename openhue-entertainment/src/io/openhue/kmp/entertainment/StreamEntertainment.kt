@@ -304,9 +304,13 @@ private fun decodeHex(hex: String): ByteArray? {
 }
 
 @Suppress("TooGenericExceptionCaught", "SwallowedException") // A session that is already gone cannot be closed better.
-private fun DtlsChannel.closeQuietly() {
-    try {
-        close()
-    } catch (_: Exception) {
+private suspend fun DtlsChannel.closeQuietly() {
+    // close_notify is a blocking UDP send: never on the caller's dispatcher (Android's main thread refuses it), and
+    // not cancellable, because cleanup runs after cancellation.
+    withContext(Dispatchers.IO + NonCancellable) {
+        try {
+            close()
+        } catch (_: Exception) {
+        }
     }
 }

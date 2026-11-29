@@ -121,7 +121,8 @@ class SceneAndGroupToolsTest {
     }
 
     // Catches a palette speed treated as a light state (refused) and update_scene replacing the actions of lights
-    // it was not asked to change (spec: ScenePut actions replace the list).
+    // it was not asked to change, or dropping their effects_v2 (spec: ScenePut actions replace the list, and
+    // ActionAction.effects_v2 is part of an action).
     @Test
     fun scenePaletteSpeedAndPartialUpdates() = realTimeTest {
         val client = home.connect()
@@ -141,7 +142,7 @@ class SceneAndGroupToolsTest {
         assertEquals(0.4, create.json().jsonObject.getValue("speed").jsonPrimitive.double)
         assertEquals("/clip/v2/resource/scene/scene-1", update.url.encodedPath)
         assertBody(
-            """{"actions":[{"target":{"rid":"light-1","rtype":"light"},"action":{"on":{"on":true}}},
+            """{"actions":[{"target":{"rid":"light-1","rtype":"light"},"action":{"on":{"on":true},"effects_v2":{"action":{"effect":"candle"}}}},
                 {"target":{"rid":"light-2","rtype":"light"},"action":{"dimming":{"brightness":50.0}}}],"speed":0.3}""",
             update,
         )

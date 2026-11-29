@@ -42,11 +42,14 @@ class IdMap(private val bridgeId: String) {
 }
 
 private val PERSONAL_KEYS =
-    setOf("name", "mac_address", "ip_address", "serial_number", "unique_id", "bridge_id", "extended_pan_id")
+    setOf("name", "label", "mac_address", "ip_address", "serial_number", "unique_id", "bridge_id", "extended_pan_id")
 private val UUID = Regex("[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}")
 
 // Values that place the home or date the household's habits; each becomes one fixed value of the same shape.
 private val FIXED_VALUES = mapOf("time_zone" to "Etc/UTC", "sunset_time" to "18:00:00")
+
+// Schedule times in automations (wake-up, go-to-sleep, timers) date the household's habits; each becomes zero.
+private val ZEROED_NUMBER_KEYS = setOf("hour", "minute")
 private val TIMESTAMP_KEYS = setOf("last_recall", "creation_time")
 private val TIMESTAMP = Regex("""^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?""")
 
@@ -58,8 +61,8 @@ private fun fixedTimestamp(real: String): String = TIMESTAMP.replace(real) { mat
 
 /**
  * Returns [json] with UUIDs swapped for stable fakes, the [PERSONAL_KEYS] values replaced by placeholders, time zone,
- * sunset and timestamps fixed, and the real bridge id replaced by [FAKE_BRIDGE_ID]; keys, order, numbers and every
- * other value are kept as recorded.
+ * sunset and timestamps fixed, schedule hours and minutes zeroed, and the real bridge id replaced by
+ * [FAKE_BRIDGE_ID]; keys, order, other numbers and every other value are kept as recorded.
  */
 fun sanitize(json: JsonElement, ids: IdMap): JsonElement = sanitize(json, key = null, ids)
 
@@ -67,7 +70,7 @@ private fun sanitize(json: JsonElement, key: String?, ids: IdMap): JsonElement =
     is JsonObject -> JsonObject(json.mapValuesTo(LinkedHashMap()) { (k, v) -> sanitize(v, k, ids) })
     is JsonArray -> JsonArray(json.map { sanitize(it, key, ids) })
     is JsonPrimitive -> when {
-        !json.isString -> json
+        !json.isString -> if (key in ZEROED_NUMBER_KEYS) JsonPrimitive(0) else json
         key != null && key in PERSONAL_KEYS -> JsonPrimitive(ids.placeholder(key, json.content))
         key != null && key in FIXED_VALUES -> JsonPrimitive(FIXED_VALUES.getValue(key))
         key in TIMESTAMP_KEYS -> JsonPrimitive(fixedTimestamp(json.content))

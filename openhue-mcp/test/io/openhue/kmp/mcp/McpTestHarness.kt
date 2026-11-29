@@ -47,7 +47,7 @@ internal val SEED = listOf(
     """{"id":"gl-z","type":"grouped_light","on":{"on":true}}""",
     """{"id":"home-1","type":"bridge_home","services":[{"rid":"gl-all","rtype":"grouped_light"}]}""",
     """{"id":"gl-all","type":"grouped_light","on":{"on":false}}""",
-    """{"id":"scene-1","type":"scene","metadata":{"name":"Focus"},"group":{"rid":"room-1","rtype":"room"},"actions":[{"target":{"rid":"light-1","rtype":"light"},"action":{"on":{"on":true}}}]}""",
+    """{"id":"scene-1","type":"scene","metadata":{"name":"Focus"},"group":{"rid":"room-1","rtype":"room"},"actions":[{"target":{"rid":"light-1","rtype":"light"},"action":{"on":{"on":true},"effects_v2":{"action":{"effect":"candle"}}}}]}""",
     """{"id":"bridge-1","type":"bridge","bridge_id":"0017880000abcdef"}""",
     """{"id":"motion-1","type":"motion","owner":{"rid":"dev-5","rtype":"device"},"enabled":true,"motion":{"motion":false},"sensitivity":{"sensitivity":2,"sensitivity_max":4}}""",
     """{"id":"ll-1","type":"light_level","owner":{"rid":"dev-5","rtype":"device"},"enabled":true,"light":{"light_level":30001}}""",

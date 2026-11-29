@@ -15,7 +15,7 @@ class HomeToolsTest {
 
         client.callTool("identify_device", mapOf("device" to "light-1")).assertOk()
         client.callTool("rename_device", mapOf("device" to "Desk", "name" to "Desk lamp")).assertOk()
-        client.callTool("search_new_devices", emptyMap()).assertOk()
+        client.callTool("search_new_devices", mapOf("confirm" to true)).assertOk()
 
         val (identify, rename, search) = home.writes()
         assertEquals("/clip/v2/resource/device/dev-1", identify.url.encodedPath)
@@ -23,6 +23,21 @@ class HomeToolsTest {
         assertBody("""{"metadata":{"name":"Desk lamp","archetype":"desk_lamp"}}""", rename)
         assertEquals("/clip/v2/resource/zigbee_device_discovery/zdd-1", search.url.encodedPath)
         assertBody("""{"action":{"action_type":"search"}}""", search)
+    }
+
+    // Catches tools that change the home's security posture running on a guess, for example after a prompt injection:
+    // opening the Zigbee network, turning a sensor off and disabling an automation each need confirm: true.
+    @Test
+    fun securityRelevantChangesNeedConfirmation() = realTimeTest {
+        val client = home.connect()
+
+        client.callTool("search_new_devices", emptyMap()).assertRefused("confirm")
+        client.callTool("set_sensor", mapOf("sensor" to "motion-1", "enabled" to false)).assertRefused("confirm")
+        client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to false))
+            .assertRefused("confirm")
+        client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to true)).assertOk()
+
+        assertEquals(1, home.writes().size)
     }
 
     // Catches the light level reported raw instead of in lux (spec: light_level = 10000 * log10(lux) + 1, so 30001
@@ -45,7 +60,8 @@ class HomeToolsTest {
         client.callTool("set_sensor", mapOf("sensor" to "motion-1", "sensitivity" to 3)).assertOk()
         client.callTool("set_sensor", mapOf("sensor" to "ll-1", "sensitivity" to 3)).assertRefused("only motion")
         client.callTool("set_sensor", mapOf("sensor" to "light-1", "enabled" to false)).assertRefused("not a sensor")
-        client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to false)).assertOk()
+        client.callTool("set_automation_enabled", mapOf("automation" to "wake up", "enabled" to false, "confirm" to true))
+            .assertOk()
         client.callTool("stop_entertainment", mapOf("area" to "TV")).assertOk()
 
         val (sensor, automation, entertainment) = home.writes()
