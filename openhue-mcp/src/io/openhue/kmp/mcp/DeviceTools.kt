@@ -80,9 +80,13 @@ private fun registerDeviceRemoval(server: Server, client: HueClient, targets: Ta
     }
     server.tool(
         "search_new_devices",
-        "Start the bridge searching for new lights and accessories for about a minute; then list_devices.",
+        "Open the bridge's Zigbee network to new lights and accessories for about a minute; then list_devices. " +
+            "Requires confirm: true.",
         ACTION,
-    ) { _ ->
+        properties = mapOf(confirmProp("the bridge accepts new devices while the search runs.")),
+        required = listOf("confirm"),
+    ) { args ->
+        args.requireConfirm("search_new_devices lets new devices join the bridge")
         val discovery = client.zigbeeDeviceDiscovery.list().firstOrNull()
             ?: return@tool error("the bridge has no device discovery service")
         val search = ZigbeeDeviceDiscoveryAction(actionType = ZigbeeDeviceDiscoveryActionActionType.Search)
