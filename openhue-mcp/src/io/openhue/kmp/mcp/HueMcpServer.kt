@@ -67,7 +67,7 @@ public fun hueMcpServer(
         options = ServerOptions(
             capabilities = ServerCapabilities(
                 tools = ServerCapabilities.Tools(listChanged = false),
-                resources = ServerCapabilities.Resources(subscribe = true, listChanged = true),
+                resources = ServerCapabilities.Resources(subscribe = true, listChanged = false),
             ),
         ),
     )
@@ -169,8 +169,9 @@ internal fun changedUris(event: HueEvent): Set<String> = when (event) {
     }
 }
 
-// The SDK does not track subscriptions, so every session hears every update; one closed session must not stop
-// the others hearing theirs.
+// The SDK's subscribe handlers keep no list that a server can read, so every session hears every update, subscribed
+// or not; one closed session must not stop the others hearing theirs. The resource list itself never changes, so
+// `listChanged` is not advertised.
 private suspend fun Server.notifyUpdated(uri: String) {
     val notification = ResourceUpdatedNotification(ResourceUpdatedNotificationParams(uri = uri))
     for (sessionId in sessions.keys) {
