@@ -72,7 +72,7 @@ jobs:
 
       # The klib half of the abi check reads the release klibs.
       - name: Build release klibs
-        run: ./kotlin build -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing -v release
+        run: ./kotlin build $(scripts/library-modules.sh) -v release
 
       - name: Check
         run: ./kotlin check

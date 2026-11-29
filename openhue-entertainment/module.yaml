@@ -2,7 +2,7 @@ product:
   type: kmp/lib
   platforms: [jvm, android, iosArm64, iosSimulatorArm64, macosArm64]
 
-description: Philips Hue Entertainment API streaming for openhue-kmp - a DTLS 1.2 PSK client and HueStream v2 frames.
+description: Experimental. Philips Hue Entertainment API streaming for openhue-kmp - a DTLS 1.2 PSK client and HueStream v2 frames.
 
 apply:
   - //library.module-template.yaml

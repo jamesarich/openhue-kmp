@@ -3,7 +3,7 @@ product:
   # The MCP Kotlin SDK's server publishes no iOS targets.
   platforms: [jvm, android, macosArm64]
 
-description: An MCP server that exposes a Philips Hue bridge to AI assistants, built on openhue-kmp and the MCP Kotlin SDK.
+description: Experimental. An MCP server that exposes a Philips Hue bridge to AI assistants, built on openhue-kmp and the MCP Kotlin SDK.
 
 apply:
   - //library.module-template.yaml

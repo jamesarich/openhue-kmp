@@ -1,6 +1,4 @@
 repositories:
-  - id: ktor-eap
-    url: https://redirector.kotlinlang.org/maven/ktor-eap
   - id: kotlin-bootstrap
     url: https://packages.jetbrains.team/maven/p/kt/bootstrap
 

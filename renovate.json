@@ -32,11 +32,6 @@
   ],
   "packageRules": [
     {
-      "description": "Ktor pre-releases are published to the Ktor EAP repository",
-      "matchPackageNames": ["io.ktor:**"],
-      "registryUrls": ["https://repo.maven.apache.org/maven2", "https://redirector.kotlinlang.org/maven/ktor-eap"]
-    },
-    {
       "matchPackageNames": ["io.ktor:**"],
       "groupName": "ktor"
     },

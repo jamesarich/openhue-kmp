@@ -45,13 +45,13 @@ jobs:
         run: sudo xcodebuild -runFirstLaunch
 
       - name: Build release klibs
-        run: ./kotlin build -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing -v release
+        run: ./kotlin build $(scripts/library-modules.sh) -v release
 
       - name: Check
         run: ./kotlin check
 
       - name: Publish to Maven Central
-        run: ./kotlin publish mavenCentral -m openhue -m openhue-credentials -m openhue-entertainment -m openhue-mcp -m openhue-testing
+        run: ./kotlin publish mavenCentral $(scripts/library-modules.sh)
         env:
           KOTLIN_TOOLCHAIN_MAVEN_CENTRAL_USERNAME: ${{ secrets.KOTLIN_TOOLCHAIN_MAVEN_CENTRAL_USERNAME }}
           KOTLIN_TOOLCHAIN_MAVEN_CENTRAL_PASSWORD: ${{ secrets.KOTLIN_TOOLCHAIN_MAVEN_CENTRAL_PASSWORD }}
