@@ -32,8 +32,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 21,
-                                "minute": 30
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         }
@@ -86,8 +86,8 @@
                     ],
                     "time_point": {
                         "time": {
-                            "hour": 19,
-                            "minute": 30
+                            "hour": 0,
+                            "minute": 0
                         },
                         "type": "time"
                     }
@@ -140,8 +140,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 6,
-                                "minute": 44
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         }
@@ -296,8 +296,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 20,
-                                "minute": 30
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         },
@@ -370,8 +370,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 19,
-                                "minute": 30
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         },
@@ -465,8 +465,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 19,
-                                "minute": 30
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         }
@@ -528,8 +528,8 @@
                     ],
                     "time_point": {
                         "time": {
-                            "hour": 7,
-                            "minute": 41
+                            "hour": 0,
+                            "minute": 0
                         },
                         "type": "time"
                     }
@@ -601,7 +601,7 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 20,
+                                "hour": 0,
                                 "minute": 0
                             },
                             "type": "time"
@@ -686,7 +686,7 @@
                         "time_point": {
                             "time": {
                                 "hour": 0,
-                                "minute": 1
+                                "minute": 0
                             },
                             "type": "time"
                         }
@@ -749,8 +749,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 7,
-                                "minute": 15
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         },
@@ -816,8 +816,8 @@
                     ],
                     "time_point": {
                         "time": {
-                            "hour": 7,
-                            "minute": 15
+                            "hour": 0,
+                            "minute": 0
                         },
                         "type": "time"
                     }
@@ -878,8 +878,8 @@
                     "start_at": {
                         "time_point": {
                             "time": {
-                                "hour": 8,
-                                "minute": 20
+                                "hour": 0,
+                                "minute": 0
                             },
                             "type": "time"
                         },

@@ -1,6 +1,5 @@
 import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpStatusCode
-import io.ktor.http.Url
 import io.ktor.server.application.createApplicationPlugin
 import io.ktor.server.application.install
 import io.ktor.server.cio.CIO
@@ -28,6 +27,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.runBlocking
 import kotlinx.io.asSink
 import kotlinx.io.asSource
+import java.net.URI
 import kotlinx.io.buffered
 import java.io.File
 import java.security.MessageDigest
@@ -127,7 +127,7 @@ internal fun localOnly(token: String) = createApplicationPlugin("LocalOnly") {
         val origin = call.request.header(HttpHeaders.Origin)
         val authorized =
             MessageDigest.isEqual(call.request.header(HttpHeaders.Authorization)?.encodeToByteArray(), expected)
-        val localOrigin = origin == null || runCatching { Url(origin).host }.getOrNull() in LOCAL_HOSTS
+        val localOrigin = origin == null || isLocalOrigin(origin)
         if (!authorized || !localOrigin) call.respondText("unauthorized", status = HttpStatusCode.Unauthorized)
     }
 }
@@ -135,5 +135,11 @@ internal fun localOnly(token: String) = createApplicationPlugin("LocalOnly") {
 private const val MAX_PORT = 65_535
 
 private val LOCAL_HOSTS = setOf("127.0.0.1", "localhost", "[::1]", "::1")
+
+/** An `Origin` with an http(s) scheme and a local host. `null`, `file:` and schemeless values are not local. */
+private fun isLocalOrigin(origin: String): Boolean = runCatching {
+    val uri = URI(origin)
+    uri.scheme in setOf("http", "https") && uri.host in LOCAL_HOSTS
+}.getOrDefault(false)
 
 private fun normalizeId(bridgeId: String): String = bridgeId.trim().lowercase()
