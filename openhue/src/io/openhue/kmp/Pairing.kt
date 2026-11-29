@@ -47,9 +47,10 @@ internal suspend fun pair(
     timeout: Duration,
     pollInterval: Duration,
     config: HueClientConfig,
+    anchorsPem: List<String> = HueRootCertificates.pem,
 ): AppCredentials {
     val pinned = config.pinnedFor(bridge.bridgeId)
-    val client = bridgeHttpClient(config, pinned, HueRootCertificates.pem) {
+    val client = bridgeHttpClient(config, pinned, anchorsPem) {
         install(HttpTimeout) { applyTimeouts(config, defaultRequestTimeout = 10.seconds) }
     }
     val log = HueLog(config.logger, config.logLevel)

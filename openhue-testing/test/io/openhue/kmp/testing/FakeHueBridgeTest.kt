@@ -111,6 +111,20 @@ class FakeHueBridgeTest {
         }
     }
 
+    // Catches an eventstream served to a revoked key: the class promises 403 for it, so a test of revoked-key handling
+    // in `events()` would pass against the fake and fail against a real bridge.
+    @Test
+    fun revokedKeyIsRefusedByTheEventstream() = fake {
+        val bridge = FakeHueBridge(listOf(light))
+        bridge.client().use { client ->
+            bridge.revokeKeys()
+
+            val error = assertFailsWith<HueApiException> { client.events().first() }
+
+            assertEquals(403, error.status)
+        }
+    }
+
     // Catches a fake that does not serve the eventstream, or frames a batch other than as a one-element `data:` array.
     @Test
     fun emittedBatchReachesEvents() = fake {

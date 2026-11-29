@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.GeofenceClientGet
 import io.openhue.kmp.model.GeofenceClientPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class GeofenceClientApi internal constructor(
     /**
      * `GET /clip/v2/resource/geofence_client/{id}`
      */
-    public suspend fun `get`(id: String): GeofenceClientGet = http.single("/clip/v2/resource/geofence_client/" + id.encodeURLPathPart(), GeofenceClientGet.serializer())
+    public suspend fun `get`(id: String): GeofenceClientGet = http.single("/clip/v2/resource/geofence_client/" + id.encodePathId(), GeofenceClientGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/geofence_client/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: GeofenceClientPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/geofence_client/" + id.encodeURLPathPart(), body, GeofenceClientPut.serializer())
+    public suspend fun update(id: String, body: GeofenceClientPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/geofence_client/" + id.encodePathId(), body, GeofenceClientPut.serializer())
 }

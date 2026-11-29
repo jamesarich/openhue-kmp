@@ -7,6 +7,7 @@ import io.ktor.client.request.HttpRequestData
 import io.ktor.http.ContentType
 import io.ktor.http.HttpHeaders
 import io.ktor.http.headersOf
+import io.openhue.kmp.HueTransportException
 import io.openhue.kmp.discovery.DiscoveredBridge.Source
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.flow
@@ -15,6 +16,7 @@ import kotlinx.coroutines.test.runTest
 import kotlinx.io.IOException
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
 import kotlin.time.Duration.Companion.seconds
 
 class DiscoveryTest {
@@ -53,6 +55,26 @@ class DiscoveryTest {
         val bridges = discoverBridges(mdns, cloud).toList()
 
         assertEquals(listOf(DiscoveredBridge("0017880000ABCDEF", "192.0.2.10", 443, Source.MDNS)), bridges)
+    }
+
+    // Catches an mDNS failure (no multicast permission, no network interface) escaping as a raw exception, and
+    // discarding the cloud result that could still find the bridge.
+    @Test
+    fun mdnsFailureStillYieldsCloud() = runTest {
+        val mdns = flow<DiscoveredBridge> { throw IllegalStateException("no multicast lock") }
+        val cloud = suspend { listOf(DiscoveredBridge("0017880000abcdef", "192.0.2.11", 443, Source.CLOUD)) }
+
+        val bridges = discoverBridges(mdns, cloud).toList()
+
+        assertEquals(listOf(DiscoveredBridge("0017880000abcdef", "192.0.2.11", 443, Source.CLOUD)), bridges)
+    }
+
+    // Catches an mDNS failure with nothing else found reported as anything but the documented exception type.
+    @Test
+    fun mdnsFailureWithoutResultsIsTransportException() = runTest {
+        val mdns = flow<DiscoveredBridge> { throw IllegalStateException("no multicast lock") }
+
+        assertFailsWith<HueTransportException> { discoverBridges(mdns, null).toList() }
     }
 
     // Catches a cloud lookup failure (offline, rate-limited) ending the whole flow, which would hide a bridge mDNS

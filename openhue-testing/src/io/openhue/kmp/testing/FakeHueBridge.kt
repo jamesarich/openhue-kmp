@@ -293,9 +293,16 @@ public class FakeHueBridge(seed: List<JsonObject> = emptyList()) {
             val context = callContext()
             requests += data
             val path = data.url.encodedPath
-            if (path == EVENTSTREAM_PATH && data.method == HttpMethod.Get) return stream(data, context)
             val appKey = data.headers["hue-application-key"]
-            val reply = route(data.method, path, data.body.toByteArray().decodeToString(), appKey)
+            // A revoked or missing key gets the same 403 from the eventstream as from any other path.
+            val authorized = appKey != null && appKey in validKeys.load()
+            val eventstream = path == EVENTSTREAM_PATH && data.method == HttpMethod.Get
+            if (eventstream && authorized) return stream(data, context)
+            val reply = if (eventstream) {
+                unauthorized().reply()
+            } else {
+                route(data.method, path, data.body.toByteArray().decodeToString(), appKey)
+            }
             reply.event?.let { publish(it) }
             return respond(
                 data,

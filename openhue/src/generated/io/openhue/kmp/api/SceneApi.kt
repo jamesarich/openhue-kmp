@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.SceneGet
 import io.openhue.kmp.model.ScenePost
 import io.openhue.kmp.model.ScenePut
@@ -36,17 +36,17 @@ public class SceneApi internal constructor(
     /**
      * `GET /clip/v2/resource/scene/{id}`
      */
-    public suspend fun `get`(id: String): SceneGet = http.single("/clip/v2/resource/scene/" + id.encodeURLPathPart(), SceneGet.serializer())
+    public suspend fun `get`(id: String): SceneGet = http.single("/clip/v2/resource/scene/" + id.encodePathId(), SceneGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/scene/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: ScenePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/scene/" + id.encodeURLPathPart(), body, ScenePut.serializer())
+    public suspend fun update(id: String, body: ScenePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/scene/" + id.encodePathId(), body, ScenePut.serializer())
 
     /**
      * `DELETE /clip/v2/resource/scene/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun delete(id: String): HueWriteResult = http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/scene/" + id.encodeURLPathPart(), null, null)
+    public suspend fun delete(id: String): HueWriteResult = http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/scene/" + id.encodePathId(), null, null)
 }

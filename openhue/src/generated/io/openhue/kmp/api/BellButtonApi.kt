@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.BellButtonGet
 import io.openhue.kmp.model.BellButtonPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class BellButtonApi internal constructor(
     /**
      * `GET /clip/v2/resource/bell_button/{id}`
      */
-    public suspend fun `get`(id: String): BellButtonGet = http.single("/clip/v2/resource/bell_button/" + id.encodeURLPathPart(), BellButtonGet.serializer())
+    public suspend fun `get`(id: String): BellButtonGet = http.single("/clip/v2/resource/bell_button/" + id.encodePathId(), BellButtonGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/bell_button/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: BellButtonPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/bell_button/" + id.encodeURLPathPart(), body, BellButtonPut.serializer())
+    public suspend fun update(id: String, body: BellButtonPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/bell_button/" + id.encodePathId(), body, BellButtonPut.serializer())
 }

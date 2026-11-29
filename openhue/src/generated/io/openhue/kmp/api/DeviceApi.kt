@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.DeviceGet
 import io.openhue.kmp.model.DevicePut
 import kotlin.IgnorableReturnValue
@@ -29,17 +29,17 @@ public class DeviceApi internal constructor(
     /**
      * `GET /clip/v2/resource/device/{id}`
      */
-    public suspend fun `get`(id: String): DeviceGet = http.single("/clip/v2/resource/device/" + id.encodeURLPathPart(), DeviceGet.serializer())
+    public suspend fun `get`(id: String): DeviceGet = http.single("/clip/v2/resource/device/" + id.encodePathId(), DeviceGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/device/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: DevicePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/device/" + id.encodeURLPathPart(), body, DevicePut.serializer())
+    public suspend fun update(id: String, body: DevicePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/device/" + id.encodePathId(), body, DevicePut.serializer())
 
     /**
      * `DELETE /clip/v2/resource/device/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun delete(id: String): HueWriteResult = http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/device/" + id.encodeURLPathPart(), null, null)
+    public suspend fun delete(id: String): HueWriteResult = http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/device/" + id.encodePathId(), null, null)
 }

@@ -2,9 +2,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.BehaviorInstancePut
 import io.openhue.kmp.model.ButtonPut
 import io.openhue.kmp.model.CameraMotionPut
@@ -83,7 +83,7 @@ public class HueResourceTypes internal constructor(
      */
     public suspend fun `get`(type: String, id: String): HueResource {
         if (type !in all) unsupported("get", type, all)
-        return http.single("/clip/v2/resource/" + type + "/" + id.encodeURLPathPart(), HueResourceSerializer)
+        return http.single("/clip/v2/resource/" + type + "/" + id.encodePathId(), HueResourceSerializer)
     }
 
     /**
@@ -95,31 +95,31 @@ public class HueResourceTypes internal constructor(
         id: String,
         body: JsonObject,
     ): HueWriteResult = when (type) {
-        "behavior_instance" -> http.write(HttpMethod.Put, "/clip/v2/resource/behavior_instance/" + id.encodeURLPathPart(), strictBody(body, BehaviorInstancePut.serializer()), BehaviorInstancePut.serializer())
-        "button" -> http.write(HttpMethod.Put, "/clip/v2/resource/button/" + id.encodeURLPathPart(), strictBody(body, ButtonPut.serializer()), ButtonPut.serializer())
-        "camera_motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/camera_motion/" + id.encodeURLPathPart(), strictBody(body, CameraMotionPut.serializer()), CameraMotionPut.serializer())
-        "contact" -> http.write(HttpMethod.Put, "/clip/v2/resource/contact/" + id.encodeURLPathPart(), strictBody(body, ContactPut.serializer()), ContactPut.serializer())
-        "convenience_area_motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/convenience_area_motion/" + id.encodeURLPathPart(), strictBody(body, ConvenienceAreaMotionPut.serializer()), ConvenienceAreaMotionPut.serializer())
-        "device" -> http.write(HttpMethod.Put, "/clip/v2/resource/device/" + id.encodeURLPathPart(), strictBody(body, DevicePut.serializer()), DevicePut.serializer())
-        "device_software_update" -> http.write(HttpMethod.Put, "/clip/v2/resource/device_software_update/" + id.encodeURLPathPart(), strictBody(body, DeviceSoftwareUpdatePut.serializer()), DeviceSoftwareUpdatePut.serializer())
-        "entertainment_configuration" -> http.write(HttpMethod.Put, "/clip/v2/resource/entertainment_configuration/" + id.encodeURLPathPart(), strictBody(body, EntertainmentConfigurationPut.serializer()), EntertainmentConfigurationPut.serializer())
-        "geofence_client" -> http.write(HttpMethod.Put, "/clip/v2/resource/geofence_client/" + id.encodeURLPathPart(), strictBody(body, GeofenceClientPut.serializer()), GeofenceClientPut.serializer())
-        "grouped_light" -> http.write(HttpMethod.Put, "/clip/v2/resource/grouped_light/" + id.encodeURLPathPart(), strictBody(body, GroupedLightPut.serializer()), GroupedLightPut.serializer())
-        "homekit" -> http.write(HttpMethod.Put, "/clip/v2/resource/homekit/" + id.encodeURLPathPart(), strictBody(body, HomekitPut.serializer()), HomekitPut.serializer())
-        "light" -> http.write(HttpMethod.Put, "/clip/v2/resource/light/" + id.encodeURLPathPart(), strictBody(body, LightPut.serializer()), LightPut.serializer())
-        "light_level" -> http.write(HttpMethod.Put, "/clip/v2/resource/light_level/" + id.encodeURLPathPart(), strictBody(body, LightLevelPut.serializer()), LightLevelPut.serializer())
-        "matter" -> http.write(HttpMethod.Put, "/clip/v2/resource/matter/" + id.encodeURLPathPart(), strictBody(body, MatterPut.serializer()), MatterPut.serializer())
-        "motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/motion/" + id.encodeURLPathPart(), strictBody(body, MotionPut.serializer()), MotionPut.serializer())
-        "motion_area_configuration" -> http.write(HttpMethod.Put, "/clip/v2/resource/motion_area_configuration/" + id.encodeURLPathPart(), strictBody(body, MotionAreaConfigurationPut.serializer()), MotionAreaConfigurationPut.serializer())
-        "room" -> http.write(HttpMethod.Put, "/clip/v2/resource/room/" + id.encodeURLPathPart(), strictBody(body, RoomPut.serializer()), RoomPut.serializer())
-        "scene" -> http.write(HttpMethod.Put, "/clip/v2/resource/scene/" + id.encodeURLPathPart(), strictBody(body, ScenePut.serializer()), ScenePut.serializer())
-        "security_area_motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/security_area_motion/" + id.encodeURLPathPart(), strictBody(body, SecurityAreaMotionPut.serializer()), SecurityAreaMotionPut.serializer())
-        "service_group" -> http.write(HttpMethod.Put, "/clip/v2/resource/service_group/" + id.encodeURLPathPart(), strictBody(body, ServiceGroupPut.serializer()), ServiceGroupPut.serializer())
-        "smart_scene" -> http.write(HttpMethod.Put, "/clip/v2/resource/smart_scene/" + id.encodeURLPathPart(), strictBody(body, SmartScenePut.serializer()), SmartScenePut.serializer())
-        "temperature" -> http.write(HttpMethod.Put, "/clip/v2/resource/temperature/" + id.encodeURLPathPart(), strictBody(body, TemperaturePut.serializer()), TemperaturePut.serializer())
-        "zigbee_connectivity" -> http.write(HttpMethod.Put, "/clip/v2/resource/zigbee_connectivity/" + id.encodeURLPathPart(), strictBody(body, ZigbeeConnectivityPut.serializer()), ZigbeeConnectivityPut.serializer())
-        "zigbee_device_discovery" -> http.write(HttpMethod.Put, "/clip/v2/resource/zigbee_device_discovery/" + id.encodeURLPathPart(), strictBody(body, ZigbeeDeviceDiscoveryPut.serializer()), ZigbeeDeviceDiscoveryPut.serializer())
-        "zone" -> http.write(HttpMethod.Put, "/clip/v2/resource/zone/" + id.encodeURLPathPart(), strictBody(body, RoomPut.serializer()), RoomPut.serializer())
+        "behavior_instance" -> http.write(HttpMethod.Put, "/clip/v2/resource/behavior_instance/" + id.encodePathId(), strictBody(body, BehaviorInstancePut.serializer()), BehaviorInstancePut.serializer())
+        "button" -> http.write(HttpMethod.Put, "/clip/v2/resource/button/" + id.encodePathId(), strictBody(body, ButtonPut.serializer()), ButtonPut.serializer())
+        "camera_motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/camera_motion/" + id.encodePathId(), strictBody(body, CameraMotionPut.serializer()), CameraMotionPut.serializer())
+        "contact" -> http.write(HttpMethod.Put, "/clip/v2/resource/contact/" + id.encodePathId(), strictBody(body, ContactPut.serializer()), ContactPut.serializer())
+        "convenience_area_motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/convenience_area_motion/" + id.encodePathId(), strictBody(body, ConvenienceAreaMotionPut.serializer()), ConvenienceAreaMotionPut.serializer())
+        "device" -> http.write(HttpMethod.Put, "/clip/v2/resource/device/" + id.encodePathId(), strictBody(body, DevicePut.serializer()), DevicePut.serializer())
+        "device_software_update" -> http.write(HttpMethod.Put, "/clip/v2/resource/device_software_update/" + id.encodePathId(), strictBody(body, DeviceSoftwareUpdatePut.serializer()), DeviceSoftwareUpdatePut.serializer())
+        "entertainment_configuration" -> http.write(HttpMethod.Put, "/clip/v2/resource/entertainment_configuration/" + id.encodePathId(), strictBody(body, EntertainmentConfigurationPut.serializer()), EntertainmentConfigurationPut.serializer())
+        "geofence_client" -> http.write(HttpMethod.Put, "/clip/v2/resource/geofence_client/" + id.encodePathId(), strictBody(body, GeofenceClientPut.serializer()), GeofenceClientPut.serializer())
+        "grouped_light" -> http.write(HttpMethod.Put, "/clip/v2/resource/grouped_light/" + id.encodePathId(), strictBody(body, GroupedLightPut.serializer()), GroupedLightPut.serializer())
+        "homekit" -> http.write(HttpMethod.Put, "/clip/v2/resource/homekit/" + id.encodePathId(), strictBody(body, HomekitPut.serializer()), HomekitPut.serializer())
+        "light" -> http.write(HttpMethod.Put, "/clip/v2/resource/light/" + id.encodePathId(), strictBody(body, LightPut.serializer()), LightPut.serializer())
+        "light_level" -> http.write(HttpMethod.Put, "/clip/v2/resource/light_level/" + id.encodePathId(), strictBody(body, LightLevelPut.serializer()), LightLevelPut.serializer())
+        "matter" -> http.write(HttpMethod.Put, "/clip/v2/resource/matter/" + id.encodePathId(), strictBody(body, MatterPut.serializer()), MatterPut.serializer())
+        "motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/motion/" + id.encodePathId(), strictBody(body, MotionPut.serializer()), MotionPut.serializer())
+        "motion_area_configuration" -> http.write(HttpMethod.Put, "/clip/v2/resource/motion_area_configuration/" + id.encodePathId(), strictBody(body, MotionAreaConfigurationPut.serializer()), MotionAreaConfigurationPut.serializer())
+        "room" -> http.write(HttpMethod.Put, "/clip/v2/resource/room/" + id.encodePathId(), strictBody(body, RoomPut.serializer()), RoomPut.serializer())
+        "scene" -> http.write(HttpMethod.Put, "/clip/v2/resource/scene/" + id.encodePathId(), strictBody(body, ScenePut.serializer()), ScenePut.serializer())
+        "security_area_motion" -> http.write(HttpMethod.Put, "/clip/v2/resource/security_area_motion/" + id.encodePathId(), strictBody(body, SecurityAreaMotionPut.serializer()), SecurityAreaMotionPut.serializer())
+        "service_group" -> http.write(HttpMethod.Put, "/clip/v2/resource/service_group/" + id.encodePathId(), strictBody(body, ServiceGroupPut.serializer()), ServiceGroupPut.serializer())
+        "smart_scene" -> http.write(HttpMethod.Put, "/clip/v2/resource/smart_scene/" + id.encodePathId(), strictBody(body, SmartScenePut.serializer()), SmartScenePut.serializer())
+        "temperature" -> http.write(HttpMethod.Put, "/clip/v2/resource/temperature/" + id.encodePathId(), strictBody(body, TemperaturePut.serializer()), TemperaturePut.serializer())
+        "zigbee_connectivity" -> http.write(HttpMethod.Put, "/clip/v2/resource/zigbee_connectivity/" + id.encodePathId(), strictBody(body, ZigbeeConnectivityPut.serializer()), ZigbeeConnectivityPut.serializer())
+        "zigbee_device_discovery" -> http.write(HttpMethod.Put, "/clip/v2/resource/zigbee_device_discovery/" + id.encodePathId(), strictBody(body, ZigbeeDeviceDiscoveryPut.serializer()), ZigbeeDeviceDiscoveryPut.serializer())
+        "zone" -> http.write(HttpMethod.Put, "/clip/v2/resource/zone/" + id.encodePathId(), strictBody(body, RoomPut.serializer()), RoomPut.serializer())
         else -> unsupported("update", type, updatable)
     }
 
@@ -140,11 +140,11 @@ public class HueResourceTypes internal constructor(
      */
     @IgnorableReturnValue
     public suspend fun delete(type: String, id: String): HueWriteResult = when (type) {
-        "device" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/device/" + id.encodeURLPathPart(), null, null)
-        "room" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/room/" + id.encodeURLPathPart(), null, null)
-        "scene" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/scene/" + id.encodeURLPathPart(), null, null)
-        "smart_scene" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/smart_scene/" + id.encodeURLPathPart(), null, null)
-        "zone" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/zone/" + id.encodeURLPathPart(), null, null)
+        "device" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/device/" + id.encodePathId(), null, null)
+        "room" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/room/" + id.encodePathId(), null, null)
+        "scene" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/scene/" + id.encodePathId(), null, null)
+        "smart_scene" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/smart_scene/" + id.encodePathId(), null, null)
+        "zone" -> http.write<Unit>(HttpMethod.Delete, "/clip/v2/resource/zone/" + id.encodePathId(), null, null)
         else -> unsupported("delete", type, deletable)
     }
 

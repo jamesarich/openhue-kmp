@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.GroupedLightLevelGet
 import io.openhue.kmp.model.GroupedLightLevelPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class GroupedLightLevelApi internal constructor(
     /**
      * `GET /clip/v2/resource/grouped_light_level/{id}`
      */
-    public suspend fun `get`(id: String): GroupedLightLevelGet = http.single("/clip/v2/resource/grouped_light_level/" + id.encodeURLPathPart(), GroupedLightLevelGet.serializer())
+    public suspend fun `get`(id: String): GroupedLightLevelGet = http.single("/clip/v2/resource/grouped_light_level/" + id.encodePathId(), GroupedLightLevelGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/grouped_light_level/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: GroupedLightLevelPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/grouped_light_level/" + id.encodeURLPathPart(), body, GroupedLightLevelPut.serializer())
+    public suspend fun update(id: String, body: GroupedLightLevelPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/grouped_light_level/" + id.encodePathId(), body, GroupedLightLevelPut.serializer())
 }

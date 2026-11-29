@@ -207,7 +207,7 @@ appear only at `HEADERS` and above, and event stream bodies are never logged.
 
 ### Errors
 
-Every failure is a `HueException`:
+Every network, TLS, decoding and credential-store failure is a `HueException`:
 
 - `HueApiException`: the bridge answered with an error.
 - `BridgeTrustException`: TLS rejected the bridge, with the expected and presented bridge ids.

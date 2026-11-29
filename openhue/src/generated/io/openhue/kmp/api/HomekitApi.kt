@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.HomekitGet
 import io.openhue.kmp.model.HomekitPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class HomekitApi internal constructor(
     /**
      * `GET /clip/v2/resource/homekit/{id}`
      */
-    public suspend fun `get`(id: String): HomekitGet = http.single("/clip/v2/resource/homekit/" + id.encodeURLPathPart(), HomekitGet.serializer())
+    public suspend fun `get`(id: String): HomekitGet = http.single("/clip/v2/resource/homekit/" + id.encodePathId(), HomekitGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/homekit/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: HomekitPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/homekit/" + id.encodeURLPathPart(), body, HomekitPut.serializer())
+    public suspend fun update(id: String, body: HomekitPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/homekit/" + id.encodePathId(), body, HomekitPut.serializer())
 }

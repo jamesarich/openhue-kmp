@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.TemperatureGet
 import io.openhue.kmp.model.TemperaturePut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class TemperatureApi internal constructor(
     /**
      * `GET /clip/v2/resource/temperature/{id}`
      */
-    public suspend fun `get`(id: String): TemperatureGet = http.single("/clip/v2/resource/temperature/" + id.encodeURLPathPart(), TemperatureGet.serializer())
+    public suspend fun `get`(id: String): TemperatureGet = http.single("/clip/v2/resource/temperature/" + id.encodePathId(), TemperatureGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/temperature/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: TemperaturePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/temperature/" + id.encodeURLPathPart(), body, TemperaturePut.serializer())
+    public suspend fun update(id: String, body: TemperaturePut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/temperature/" + id.encodePathId(), body, TemperaturePut.serializer())
 }

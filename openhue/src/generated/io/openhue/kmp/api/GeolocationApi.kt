@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.GeolocationGet
 import io.openhue.kmp.model.GeolocationPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class GeolocationApi internal constructor(
     /**
      * `GET /clip/v2/resource/geolocation/{id}`
      */
-    public suspend fun `get`(id: String): GeolocationGet = http.single("/clip/v2/resource/geolocation/" + id.encodeURLPathPart(), GeolocationGet.serializer())
+    public suspend fun `get`(id: String): GeolocationGet = http.single("/clip/v2/resource/geolocation/" + id.encodePathId(), GeolocationGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/geolocation/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: GeolocationPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/geolocation/" + id.encodeURLPathPart(), body, GeolocationPut.serializer())
+    public suspend fun update(id: String, body: GeolocationPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/geolocation/" + id.encodePathId(), body, GeolocationPut.serializer())
 }

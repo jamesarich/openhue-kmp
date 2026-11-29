@@ -9,6 +9,7 @@ import io.ktor.client.statement.bodyAsText
 import io.ktor.http.ContentType
 import io.ktor.http.HttpMethod
 import io.ktor.http.content.TextContent
+import io.ktor.http.encodeURLPathPart
 import io.ktor.http.isSuccess
 import io.openhue.kmp.model.ResourceIdentifier
 import kotlinx.serialization.KSerializer
@@ -80,4 +81,13 @@ internal class HueHttp(
             }
             Reply(status, envelope.errors, envelope.data)
         }
+}
+
+/**
+ * A resource id as one URL path segment. An empty id is refused: it would turn `get`, `update` or `delete` of one
+ * resource into a request for the whole collection.
+ */
+internal fun String.encodePathId(): String {
+    require(isNotEmpty()) { "A resource id must not be empty." }
+    return encodeURLPathPart()
 }

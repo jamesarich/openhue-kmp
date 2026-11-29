@@ -276,6 +276,22 @@ class EventStreamTest {
         assertEquals(1, engine.requests.size)
     }
 
+    // Catches a bridge that answers 503 while it restarts ending the flow: README promises the stream reconnects, and
+    // only 4xx statuses such as 403 mean the request itself is wrong.
+    @Test
+    fun serverErrorsAndRateLimitsReconnect() = runTest {
+        val engine = engine(
+            Status(503, """{"errors":[],"data":[]}"""),
+            Status(429, """{"errors":[],"data":[]}"""),
+            Stream(listOf(bridgeHello, sseEvent(ID_1, DATA_1))),
+        )
+
+        val events = events(engine).take(1).toList()
+
+        assertEquals(listOf(BATCH_1), events.labels())
+        assertEquals(3, engine.requests.size)
+    }
+
     // Catches an undecodable event retried as a disconnect: resuming from the same id would replay it forever.
     @Test
     fun undecodableDataEndsFlowWithError() = runTest {

@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.ServiceGroupGet
 import io.openhue.kmp.model.ServiceGroupPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class ServiceGroupApi internal constructor(
     /**
      * `GET /clip/v2/resource/service_group/{id}`
      */
-    public suspend fun `get`(id: String): ServiceGroupGet = http.single("/clip/v2/resource/service_group/" + id.encodeURLPathPart(), ServiceGroupGet.serializer())
+    public suspend fun `get`(id: String): ServiceGroupGet = http.single("/clip/v2/resource/service_group/" + id.encodePathId(), ServiceGroupGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/service_group/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: ServiceGroupPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/service_group/" + id.encodeURLPathPart(), body, ServiceGroupPut.serializer())
+    public suspend fun update(id: String, body: ServiceGroupPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/service_group/" + id.encodePathId(), body, ServiceGroupPut.serializer())
 }

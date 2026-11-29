@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.LightGet
 import io.openhue.kmp.model.LightPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class LightApi internal constructor(
     /**
      * `GET /clip/v2/resource/light/{id}`
      */
-    public suspend fun `get`(id: String): LightGet = http.single("/clip/v2/resource/light/" + id.encodeURLPathPart(), LightGet.serializer())
+    public suspend fun `get`(id: String): LightGet = http.single("/clip/v2/resource/light/" + id.encodePathId(), LightGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/light/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: LightPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/light/" + id.encodeURLPathPart(), body, LightPut.serializer())
+    public suspend fun update(id: String, body: LightPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/light/" + id.encodePathId(), body, LightPut.serializer())
 }

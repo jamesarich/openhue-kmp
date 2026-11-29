@@ -3,8 +3,8 @@
 
 package io.openhue.kmp.api
 
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.DevicePowerGet
 import kotlin.MustUseReturnValues
 import kotlin.String
@@ -24,5 +24,5 @@ public class DevicePowerApi internal constructor(
     /**
      * `GET /clip/v2/resource/device_power/{id}`
      */
-    public suspend fun `get`(id: String): DevicePowerGet = http.single("/clip/v2/resource/device_power/" + id.encodeURLPathPart(), DevicePowerGet.serializer())
+    public suspend fun `get`(id: String): DevicePowerGet = http.single("/clip/v2/resource/device_power/" + id.encodePathId(), DevicePowerGet.serializer())
 }

@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.MatterGet
 import io.openhue.kmp.model.MatterPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class MatterApi internal constructor(
     /**
      * `GET /clip/v2/resource/matter/{id}`
      */
-    public suspend fun `get`(id: String): MatterGet = http.single("/clip/v2/resource/matter/" + id.encodeURLPathPart(), MatterGet.serializer())
+    public suspend fun `get`(id: String): MatterGet = http.single("/clip/v2/resource/matter/" + id.encodePathId(), MatterGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/matter/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: MatterPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/matter/" + id.encodeURLPathPart(), body, MatterPut.serializer())
+    public suspend fun update(id: String, body: MatterPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/matter/" + id.encodePathId(), body, MatterPut.serializer())
 }

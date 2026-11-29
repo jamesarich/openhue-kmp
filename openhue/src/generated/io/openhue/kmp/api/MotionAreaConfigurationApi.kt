@@ -4,9 +4,9 @@
 package io.openhue.kmp.api
 
 import io.ktor.http.HttpMethod
-import io.ktor.http.encodeURLPathPart
 import io.openhue.kmp.HueHttp
 import io.openhue.kmp.HueWriteResult
+import io.openhue.kmp.encodePathId
 import io.openhue.kmp.model.MotionAreaConfigurationGet
 import io.openhue.kmp.model.MotionAreaConfigurationPut
 import kotlin.IgnorableReturnValue
@@ -28,11 +28,11 @@ public class MotionAreaConfigurationApi internal constructor(
     /**
      * `GET /clip/v2/resource/motion_area_configuration/{id}`
      */
-    public suspend fun `get`(id: String): MotionAreaConfigurationGet = http.single("/clip/v2/resource/motion_area_configuration/" + id.encodeURLPathPart(), MotionAreaConfigurationGet.serializer())
+    public suspend fun `get`(id: String): MotionAreaConfigurationGet = http.single("/clip/v2/resource/motion_area_configuration/" + id.encodePathId(), MotionAreaConfigurationGet.serializer())
 
     /**
      * `PUT /clip/v2/resource/motion_area_configuration/{id}`
      */
     @IgnorableReturnValue
-    public suspend fun update(id: String, body: MotionAreaConfigurationPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/motion_area_configuration/" + id.encodeURLPathPart(), body, MotionAreaConfigurationPut.serializer())
+    public suspend fun update(id: String, body: MotionAreaConfigurationPut): HueWriteResult = http.write(HttpMethod.Put, "/clip/v2/resource/motion_area_configuration/" + id.encodePathId(), body, MotionAreaConfigurationPut.serializer())
 }

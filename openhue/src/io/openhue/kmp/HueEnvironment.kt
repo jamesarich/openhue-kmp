@@ -86,11 +86,14 @@ public class HueEnvironment(
  * instead of being replaced by pairing again.
  *
  * Without `OPENHUE_BRIDGE_ID` the store does not know the id up front: [list] is empty and [load] answers for
- * whichever id is asked, which `connectToBridge` reads from the environment's host. Pass
- * `bridge = environment.toBridgeAddress()` to `connectToBridge` in that case.
+ * whichever id is asked, and `connectToBridge` connects to the environment's host, asking it for its id, instead of
+ * discovering bridges.
  */
 public class EnvironmentCredentialStore(private val environment: HueEnvironment) : HueCredentialStore {
     private val stored: StoredBridge? = environment.bridgeId?.let(::entryFor)
+
+    /** The configured host when `OPENHUE_BRIDGE_ID` is absent: the bridge to ask for its id, instead of discovering. */
+    internal val unidentifiedAddress: BridgeAddress? = environment.takeIf { it.bridgeId == null }?.toBridgeAddress()
 
     override suspend fun list(): List<StoredBridge> = listOfNotNull(stored)
 
