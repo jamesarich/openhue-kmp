@@ -92,7 +92,8 @@ class SyncBoxClientTest {
     @Test
     fun selectHueAreaPutsGroupIdToHue() = runTest {
         client { json("{}") }.selectHueArea("area-1")
-        assertEquals(Triple(HttpMethod.Put, "https://192.0.2.10/api/v1/hue", """{"groupId":"area-1"}"""), requests.single())
+        val expected = Triple(HttpMethod.Put, "https://192.0.2.10/api/v1/hue", """{"groupId":"area-1"}""")
+        assertEquals(expected, requests.single())
     }
 
     // Catches an error body being dropped, so callers cannot tell a bad token from an unreachable box.
@@ -122,7 +123,13 @@ class SyncBoxClientTest {
     @Test
     fun registrationWaitsForTheButton() = runTest {
         var calls = 0
-        val registration = registerSyncBox(address, "openhue-kmp", "test", timeout = 30.seconds, pollInterval = 1.seconds) {
+        val registration = registerSyncBox(
+            address,
+            "openhue-kmp",
+            "test",
+            timeout = 30.seconds,
+            pollInterval = 1.seconds,
+        ) {
             engine = MockEngine { request ->
                 calls++
                 assertEquals("https://192.0.2.10/api/v1/registrations", request.url.toString())
@@ -131,7 +138,11 @@ class SyncBoxClientTest {
                     request.body.toByteArray().decodeToString(),
                 )
                 assertNull(request.headers[HttpHeaders.Authorization])
-                if (calls < 3) json(SyncBoxFixtures.PENDING, HttpStatusCode.BadRequest) else json(SyncBoxFixtures.REGISTRATION)
+                if (calls < 3) {
+                    json(SyncBoxFixtures.PENDING, HttpStatusCode.BadRequest)
+                } else {
+                    json(SyncBoxFixtures.REGISTRATION)
+                }
             }
         }
         assertEquals(3, calls)
@@ -190,7 +201,8 @@ class SyncBoxClientTest {
             listOf("GET", "PUT", "block", "PUT"),
             requests.map { if (it.second == "block") "block" else it.first.value },
         )
-        assertEquals(listOf("""{"syncActive":false}""", """{"syncActive":true}"""), requests.filter { it.first == HttpMethod.Put }.map { it.third })
+        val puts = requests.filter { it.first == HttpMethod.Put }.map { it.third }
+        assertEquals(listOf("""{"syncActive":false}""", """{"syncActive":true}"""), puts)
     }
 
     // Catches a box that was already off being turned on by the takeover.
@@ -211,7 +223,9 @@ class SyncBoxClientTest {
                 json(SyncBoxFixtures.STATE_ACTIVE)
             }
         }
-        val e = assertFailsWith<IllegalStateException> { box.withSyncPaused { throw IllegalStateException("stream failed") } }
+        val e = assertFailsWith<IllegalStateException> {
+            box.withSyncPaused { throw IllegalStateException("stream failed") }
+        }
         assertEquals("stream failed", e.message)
         assertEquals(2, puts)
         assertTrue(e.suppressedExceptions.single() is SyncBoxApiException)
@@ -220,7 +234,9 @@ class SyncBoxClientTest {
     // Catches the state flow emitting every poll instead of only changes, and not polling at the interval.
     @Test
     fun statesEmitsOnlyChanges() = runTest {
-        val bodies = ArrayDeque(listOf(SyncBoxFixtures.STATE_ACTIVE, SyncBoxFixtures.STATE_ACTIVE, SyncBoxFixtures.STATE_INACTIVE))
+        val bodies = ArrayDeque(
+            listOf(SyncBoxFixtures.STATE_ACTIVE, SyncBoxFixtures.STATE_ACTIVE, SyncBoxFixtures.STATE_INACTIVE),
+        )
         val box = client { json(bodies.removeFirst()) }
         val seen = box.states(100.milliseconds).take(2).toList()
         assertEquals(listOf(true, false), seen.map { it.execution?.syncActive })

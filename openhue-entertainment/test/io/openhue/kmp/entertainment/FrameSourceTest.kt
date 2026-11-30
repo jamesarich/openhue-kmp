@@ -20,7 +20,8 @@ class FrameSourceTest {
             colors[channel] = Triple(red, green, blue)
         }
 
-        override fun setAll(red: Double, green: Double, blue: Double) = channels.forEach { set(it.id, red, green, blue) }
+        override fun setAll(red: Double, green: Double, blue: Double) =
+            channels.forEach { set(it.id, red, green, blue) }
     }
 
     // Catches the player skipping the first frame, drifting from the interval, or passing the wrong elapsed time:
@@ -59,7 +60,8 @@ class FrameSourceTest {
     @Test
     fun playRejectsANonPositiveInterval() = runTest {
         assertFailsWith<IllegalArgumentException> {
-            playFrames(RecordingSink(listOf(0)), FrameSources.solid(Rgb(0.0, 0.0, 0.0)), 0.milliseconds, kotlin.time.TimeSource.Monotonic)
+            val source = FrameSources.solid(Rgb(0.0, 0.0, 0.0))
+            playFrames(RecordingSink(listOf(0)), source, 0.milliseconds, kotlin.time.TimeSource.Monotonic)
         }
     }
 
@@ -102,7 +104,8 @@ class FrameSourceTest {
         val sink = RecordingSink(listOf(0, 1), listOf(-1.0, 1.0))
         FrameSources.colorCycle(4.seconds, spread = 1.0 / 3).render(sink, 1.seconds)
         assertEquals(hsvToRgb(0.25, 1.0, 1.0).let { Triple(it.red, it.green, it.blue) }, sink.colors.getValue(0))
-        assertEquals(hsvToRgb(0.25 + 1.0 / 3, 1.0, 1.0).let { Triple(it.red, it.green, it.blue) }, sink.colors.getValue(1))
+        val right = hsvToRgb(0.25 + 1.0 / 3, 1.0, 1.0)
+        assertEquals(Triple(right.red, right.green, right.blue), sink.colors.getValue(1))
     }
 
     // Catches the breathing curve starting bright, peaking at the wrong time or ignoring the floor. A cosine fade is
@@ -112,9 +115,9 @@ class FrameSourceTest {
         val sink = RecordingSink(listOf(0))
         val source = FrameSources.breathe(Rgb(1.0, 0.5, 0.0), 4.seconds, floor = 0.2)
         source.render(sink, 0.seconds)
-        assertEquals(Triple(0.2, 0.1, 0.0), sink.colors.getValue(0).let { Triple(round(it.first), round(it.second), it.third) })
+        assertEquals(Triple(0.2, 0.1, 0.0), rounded(sink.colors.getValue(0)))
         source.render(sink, 2.seconds)
-        assertEquals(Triple(1.0, 0.5, 0.0), sink.colors.getValue(0).let { Triple(round(it.first), round(it.second), it.third) })
+        assertEquals(Triple(1.0, 0.5, 0.0), rounded(sink.colors.getValue(0)))
     }
 
     // Catches effects that allow fast flashing: the photosensitivity guard of the built-in effects.
@@ -132,4 +135,6 @@ class FrameSourceTest {
     }
 
     private fun round(v: Double) = kotlin.math.round(v * 1_000_000) / 1_000_000
+
+    private fun rounded(c: Triple<Double, Double, Double>) = Triple(round(c.first), round(c.second), c.third)
 }
