@@ -275,6 +275,37 @@ second, because fast flashing can trigger seizures. Implement `FrameSource` to r
 else; its `render` may suspend to wait for input. Screen and audio capture are platform APIs and
 are left to the app. Signify's Entertainment terms forbid syncing lights to DRM-protected video.
 
+## HDMI Sync Box (experimental)
+
+`io.openhue:openhue-kmp-syncbox` controls a Hue HDMI Sync Box over its local HTTPS API. JVM and
+Android only for now: the box's self-signed certificate is pinned by fingerprint, and the Apple
+engine for that is not written.
+
+**Unverified.** The endpoints and fields come from third-party clients (homebridge-philips-hue-sync-box,
+aiohuesyncbox, the openHAB hueSync binding), not from Signify's documentation or a real box. The
+test data is hand-written to match them. Expect differences, and please report any.
+
+```kotlin
+// The user holds the box's button while this polls.
+val registration = registerSyncBox(SyncBoxAddress("192.168.1.30"), appName = "my-app", instanceName = "phone")
+
+SyncBoxClient(SyncBoxAddress("192.168.1.30"), registration.accessToken, registration.certificateFingerprint).use { box ->
+    println(box.state().execution?.mode)
+    box.setMode(SyncMode.Game)
+    box.setHdmiSource(HdmiSource.Input2)
+    box.selectHueArea(areaId)               // the entertainment configuration the box syncs to
+}
+```
+
+Store the access token and fingerprint like an app key. The first certificate seen at registration
+is trusted, so register on a network you trust. `states()` polls the box as a `Flow`, because no
+push channel is known.
+
+A box that is syncing to an area holds it, so your own stream to that area fails as busy.
+`box.withSyncPaused { ... }` switches sync off around a block and back on afterwards. Whether
+switching it off releases the area is inferred, not verified. The library cannot read what a sync
+is showing, and discovery of boxes is not included.
+
 ## MCP server
 
 `openhue-mcp-server` lets an AI assistant read and control your lights over the

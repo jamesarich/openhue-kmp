@@ -9,6 +9,7 @@ modules:
   - openhue-entertainment
   - openhue-mcp
   - openhue-mcp-server
+  - openhue-syncbox
   - openhue-testing
   - samples/android
   - samples/cli

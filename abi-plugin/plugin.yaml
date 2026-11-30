@@ -3,6 +3,7 @@ tasks:
     action: !io.openhue.abi.dumpAbi
       jar: ${module.jar}
       buildTasksDir: ${module.rootDir}/../build/tasks
+      baselineDir: ${module.rootDir}/api
       moduleName: ${module.name}
       outDir: ${taskOutputDir}
 

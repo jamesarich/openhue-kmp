@@ -30,6 +30,7 @@ private val isMacOs: Boolean = System.getProperty("os.name").startsWith("Mac", i
 fun dumpAbi(
     @Input jar: CompilationArtifact,
     @Input(inferTaskDependency = false) buildTasksDir: Path,
+    @Input(inferTaskDependency = false) baselineDir: Path,
     moduleName: String,
     @Output outDir: Path,
 ) {
@@ -51,6 +52,12 @@ fun dumpAbi(
     }
     // Only the Apple platforms this module builds have a release compile directory (openhue-mcp has macOS only).
     val taskDirs = candidates.filterValues { it.isDirectory() }
+    // A module with no Apple targets (openhue-syncbox) has no release klibs and no klib baseline.
+    if (taskDirs.isEmpty() && !baselineDir.resolve("$moduleName.klib.api").exists()) {
+        klibDump.deleteIfExists()
+        println("ABI: klib check skipped (no Apple targets)")
+        return
+    }
     check(taskDirs.isNotEmpty()) { "no release klibs for $moduleName: run `./kotlin build -m $moduleName -v release` first" }
     val targets = taskDirs.keys.toList()
     // A module without Kotlin sources runs its release compiles but writes no klib.
