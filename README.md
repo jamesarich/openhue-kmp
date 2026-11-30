@@ -256,6 +256,25 @@ The DTLS client speaks only what the bridge needs (DTLS 1.2, PSK, `TLS_PSK_WITH_
 on top of [cryptography-kotlin](https://github.com/whyoleg/cryptography-kotlin) primitives, so the
 same code runs on every target. Fast flashing can trigger seizures: keep effects gentle.
 
+### Frame sources
+
+A `FrameSource` produces the colors of a stream, so an effect or your own input plugs in without
+touching the stream. `play` runs one on an open stream, and the library sends the result.
+
+```kotlin
+connection.streamEntertainment(areaId) {
+    // A rainbow that travels across the room, one lap every 20 seconds.
+    withTimeout(1.minutes) { play(FrameSources.colorCycle(period = 20.seconds, spread = 0.5)) }
+}
+
+connection.streamFrames(areaId, FrameSources.breathe(Rgb(1.0, 0.4, 0.1), period = 6.seconds))
+```
+
+Built in: `solid`, `perChannel`, `colorCycle` and `breathe`. The effects refuse a period under one
+second, because fast flashing can trigger seizures. Implement `FrameSource` to render anything
+else; its `render` may suspend to wait for input. Screen and audio capture are platform APIs and
+are left to the app. Signify's Entertainment terms forbid syncing lights to DRM-protected video.
+
 ## MCP server
 
 `openhue-mcp-server` lets an AI assistant read and control your lights over the
