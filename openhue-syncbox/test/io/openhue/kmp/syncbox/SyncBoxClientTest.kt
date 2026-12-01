@@ -13,6 +13,7 @@ import io.ktor.http.headersOf
 import kotlinx.coroutines.flow.take
 import kotlinx.coroutines.flow.toList
 import kotlinx.coroutines.test.runTest
+import kotlinx.io.IOException
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -139,7 +140,7 @@ class SyncBoxClientTest {
     // Catches a connection failure escaping as a raw exception.
     @Test
     fun connectionFailureIsATransportError() = runTest {
-        assertFailsWith<SyncBoxTransportException> { val _ = client { throw java.io.IOException("no route") }.state() }
+        assertFailsWith<SyncBoxTransportException> { val _ = client { throw IOException("no route") }.state() }
     }
 
     // Catches registration giving up on the first 400, which is the box's answer until its button is held.

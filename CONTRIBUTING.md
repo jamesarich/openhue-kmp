@@ -38,18 +38,18 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 `openhue`, and `openhue-syncbox` on nothing in this repository. To detach one,
 remove it from `scripts/library-modules.sh` (build, release, publishing and `mac-check.sh`) and
 from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entertainment` and
-`openhue-mcp-server` uses `openhue-mcp`.
+`openhue-syncbox`, and `openhue-mcp-server` uses `openhue-mcp`.
 
 | Path | What it is |
 |---|---|
-| `openhue/` | The library (`io.openhue:openhue-kmp`): generated models and endpoints, `HueClient`, TLS trust, discovery, pairing, events, `HueHome`. |
+| `openhue/` | The library (`io.openhue:openhue-kmp`): generated models and endpoints, `HueClient`, TLS trust, discovery, pairing, events, `HueHome`, `HueColor`, `lightPut` / `groupedLightPut`. |
 | `openhue/src/generated/` | Generator output, committed. Never edit by hand. |
 | `openhue/api/` | Public ABI baseline (`openhue.api` for the JVM, `openhue.klib.api` for the Apple klibs). |
 | `openhue/testResources/` | Recorded bridge fixtures, synthetic TLS certificates and `spec-defects.txt`. |
 | `openhue-credentials/` | Secure credential stores (`io.openhue:openhue-kmp-credentials`): Android Keystore, Apple Keychain, owner-only file on the JVM. |
 | `openhue-entertainment/` | Entertainment API streaming (`io.openhue:openhue-kmp-entertainment`): HueStream frames, the stream session and a DTLS 1.2 PSK client in common code. Its JVM tests interoperate with a Bouncy Castle DTLS server. |
 | `openhue-mcp/` | An MCP server over `HueClient` (`io.openhue:openhue-kmp-mcp`), on the MCP Kotlin SDK. JVM, Android and macOS only: the SDK's server has no iOS targets. |
-| `openhue-syncbox/` | A client for the Hue HDMI Sync Box's local API (`io.openhue:openhue-kmp-syncbox`): registration, state, mode, input and area selection. JVM and Android only. Its endpoints come from third-party clients, not a real box, and its test data is hand-written. |
+| `openhue-syncbox/` | A client for the Hue HDMI Sync Box's local API (`io.openhue:openhue-kmp-syncbox`): registration, state, mode, input and area selection on JVM, Android, iOS and macOS. Registration, `state()` and execution updates are verified on HSB2 firmware `3.6.0`; `selectHueArea` and `withSyncPaused` area release remain unverified. |
 | `openhue-mcp-server/` | The runnable MCP server (stdio, or Streamable HTTP on 127.0.0.1), shipped as an executable jar. |
 | `openhue-testing/` | `FakeHueBridge` and `verifyCredentialStoreContract` (`io.openhue:openhue-kmp-testing`), with its own `api/` baseline. |
 | `codegen/` | The generator (swagger-parser and KotlinPoet) and `naming-overrides.yaml`. |
@@ -60,7 +60,7 @@ from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entert
 | `config/detekt/` | detekt configuration. |
 | `library.module-template.yaml` | Settings every published library module shares: explicit API, serialization, `minSdk`, per-platform `-Werror` and the `abi` check. |
 | `libs.versions.toml` | Library versions. Kotlin and kotlinx.serialization versions live in `common.module-template.yaml`. |
-| `samples/cli/` | A JVM command-line client, used for live testing, fixture recording and streaming to an entertainment area. |
+| `samples/cli/` | A JVM command-line client, used for live bridge/Sync Box testing, fixture recording and streaming to an entertainment area. |
 | `samples/android/` | An Android app that checks bridge TLS trust on a real device. |
 | `spec/` | The vendored openhue-api spec and `SPEC_VERSION`. |
 | `scripts/` | `library-modules.sh`, `mac-check.sh`, `live-env.sh`, `format.sh`, `scan-secrets.sh` and `gen-test-certs.sh`. |

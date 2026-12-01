@@ -6,16 +6,23 @@ the [openhue-api](https://github.com/openhue/openhue-api) spec.
 Entry points:
 
 - [io.openhue.kmp.discovery.discoverBridges] finds bridges over mDNS and `discovery.meethue.com`.
-- [io.openhue.kmp.pair] creates an application key after the bridge's link button is pressed.
+- [io.openhue.kmp.pair] creates an application key after the bridge's link button is pressed, and
+  [io.openhue.kmp.connectToBridge] runs discovery, credential reuse and pairing in one call.
 - [io.openhue.kmp.HueClient] talks to one bridge, trusting only the Hue root CAs and the bridge's id, with one
   property per endpoint group, such as `lights` or `rooms`.
-- [io.openhue.kmp.HueHome] adds everyday operations on top of a client: listing resources, lights in a room,
-  toggling, brightness, activating a scene.
+- [io.openhue.kmp.HueHome] adds everyday operations on top of a client: listing resources, lookup by name, lights in
+  a room, toggling, brightness, color, room control and activating a scene.
+- [io.openhue.kmp.lightPut] and [io.openhue.kmp.groupedLightPut] build partial light and room updates with
+  [io.openhue.kmp.color.HueColor] conversions.
 - [io.openhue.kmp.events.events] streams bridge events as [io.openhue.kmp.events.HueEvent]s, reconnecting on its own.
 
 # Package io.openhue.kmp
 
-The client, pairing, and the errors and results every call shares.
+The client, pairing, builders, and the errors and results every call shares.
+
+# Package io.openhue.kmp.color
+
+Conversions between named colors, hex/RGB, CIE 1931 `xy`, gamut clamping and Kelvin/mirek color temperatures.
 
 # Package io.openhue.kmp.api
 
