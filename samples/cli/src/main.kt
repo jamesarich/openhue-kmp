@@ -8,6 +8,7 @@ import io.openhue.kmp.SPEC_VERSION
 import io.openhue.kmp.StoredBridge
 import io.openhue.kmp.cli.defaultBridgeJson
 import io.openhue.kmp.cli.record
+import io.openhue.kmp.cli.runSyncBoxCommand
 import io.openhue.kmp.connectToBridge
 import io.openhue.kmp.credentials.FileCredentialStore
 import io.openhue.kmp.discovery.discoverBridges
@@ -38,10 +39,14 @@ private const val USAGE = """usage: cli <command>
   events                  print the bridge's events until interrupted
   record <outDir>         record sanitized fixtures into <outDir>/<swversion>/
   stream <area> [seconds] stream a slow color wave to an entertainment area (name or id), default 5 s
+  syncbox <subcommand>    control a Hue HDMI Sync Box:
+                            register <host> | state | on [mode] | off | sync <on|off> | mode <mode> | input <input1..4>
   version                 print the openhue-api spec version
 The bridge comes from OPENHUE_BRIDGE_HOST, OPENHUE_BRIDGE_ID and OPENHUE_APP_KEY (or OPENHUE_APP_KEY_FILE), else
 from ${'$'}OPENHUE_BRIDGE_JSON or ~/.config/openhue-kmp/bridge.json when present, else from the credential store
-(${'$'}XDG_CONFIG_HOME/openhue-kmp/credentials.json)."""
+(${'$'}XDG_CONFIG_HOME/openhue-kmp/credentials.json).
+The Sync Box comes from OPENHUE_SYNCBOX_HOST and OPENHUE_SYNCBOX_TOKEN (optional OPENHUE_SYNCBOX_FINGERPRINT,
+OPENHUE_SYNCBOX_PORT), else from ${'$'}OPENHUE_SYNCBOX_JSON or ~/.config/openhue-kmp/syncbox.json."""
 
 private const val DEVICE_TYPE = "openhue-kmp#cli"
 private const val HTTPS_PORT = 443
@@ -61,6 +66,7 @@ fun main(args: Array<String>) {
                     ?: DEFAULT_STREAM_SECONDS,
             )
 
+            "syncbox" -> runSyncBoxCommand(args.drop(1), ::usage)
             "version" -> println(SPEC_VERSION)
             else -> usage()
         }

@@ -7,7 +7,7 @@ set -euo pipefail
 # Core: always published.
 core=(openhue openhue-credentials openhue-testing)
 # Optional: experimental add-ons that depend only on `openhue`. Remove one here to detach it.
-optional=(openhue-entertainment openhue-mcp)
+optional=(openhue-entertainment openhue-mcp openhue-syncbox)
 
 flags=()
 for module in "${core[@]}" "${optional[@]}"; do

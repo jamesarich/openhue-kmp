@@ -10,6 +10,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - `openhue-kmp-entertainment` and `openhue-kmp-mcp` are experimental, optional modules.
+- `openhue-kmp-entertainment`: `FrameSource` and `FrameSink`, `EntertainmentStream.play` and
+  `HueConnection.streamFrames` to drive a stream from pluggable colors, and the built-in sources
+  `FrameSources.solid`, `perChannel`, `colorCycle` and `breathe`.
+- `openhue-kmp-syncbox`: an experimental, optional client for the Hue HDMI Sync Box's local API
+  (registration, state, mode, HDMI input and entertainment area), for JVM and Android.
+  Registration, `state()` and execution updates are verified against an HSB2 on firmware `3.6.0`;
+  `selectHueArea` and `withSyncPaused` area release remain unverified.
 
 - Models and endpoints generated from openhue-api `1.2+0871765` for every CLIP v2 resource, with open
   enums and a `HueResource` type that decodes unknown resources to `HueResource.Unknown`.
