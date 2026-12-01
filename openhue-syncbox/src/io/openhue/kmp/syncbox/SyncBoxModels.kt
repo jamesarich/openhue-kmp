@@ -4,7 +4,8 @@ import kotlinx.serialization.Serializable
 import kotlin.jvm.JvmInline
 
 // Field names and values follow third-party clients (homebridge-philips-hue-sync-box, aiohuesyncbox, the openHAB
-// hueSync binding). They were not checked against a real box or Signify's documentation: see the README.
+// hueSync binding), with registration, GET /api/v1 and PUT /api/v1/execution verified against an HSB2 on firmware
+// 3.6.0 (API level 15). See the README.
 
 /** A Sync Box mode. Open: a value this library does not know decodes as is. */
 @Serializable
@@ -49,8 +50,8 @@ public data class SyncBoxState(
     val device: SyncBoxDevice? = null,
     val hue: SyncBoxHue? = null,
     val execution: SyncBoxExecution? = null,
-    /** The inputs and the output by name (`input1` to `input4`, `output`). */
-    val hdmi: Map<String, SyncBoxHdmiPort>? = null,
+    /** The HDMI inputs, output and signal capabilities. */
+    val hdmi: SyncBoxHdmi? = null,
 )
 
 @Serializable
@@ -71,7 +72,16 @@ public data class SyncBoxHue(
     /** The entertainment configuration id on the bridge. */
     val groupId: String? = null,
     val groupName: String? = null,
+    val groups: Map<String, SyncBoxHueGroup>? = null,
     val connectionState: String? = null,
+)
+
+/** One entertainment area known to the Sync Box (`hue.groups` in `GET /api/v1`). */
+@Serializable
+public data class SyncBoxHueGroup(
+    val name: String? = null,
+    val numLights: Int? = null,
+    val active: Boolean? = null,
 )
 
 @Serializable
@@ -82,7 +92,8 @@ public data class SyncBoxExecution(
     val mode: SyncMode? = null,
     val lastSyncMode: SyncMode? = null,
     val hdmiSource: HdmiSource? = null,
-    /** The brightness setting. Third-party sources disagree on the range (0..100 or 0..200), so it is not clamped. */
+    val hueTarget: String? = null,
+    /** The brightness setting (0..200 observed on HSB2 firmware 3.6.0; left unclamped for firmware differences). */
     val brightness: Int? = null,
     val video: SyncModeSettings? = null,
     val music: SyncModeSettings? = null,
@@ -93,7 +104,30 @@ public data class SyncBoxExecution(
 public data class SyncModeSettings(
     val intensity: SyncIntensity? = null,
     val backgroundLighting: Boolean? = null,
+    val palette: String? = null,
 )
+
+/** The HDMI inputs, output and signal capabilities (`hdmi` in `GET /api/v1`). */
+@Serializable
+public data class SyncBoxHdmi(
+    val input1: SyncBoxHdmiPort? = null,
+    val input2: SyncBoxHdmiPort? = null,
+    val input3: SyncBoxHdmiPort? = null,
+    val input4: SyncBoxHdmiPort? = null,
+    val output: SyncBoxHdmiPort? = null,
+    val contentSpecs: String? = null,
+    val videoSyncSupported: Boolean? = null,
+    val audioSyncSupported: Boolean? = null,
+) {
+    /** The port metadata for [source], or `null` when [source] is not `input1`..`input4`. */
+    public fun port(source: HdmiSource): SyncBoxHdmiPort? = when (source) {
+        HdmiSource.Input1 -> input1
+        HdmiSource.Input2 -> input2
+        HdmiSource.Input3 -> input3
+        HdmiSource.Input4 -> input4
+        else -> null
+    }
+}
 
 @Serializable
 public data class SyncBoxHdmiPort(

@@ -281,9 +281,10 @@ are left to the app. Signify's Entertainment terms forbid syncing lights to DRM-
 Android only for now: the box's self-signed certificate is pinned by fingerprint, and the Apple
 engine for that is not written.
 
-**Unverified.** The endpoints and fields come from third-party clients (homebridge-philips-hue-sync-box,
-aiohuesyncbox, the openHAB hueSync binding), not from Signify's documentation or a real box. The
-test data is hand-written to match them. Expect differences, and please report any.
+**Partially verified.** Registration, `state()`, and execution updates (`PUT /api/v1/execution`) were
+verified against an HSB2 on firmware `3.6.0` (API level `15`). `selectHueArea` and whether
+`withSyncPaused` releases an entertainment area follow third-party clients and remain unverified
+against real hardware.
 
 ```kotlin
 // The user holds the box's button while this polls.

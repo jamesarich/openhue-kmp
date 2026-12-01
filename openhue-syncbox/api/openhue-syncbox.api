@@ -129,24 +129,26 @@ public abstract class io/openhue/kmp/syncbox/SyncBoxException : java/lang/Except
 public final class io/openhue/kmp/syncbox/SyncBoxExecution {
 	public static final field Companion Lio/openhue/kmp/syncbox/SyncBoxExecution$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/Boolean;
+	public final fun component10 ()Lio/openhue/kmp/syncbox/SyncModeSettings;
 	public final fun component2 ()Ljava/lang/Boolean;
 	public final fun component3-80hLuoA ()Ljava/lang/String;
 	public final fun component4-80hLuoA ()Ljava/lang/String;
 	public final fun component5-_bUdQJA ()Ljava/lang/String;
-	public final fun component6 ()Ljava/lang/Integer;
-	public final fun component7 ()Lio/openhue/kmp/syncbox/SyncModeSettings;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/Integer;
 	public final fun component8 ()Lio/openhue/kmp/syncbox/SyncModeSettings;
 	public final fun component9 ()Lio/openhue/kmp/syncbox/SyncModeSettings;
-	public final fun copy-ZQ3eJHw (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;)Lio/openhue/kmp/syncbox/SyncBoxExecution;
-	public static synthetic fun copy-ZQ3eJHw$default (Lio/openhue/kmp/syncbox/SyncBoxExecution;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxExecution;
+	public final fun copy-dz8BxoM (Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;)Lio/openhue/kmp/syncbox/SyncBoxExecution;
+	public static synthetic fun copy-dz8BxoM$default (Lio/openhue/kmp/syncbox/SyncBoxExecution;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;Lio/openhue/kmp/syncbox/SyncModeSettings;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxExecution;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getBrightness ()Ljava/lang/Integer;
 	public final fun getGame ()Lio/openhue/kmp/syncbox/SyncModeSettings;
 	public final fun getHdmiActive ()Ljava/lang/Boolean;
 	public final fun getHdmiSource-_bUdQJA ()Ljava/lang/String;
+	public final fun getHueTarget ()Ljava/lang/String;
 	public final fun getLastSyncMode-80hLuoA ()Ljava/lang/String;
 	public final fun getMode-80hLuoA ()Ljava/lang/String;
 	public final fun getMusic ()Lio/openhue/kmp/syncbox/SyncModeSettings;
@@ -212,6 +214,50 @@ public final class io/openhue/kmp/syncbox/SyncBoxExecutionUpdate$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/syncbox/SyncBoxHdmi {
+	public static final field Companion Lio/openhue/kmp/syncbox/SyncBoxHdmi$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;)V
+	public synthetic fun <init> (Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun component2 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun component3 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun component4 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun component5 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/Boolean;
+	public final fun component8 ()Ljava/lang/Boolean;
+	public final fun copy (Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;)Lio/openhue/kmp/syncbox/SyncBoxHdmi;
+	public static synthetic fun copy$default (Lio/openhue/kmp/syncbox/SyncBoxHdmi;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxHdmi;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAudioSyncSupported ()Ljava/lang/Boolean;
+	public final fun getContentSpecs ()Ljava/lang/String;
+	public final fun getInput1 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun getInput2 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun getInput3 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun getInput4 ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun getOutput ()Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public final fun getVideoSyncSupported ()Ljava/lang/Boolean;
+	public fun hashCode ()I
+	public final fun port-l12CxOM (Ljava/lang/String;)Lio/openhue/kmp/syncbox/SyncBoxHdmiPort;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/syncbox/SyncBoxHdmi$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/syncbox/SyncBoxHdmi$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/syncbox/SyncBoxHdmi;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/syncbox/SyncBoxHdmi;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/syncbox/SyncBoxHdmi$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/syncbox/SyncBoxHdmiPort {
 	public static final field Companion Lio/openhue/kmp/syncbox/SyncBoxHdmiPort$Companion;
 	public fun <init> ()V
@@ -250,21 +296,23 @@ public final class io/openhue/kmp/syncbox/SyncBoxHdmiPort$Companion {
 public final class io/openhue/kmp/syncbox/SyncBoxHue {
 	public static final field Companion Lio/openhue/kmp/syncbox/SyncBoxHue$Companion;
 	public fun <init> ()V
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Ljava/lang/String;
-	public final fun component5 ()Ljava/lang/String;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/openhue/kmp/syncbox/SyncBoxHue;
-	public static synthetic fun copy$default (Lio/openhue/kmp/syncbox/SyncBoxHue;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxHue;
+	public final fun component5 ()Ljava/util/Map;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;)Lio/openhue/kmp/syncbox/SyncBoxHue;
+	public static synthetic fun copy$default (Lio/openhue/kmp/syncbox/SyncBoxHue;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxHue;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getBridgeIpAddress ()Ljava/lang/String;
 	public final fun getBridgeUniqueId ()Ljava/lang/String;
 	public final fun getConnectionState ()Ljava/lang/String;
 	public final fun getGroupId ()Ljava/lang/String;
 	public final fun getGroupName ()Ljava/lang/String;
+	public final fun getGroups ()Ljava/util/Map;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -284,6 +332,39 @@ public final class io/openhue/kmp/syncbox/SyncBoxHue$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/syncbox/SyncBoxHueGroup {
+	public static final field Companion Lio/openhue/kmp/syncbox/SyncBoxHueGroup$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun component3 ()Ljava/lang/Boolean;
+	public final fun copy (Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;)Lio/openhue/kmp/syncbox/SyncBoxHueGroup;
+	public static synthetic fun copy$default (Lio/openhue/kmp/syncbox/SyncBoxHueGroup;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxHueGroup;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActive ()Ljava/lang/Boolean;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNumLights ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/syncbox/SyncBoxHueGroup$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/syncbox/SyncBoxHueGroup$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/syncbox/SyncBoxHueGroup;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/syncbox/SyncBoxHueGroup;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/syncbox/SyncBoxHueGroup$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/syncbox/SyncBoxProtocolException : io/openhue/kmp/syncbox/SyncBoxException {
 	public fun <init> (Ljava/lang/Throwable;)V
 }
@@ -299,18 +380,18 @@ public final class io/openhue/kmp/syncbox/SyncBoxRegistration {
 public final class io/openhue/kmp/syncbox/SyncBoxState {
 	public static final field Companion Lio/openhue/kmp/syncbox/SyncBoxState$Companion;
 	public fun <init> ()V
-	public fun <init> (Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Ljava/util/Map;)V
-	public synthetic fun <init> (Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Lio/openhue/kmp/syncbox/SyncBoxHdmi;)V
+	public synthetic fun <init> (Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Lio/openhue/kmp/syncbox/SyncBoxHdmi;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Lio/openhue/kmp/syncbox/SyncBoxDevice;
 	public final fun component2 ()Lio/openhue/kmp/syncbox/SyncBoxHue;
 	public final fun component3 ()Lio/openhue/kmp/syncbox/SyncBoxExecution;
-	public final fun component4 ()Ljava/util/Map;
-	public final fun copy (Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Ljava/util/Map;)Lio/openhue/kmp/syncbox/SyncBoxState;
-	public static synthetic fun copy$default (Lio/openhue/kmp/syncbox/SyncBoxState;Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Ljava/util/Map;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxState;
+	public final fun component4 ()Lio/openhue/kmp/syncbox/SyncBoxHdmi;
+	public final fun copy (Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Lio/openhue/kmp/syncbox/SyncBoxHdmi;)Lio/openhue/kmp/syncbox/SyncBoxState;
+	public static synthetic fun copy$default (Lio/openhue/kmp/syncbox/SyncBoxState;Lio/openhue/kmp/syncbox/SyncBoxDevice;Lio/openhue/kmp/syncbox/SyncBoxHue;Lio/openhue/kmp/syncbox/SyncBoxExecution;Lio/openhue/kmp/syncbox/SyncBoxHdmi;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncBoxState;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getDevice ()Lio/openhue/kmp/syncbox/SyncBoxDevice;
 	public final fun getExecution ()Lio/openhue/kmp/syncbox/SyncBoxExecution;
-	public final fun getHdmi ()Ljava/util/Map;
+	public final fun getHdmi ()Lio/openhue/kmp/syncbox/SyncBoxHdmi;
 	public final fun getHue ()Lio/openhue/kmp/syncbox/SyncBoxHue;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -414,15 +495,17 @@ public final class io/openhue/kmp/syncbox/SyncMode$Companion {
 public final class io/openhue/kmp/syncbox/SyncModeSettings {
 	public static final field Companion Lio/openhue/kmp/syncbox/SyncModeSettings$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1-UyaZj4k ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/Boolean;
-	public final fun copy-ynJcMis (Ljava/lang/String;Ljava/lang/Boolean;)Lio/openhue/kmp/syncbox/SyncModeSettings;
-	public static synthetic fun copy-ynJcMis$default (Lio/openhue/kmp/syncbox/SyncModeSettings;Ljava/lang/String;Ljava/lang/Boolean;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncModeSettings;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy-C-7BbaY (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)Lio/openhue/kmp/syncbox/SyncModeSettings;
+	public static synthetic fun copy-C-7BbaY$default (Lio/openhue/kmp/syncbox/SyncModeSettings;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/syncbox/SyncModeSettings;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getBackgroundLighting ()Ljava/lang/Boolean;
 	public final fun getIntensity-UyaZj4k ()Ljava/lang/String;
+	public final fun getPalette ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }

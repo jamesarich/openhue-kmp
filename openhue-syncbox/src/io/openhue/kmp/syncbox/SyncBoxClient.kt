@@ -57,8 +57,9 @@ public suspend fun registerSyncBox(
 private const val HTTP_BAD_REQUEST = 400
 
 /**
- * A client for one Hue HDMI Sync Box, over its local HTTPS API (`/api/v1`). Experimental: the endpoints come from
- * third-party clients and were not verified against a real box.
+ * A client for one Hue HDMI Sync Box, over its local HTTPS API (`/api/v1`). Experimental: registration, [state], and
+ * execution updates (`PUT /api/v1/execution`) are verified against an HSB2 on firmware 3.6.0 (API level 15);
+ * [selectHueArea] and whether [withSyncPaused] releases an area are unverified against real hardware.
  *
  * [accessToken] is from [registerSyncBox]. Pass its [SyncBoxRegistration.certificateFingerprint] as
  * [certificateFingerprint] to refuse any other certificate; with `null`, the first certificate seen is pinned and

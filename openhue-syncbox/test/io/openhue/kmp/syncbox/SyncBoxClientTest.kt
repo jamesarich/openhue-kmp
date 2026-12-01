@@ -46,17 +46,40 @@ class SyncBoxClientTest {
 
         assertEquals(listOf(Triple(HttpMethod.Get, "https://192.0.2.10/api/v1", "")), requests)
         assertEquals(listOf<String?>("Bearer tok"), authHeaders)
-        assertEquals("HSB1", state.device?.deviceType)
+        assertEquals("HSB2", state.device?.deviceType)
         assertEquals("11111111-2222-3333-4444-555555555555", state.hue?.groupId)
+        assertEquals("Living room", state.hue?.groups?.get("11111111-2222-3333-4444-555555555555")?.name)
+        assertEquals(5, state.hue?.groups?.get("11111111-2222-3333-4444-555555555555")?.numLights)
+        assertEquals(true, state.hue?.groups?.get("11111111-2222-3333-4444-555555555555")?.active)
         assertEquals("connected", state.hue?.connectionState)
         assertEquals(true, state.execution?.syncActive)
         assertEquals(SyncMode.Game, state.execution?.mode)
         assertEquals(SyncMode.Video, state.execution?.lastSyncMode)
         assertEquals(HdmiSource.Input2, state.execution?.hdmiSource)
+        assertEquals("11111111-2222-3333-4444-555555555555", state.execution?.hueTarget)
+        assertEquals(200, state.execution?.brightness)
         assertEquals(SyncIntensity.Intense, state.execution?.game?.intensity)
         assertEquals(false, state.execution?.game?.backgroundLighting)
-        assertEquals("linked", state.hdmi?.getValue("input2")?.status)
-        assertNull(state.hdmi?.getValue("output")?.lastSyncMode)
+        assertEquals("melancholicEnergetic", state.execution?.music?.palette)
+        assertEquals("linked", state.hdmi?.input2?.status)
+        assertEquals(state.hdmi?.input2, state.hdmi?.port(HdmiSource.Input2))
+        assertNull(state.hdmi?.output?.lastSyncMode)
+        assertEquals("1920 x 1080 @ 60000 - SDR", state.hdmi?.contentSpecs)
+        assertEquals(true, state.hdmi?.videoSyncSupported)
+        assertEquals(true, state.hdmi?.audioSyncSupported)
+    }
+
+    // Catches scalar capabilities inside hdmi (like contentSpecs) failing state decoding as if every key were a port.
+    @Test
+    fun hdmiScalarCapabilitiesAndUnknownSourceDecodeCleanly() = runTest {
+        val body = """{"hdmi":{"input1":{"name":"Box","status":"plugged"},""" +
+            """"contentSpecs":"0 x 0 @ 0 - SDR","videoSyncSupported":true,"audioSyncSupported":false,"extra":1}}"""
+        val state = client { json(body) }.state()
+        assertEquals("0 x 0 @ 0 - SDR", state.hdmi?.contentSpecs)
+        assertEquals(true, state.hdmi?.videoSyncSupported)
+        assertEquals(false, state.hdmi?.audioSyncSupported)
+        assertEquals("Box", state.hdmi?.port(HdmiSource.Input1)?.name)
+        assertNull(state.hdmi?.port(HdmiSource("input9")))
     }
 
     // Catches a mode this library does not know failing the whole state read when firmware adds one.
