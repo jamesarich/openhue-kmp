@@ -76,9 +76,32 @@ public final class io/openhue/kmp/EnvironmentCredentialStore : io/openhue/kmp/Hu
 	public fun save (Lio/openhue/kmp/StoredBridge;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 }
 
+public final class io/openhue/kmp/GroupedLightPutBuilder {
+	public final fun colorHex (Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;)V
+	public static synthetic fun colorHex$default (Lio/openhue/kmp/GroupedLightPutBuilder;Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;ILjava/lang/Object;)V
+	public final fun colorName (Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;)V
+	public static synthetic fun colorName$default (Lio/openhue/kmp/GroupedLightPutBuilder;Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;ILjava/lang/Object;)V
+	public final fun colorRgb (IIILio/openhue/kmp/model/LightColorGamut;)V
+	public static synthetic fun colorRgb$default (Lio/openhue/kmp/GroupedLightPutBuilder;IIILio/openhue/kmp/model/LightColorGamut;ILjava/lang/Object;)V
+	public final fun colorTemperatureKelvin (I)V
+	public final fun getBrightness ()Ljava/lang/Double;
+	public final fun getColor ()Lio/openhue/kmp/model/GamutPosition;
+	public final fun getColorTemperatureMirek ()Ljava/lang/Integer;
+	public final fun getOn ()Ljava/lang/Boolean;
+	public final fun getTransitionDuration-FghU774 ()Lkotlin/time/Duration;
+	public final fun setBrightness (Ljava/lang/Double;)V
+	public final fun setColor (Lio/openhue/kmp/model/GamutPosition;)V
+	public final fun setColorTemperatureMirek (Ljava/lang/Integer;)V
+	public final fun setOn (Ljava/lang/Boolean;)V
+	public final fun setTransitionDuration-BwNAW2A (Lkotlin/time/Duration;)V
+}
+
 public final class io/openhue/kmp/HueApiException : io/openhue/kmp/HueException {
 	public final fun getErrors ()Ljava/util/List;
 	public final fun getStatus ()I
+	public final fun isNotFound ()Z
+	public final fun isRateLimited ()Z
+	public final fun isUnauthorized ()Z
 }
 
 public final class io/openhue/kmp/HueClient : io/openhue/kmp/api/GeneratedHueClient, java/lang/AutoCloseable {
@@ -198,14 +221,27 @@ public final class io/openhue/kmp/HueHome {
 	public final fun bridge (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun devices (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun getClient ()Lio/openhue/kmp/HueClient;
+	public final fun groupedLightId (Lio/openhue/kmp/model/RoomGet;)Ljava/lang/String;
 	public final fun groupedLights (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun lightByName (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun lights (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun lightsIn (Lio/openhue/kmp/model/RoomGet;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun roomByName (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun rooms (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun sceneByName (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun scenes (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun setBrightness (Ljava/lang/String;DLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun setColor (Lio/openhue/kmp/model/LightGet;Lio/openhue/kmp/model/GamutPosition;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun setColor (Ljava/lang/String;Lio/openhue/kmp/model/GamutPosition;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun setColorTemperature (Ljava/lang/String;ILkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun setRoomBrightness (Lio/openhue/kmp/model/RoomGet;DLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun setRoomOn (Lio/openhue/kmp/model/RoomGet;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun smartScenes (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun toggle (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun toggleRoom (Lio/openhue/kmp/model/RoomGet;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun turnOff (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun turnOn (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public final fun zoneByName (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public final fun zones (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 }
 
@@ -268,6 +304,33 @@ public final class io/openhue/kmp/InMemoryCredentialStore : io/openhue/kmp/HueCr
 	public fun list (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun load (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun save (Lio/openhue/kmp/StoredBridge;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/openhue/kmp/LightPutBuilder {
+	public final fun colorHex (Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;)V
+	public static synthetic fun colorHex$default (Lio/openhue/kmp/LightPutBuilder;Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;ILjava/lang/Object;)V
+	public final fun colorName (Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;)V
+	public static synthetic fun colorName$default (Lio/openhue/kmp/LightPutBuilder;Ljava/lang/String;Lio/openhue/kmp/model/LightColorGamut;ILjava/lang/Object;)V
+	public final fun colorRgb (IIILio/openhue/kmp/model/LightColorGamut;)V
+	public static synthetic fun colorRgb$default (Lio/openhue/kmp/LightPutBuilder;IIILio/openhue/kmp/model/LightColorGamut;ILjava/lang/Object;)V
+	public final fun colorTemperatureKelvin (I)V
+	public final fun getBrightness ()Ljava/lang/Double;
+	public final fun getColor ()Lio/openhue/kmp/model/GamutPosition;
+	public final fun getColorTemperatureMirek ()Ljava/lang/Integer;
+	public final fun getEffect-YRgH6XI ()Ljava/lang/String;
+	public final fun getOn ()Ljava/lang/Boolean;
+	public final fun getTransitionDuration-FghU774 ()Lkotlin/time/Duration;
+	public final fun setBrightness (Ljava/lang/Double;)V
+	public final fun setColor (Lio/openhue/kmp/model/GamutPosition;)V
+	public final fun setColorTemperatureMirek (Ljava/lang/Integer;)V
+	public final fun setEffect-beNReOU (Ljava/lang/String;)V
+	public final fun setOn (Ljava/lang/Boolean;)V
+	public final fun setTransitionDuration-BwNAW2A (Lkotlin/time/Duration;)V
+}
+
+public final class io/openhue/kmp/LightStateBuildersKt {
+	public static final fun groupedLightPut (Lkotlin/jvm/functions/Function1;)Lio/openhue/kmp/model/GroupedLightPut;
+	public static final fun lightPut (Lkotlin/jvm/functions/Function1;)Lio/openhue/kmp/model/LightPut;
 }
 
 public final class io/openhue/kmp/LinkButtonNotPressedException : io/openhue/kmp/HueException {

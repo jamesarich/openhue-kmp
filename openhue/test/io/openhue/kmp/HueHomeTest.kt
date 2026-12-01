@@ -9,6 +9,11 @@ import io.ktor.http.HttpHeaders
 import io.ktor.http.HttpMethod
 import io.ktor.http.HttpStatusCode
 import io.ktor.http.headersOf
+import io.openhue.kmp.color.HueColor
+import io.openhue.kmp.model.GamutPosition
+import io.openhue.kmp.model.LightColor
+import io.openhue.kmp.model.LightColorGamut
+import io.openhue.kmp.model.LightGet
 import io.openhue.kmp.model.ResourceIdentifier
 import io.openhue.kmp.model.ResourceIdentifierRtype
 import io.openhue.kmp.model.RoomGet
@@ -16,6 +21,7 @@ import kotlinx.coroutines.test.runTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
+import kotlin.test.assertNull
 import kotlin.test.assertTrue
 
 class HueHomeTest {
@@ -181,5 +187,93 @@ class HueHomeTest {
         )
 
         assertEquals(listOf("l3", "l1"), home.lightsIn(zone).map { it.id })
+    }
+
+    // Catches turnOn, turnOff, setColor (with and without gamut clamping) or setColorTemperature writing wrong paths
+    // or fields.
+    @Test
+    fun lightConvenienceWritesSendExpectedPayloads() = runTest {
+        val home = home(mapOf("PUT /clip/v2/resource/light/l1" to written))
+        val gamut = LightColorGamut(
+            red = GamutPosition(x = 0.6915, y = 0.3083),
+            green = GamutPosition(x = 0.17, y = 0.7),
+            blue = GamutPosition(x = 0.1532, y = 0.0475),
+        )
+        val light = LightGet(type = "light", id = "l1", color = LightColor(gamut = gamut))
+        val outside = GamutPosition(x = 0.5, y = 0.6)
+        val clamped = HueColor.clampToGamut(outside, gamut)
+
+        home.turnOn("l1")
+        home.turnOff("l1")
+        home.setColor("l1", outside)
+        home.setColor(light, outside)
+        home.setColorTemperature("l1", 2700)
+
+        assertEquals(
+            listOf(
+                """PUT /clip/v2/resource/light/l1 {"on":{"on":true}}""",
+                """PUT /clip/v2/resource/light/l1 {"on":{"on":false}}""",
+                """PUT /clip/v2/resource/light/l1 {"color":{"xy":{"x":0.5,"y":0.6}}}""",
+                """PUT /clip/v2/resource/light/l1 {"color":{"xy":{"x":${clamped.x},"y":${clamped.y}}}}""",
+                """PUT /clip/v2/resource/light/l1 {"color_temperature":{"mirek":370}}""",
+            ),
+            writes(),
+        )
+    }
+
+    // Catches room helpers resolving the wrong service type, inverting toggleRoom wrongly, or skipping brightness
+    // bounds.
+    @Test
+    fun roomControlHelpersTargetGroupedLightService() = runTest {
+        val home = home(
+            mapOf(
+                "GET /clip/v2/resource/grouped_light/g1" to """{"id":"g1","type":"grouped_light","on":{"on":true}}""",
+                "PUT /clip/v2/resource/grouped_light/g1" to """{"rid":"g1","rtype":"grouped_light"}""",
+            ),
+        )
+        val room = RoomGet(
+            type = "room",
+            id = "r1",
+            services = listOf(ResourceIdentifier("g1", ResourceIdentifierRtype.GroupedLight)),
+        )
+        val bareRoom = RoomGet(type = "room", id = "r2")
+
+        assertEquals("g1", home.groupedLightId(room))
+        assertNull(home.groupedLightId(bareRoom))
+
+        home.setRoomOn(room, true)
+        home.toggleRoom(room)
+        home.setRoomBrightness(room, 60.0)
+
+        assertFailsWith<IllegalStateException> { home.setRoomOn(bareRoom, false) }
+        assertFailsWith<IllegalArgumentException> { home.setRoomBrightness(room, 101.0) }
+
+        assertEquals(
+            listOf(
+                """PUT /clip/v2/resource/grouped_light/g1 {"on":{"on":true}}""",
+                """PUT /clip/v2/resource/grouped_light/g1 {"on":{"on":false}}""",
+                """PUT /clip/v2/resource/grouped_light/g1 {"dimming":{"brightness":60.0}}""",
+            ),
+            writes(),
+        )
+    }
+
+    // Catches case-sensitive name lookups or lookups reading the wrong resource collection.
+    @Test
+    fun byNameLookupsMatchIgnoringCase() = runTest {
+        val home = home(
+            mapOf(
+                "GET /clip/v2/resource/light" to """{"id":"l1","type":"light","metadata":{"name":"Desk Lamp"}}""",
+                "GET /clip/v2/resource/room" to """{"id":"r1","type":"room","metadata":{"name":"Kitchen"}}""",
+                "GET /clip/v2/resource/zone" to """{"id":"z1","type":"zone","metadata":{"name":"Downstairs"}}""",
+                "GET /clip/v2/resource/scene" to """{"id":"s1","type":"scene","metadata":{"name":"Relax"}}""",
+            ),
+        )
+
+        assertEquals("l1", home.lightByName("desk lamp")?.id)
+        assertNull(home.lightByName("missing"))
+        assertEquals("r1", home.roomByName("KITCHEN")?.id)
+        assertEquals("z1", home.zoneByName("downstairs")?.id)
+        assertEquals("s1", home.sceneByName("relax")?.id)
     }
 }
