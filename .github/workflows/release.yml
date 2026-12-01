@@ -51,7 +51,11 @@ jobs:
         run: sudo xcodebuild -runFirstLaunch
 
       - name: Build release klibs
-        run: ./kotlin build $(scripts/library-modules.sh) -v release
+        timeout-minutes: 45
+        run: |
+          for module in $(scripts/library-modules.sh | sed 's/-m //g'); do
+            ./kotlin build -m "$module" -v release
+          done
 
       - name: Check
         run: ./kotlin check
