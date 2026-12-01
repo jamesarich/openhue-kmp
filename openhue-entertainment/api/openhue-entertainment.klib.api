@@ -6,6 +6,18 @@
 // - Show declarations: true
 
 // Library unique name: <io.openhue:openhue-kmp-entertainment>
+abstract fun interface io.openhue.kmp.entertainment/FrameSource { // io.openhue.kmp.entertainment/FrameSource|null[0]
+    abstract suspend fun render(io.openhue.kmp.entertainment/FrameSink, kotlin.time/Duration) // io.openhue.kmp.entertainment/FrameSource.render|render(io.openhue.kmp.entertainment.FrameSink;kotlin.time.Duration){}[0]
+}
+
+abstract interface io.openhue.kmp.entertainment/FrameSink { // io.openhue.kmp.entertainment/FrameSink|null[0]
+    abstract val channels // io.openhue.kmp.entertainment/FrameSink.channels|{}channels[0]
+        abstract fun <get-channels>(): kotlin.collections/List<io.openhue.kmp.entertainment/EntertainmentChannel> // io.openhue.kmp.entertainment/FrameSink.channels.<get-channels>|<get-channels>(){}[0]
+
+    abstract fun set(kotlin/Int, kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/FrameSink.set|set(kotlin.Int;kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+    abstract fun setAll(kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/FrameSink.setAll|setAll(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+}
+
 final class io.openhue.kmp.entertainment/EntertainmentChannel { // io.openhue.kmp.entertainment/EntertainmentChannel|null[0]
     constructor <init>(kotlin/Int, kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/EntertainmentChannel.<init>|<init>(kotlin.Int;kotlin.Double;kotlin.Double;kotlin.Double){}[0]
 
@@ -28,7 +40,7 @@ final class io.openhue.kmp.entertainment/EntertainmentChannel { // io.openhue.km
     final fun toString(): kotlin/String // io.openhue.kmp.entertainment/EntertainmentChannel.toString|toString(){}[0]
 }
 
-final class io.openhue.kmp.entertainment/EntertainmentStream { // io.openhue.kmp.entertainment/EntertainmentStream|null[0]
+final class io.openhue.kmp.entertainment/EntertainmentStream : io.openhue.kmp.entertainment/FrameSink { // io.openhue.kmp.entertainment/EntertainmentStream|null[0]
     final val channels // io.openhue.kmp.entertainment/EntertainmentStream.channels|{}channels[0]
         final fun <get-channels>(): kotlin.collections/List<io.openhue.kmp.entertainment/EntertainmentChannel> // io.openhue.kmp.entertainment/EntertainmentStream.channels.<get-channels>|<get-channels>(){}[0]
 
@@ -36,5 +48,36 @@ final class io.openhue.kmp.entertainment/EntertainmentStream { // io.openhue.kmp
     final fun setAll(kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/EntertainmentStream.setAll|setAll(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
 }
 
+final class io.openhue.kmp.entertainment/Rgb { // io.openhue.kmp.entertainment/Rgb|null[0]
+    constructor <init>(kotlin/Double, kotlin/Double, kotlin/Double) // io.openhue.kmp.entertainment/Rgb.<init>|<init>(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+
+    final val blue // io.openhue.kmp.entertainment/Rgb.blue|{}blue[0]
+        final fun <get-blue>(): kotlin/Double // io.openhue.kmp.entertainment/Rgb.blue.<get-blue>|<get-blue>(){}[0]
+    final val green // io.openhue.kmp.entertainment/Rgb.green|{}green[0]
+        final fun <get-green>(): kotlin/Double // io.openhue.kmp.entertainment/Rgb.green.<get-green>|<get-green>(){}[0]
+    final val red // io.openhue.kmp.entertainment/Rgb.red|{}red[0]
+        final fun <get-red>(): kotlin/Double // io.openhue.kmp.entertainment/Rgb.red.<get-red>|<get-red>(){}[0]
+
+    final fun component1(): kotlin/Double // io.openhue.kmp.entertainment/Rgb.component1|component1(){}[0]
+    final fun component2(): kotlin/Double // io.openhue.kmp.entertainment/Rgb.component2|component2(){}[0]
+    final fun component3(): kotlin/Double // io.openhue.kmp.entertainment/Rgb.component3|component3(){}[0]
+    final fun copy(kotlin/Double = ..., kotlin/Double = ..., kotlin/Double = ...): io.openhue.kmp.entertainment/Rgb // io.openhue.kmp.entertainment/Rgb.copy|copy(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.entertainment/Rgb.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.entertainment/Rgb.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.entertainment/Rgb.toString|toString(){}[0]
+}
+
+final object io.openhue.kmp.entertainment/FrameSources { // io.openhue.kmp.entertainment/FrameSources|null[0]
+    final val MIN_PERIOD // io.openhue.kmp.entertainment/FrameSources.MIN_PERIOD|{}MIN_PERIOD[0]
+        final fun <get-MIN_PERIOD>(): kotlin.time/Duration // io.openhue.kmp.entertainment/FrameSources.MIN_PERIOD.<get-MIN_PERIOD>|<get-MIN_PERIOD>(){}[0]
+
+    final fun breathe(io.openhue.kmp.entertainment/Rgb, kotlin.time/Duration, kotlin/Double = ...): io.openhue.kmp.entertainment/FrameSource // io.openhue.kmp.entertainment/FrameSources.breathe|breathe(io.openhue.kmp.entertainment.Rgb;kotlin.time.Duration;kotlin.Double){}[0]
+    final fun colorCycle(kotlin.time/Duration, kotlin/Double = ..., kotlin/Double = ..., kotlin/Double = ...): io.openhue.kmp.entertainment/FrameSource // io.openhue.kmp.entertainment/FrameSources.colorCycle|colorCycle(kotlin.time.Duration;kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+    final fun perChannel(kotlin.collections/Map<kotlin/Int, io.openhue.kmp.entertainment/Rgb>): io.openhue.kmp.entertainment/FrameSource // io.openhue.kmp.entertainment/FrameSources.perChannel|perChannel(kotlin.collections.Map<kotlin.Int,io.openhue.kmp.entertainment.Rgb>){}[0]
+    final fun solid(io.openhue.kmp.entertainment/Rgb): io.openhue.kmp.entertainment/FrameSource // io.openhue.kmp.entertainment/FrameSources.solid|solid(io.openhue.kmp.entertainment.Rgb){}[0]
+}
+
+final suspend fun (io.openhue.kmp.entertainment/EntertainmentStream).io.openhue.kmp.entertainment/play(io.openhue.kmp.entertainment/FrameSource, kotlin.time/Duration = ...): kotlin/Nothing // io.openhue.kmp.entertainment/play|play@io.openhue.kmp.entertainment.EntertainmentStream(io.openhue.kmp.entertainment.FrameSource;kotlin.time.Duration){}[0]
+final suspend fun (io.openhue.kmp/HueConnection).io.openhue.kmp.entertainment/streamFrames(kotlin/String, io.openhue.kmp.entertainment/FrameSource, kotlin.time/Duration = ...): kotlin/Nothing // io.openhue.kmp.entertainment/streamFrames|streamFrames@io.openhue.kmp.HueConnection(kotlin.String;io.openhue.kmp.entertainment.FrameSource;kotlin.time.Duration){}[0]
 final suspend fun <#A: kotlin/Any?> (io.openhue.kmp/HueClient).io.openhue.kmp.entertainment/streamEntertainment(kotlin/String, kotlin/String?, kotlin/String, kotlin.coroutines/SuspendFunction1<io.openhue.kmp.entertainment/EntertainmentStream, #A>): #A // io.openhue.kmp.entertainment/streamEntertainment|streamEntertainment@io.openhue.kmp.HueClient(kotlin.String;kotlin.String?;kotlin.String;kotlin.coroutines.SuspendFunction1<io.openhue.kmp.entertainment.EntertainmentStream,0:0>){0§<kotlin.Any?>}[0]
 final suspend fun <#A: kotlin/Any?> (io.openhue.kmp/HueConnection).io.openhue.kmp.entertainment/streamEntertainment(kotlin/String, kotlin.coroutines/SuspendFunction1<io.openhue.kmp.entertainment/EntertainmentStream, #A>): #A // io.openhue.kmp.entertainment/streamEntertainment|streamEntertainment@io.openhue.kmp.HueConnection(kotlin.String;kotlin.coroutines.SuspendFunction1<io.openhue.kmp.entertainment.EntertainmentStream,0:0>){0§<kotlin.Any?>}[0]

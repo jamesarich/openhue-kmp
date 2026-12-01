@@ -33,8 +33,9 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 
 ## Project layout
 
-`openhue`, `openhue-credentials` and `openhue-testing` are the core. `openhue-entertainment` and
-`openhue-mcp` are experimental, optional modules: they depend only on `openhue`. To detach one,
+`openhue`, `openhue-credentials` and `openhue-testing` are the core. `openhue-entertainment`,
+`openhue-mcp` and `openhue-syncbox` are experimental, optional modules: the first two depend only on
+`openhue`, and `openhue-syncbox` on nothing in this repository. To detach one,
 remove it from `scripts/library-modules.sh` (build, release, publishing and `mac-check.sh`) and
 from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entertainment` and
 `openhue-mcp-server` uses `openhue-mcp`.
@@ -48,6 +49,7 @@ from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entert
 | `openhue-credentials/` | Secure credential stores (`io.openhue:openhue-kmp-credentials`): Android Keystore, Apple Keychain, owner-only file on the JVM. |
 | `openhue-entertainment/` | Entertainment API streaming (`io.openhue:openhue-kmp-entertainment`): HueStream frames, the stream session and a DTLS 1.2 PSK client in common code. Its JVM tests interoperate with a Bouncy Castle DTLS server. |
 | `openhue-mcp/` | An MCP server over `HueClient` (`io.openhue:openhue-kmp-mcp`), on the MCP Kotlin SDK. JVM, Android and macOS only: the SDK's server has no iOS targets. |
+| `openhue-syncbox/` | A client for the Hue HDMI Sync Box's local API (`io.openhue:openhue-kmp-syncbox`): registration, state, mode, input and area selection. JVM and Android only. Its endpoints come from third-party clients, not a real box, and its test data is hand-written. |
 | `openhue-mcp-server/` | The runnable MCP server (stdio, or Streamable HTTP on 127.0.0.1), shipped as an executable jar. |
 | `openhue-testing/` | `FakeHueBridge` and `verifyCredentialStoreContract` (`io.openhue:openhue-kmp-testing`), with its own `api/` baseline. |
 | `codegen/` | The generator (swagger-parser and KotlinPoet) and `naming-overrides.yaml`. |

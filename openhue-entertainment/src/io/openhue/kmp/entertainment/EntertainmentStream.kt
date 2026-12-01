@@ -23,8 +23,8 @@ public data class EntertainmentChannel(
  */
 public class EntertainmentStream internal constructor(
     /** The configuration's channels, in the order the bridge lists them. */
-    public val channels: List<EntertainmentChannel>,
-) {
+    override val channels: List<EntertainmentChannel>,
+) : FrameSink {
     private val index = channels.withIndex().associate { (i, channel) -> channel.id to i }
     private val rgb = AtomicIntArray(channels.size * 3)
 
@@ -32,13 +32,13 @@ public class EntertainmentStream internal constructor(
      * Sets [channel] (an [EntertainmentChannel.id]) to the RGB color [red], [green], [blue], each clamped to 0..1.
      * The bridge maps the color to each light's gamut.
      */
-    public fun set(channel: Int, red: Double, green: Double, blue: Double) {
+    override fun set(channel: Int, red: Double, green: Double, blue: Double) {
         val i = requireNotNull(index[channel]) { "no channel $channel in this entertainment configuration" }
         store(i, red, green, blue)
     }
 
     /** Sets every channel to the RGB color [red], [green], [blue], each clamped to 0..1. */
-    public fun setAll(red: Double, green: Double, blue: Double) {
+    override fun setAll(red: Double, green: Double, blue: Double) {
         for (i in channels.indices) store(i, red, green, blue)
     }
 

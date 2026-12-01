@@ -15,10 +15,53 @@ public final class io/openhue/kmp/entertainment/EntertainmentChannel {
 	public fun toString ()Ljava/lang/String;
 }
 
-public final class io/openhue/kmp/entertainment/EntertainmentStream {
-	public final fun getChannels ()Ljava/util/List;
-	public final fun set (IDDD)V
-	public final fun setAll (DDD)V
+public final class io/openhue/kmp/entertainment/EntertainmentStream : io/openhue/kmp/entertainment/FrameSink {
+	public fun getChannels ()Ljava/util/List;
+	public fun set (IDDD)V
+	public fun setAll (DDD)V
+}
+
+public abstract interface class io/openhue/kmp/entertainment/FrameSink {
+	public abstract fun getChannels ()Ljava/util/List;
+	public abstract fun set (IDDD)V
+	public abstract fun setAll (DDD)V
+}
+
+public abstract interface class io/openhue/kmp/entertainment/FrameSource {
+	public abstract fun render-8Mi8wO0 (Lio/openhue/kmp/entertainment/FrameSink;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class io/openhue/kmp/entertainment/FrameSourceKt {
+	public static final fun play-exY8QGI (Lio/openhue/kmp/entertainment/EntertainmentStream;Lio/openhue/kmp/entertainment/FrameSource;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun play-exY8QGI$default (Lio/openhue/kmp/entertainment/EntertainmentStream;Lio/openhue/kmp/entertainment/FrameSource;JLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+	public static final fun streamFrames-zkXUZaI (Lio/openhue/kmp/HueConnection;Ljava/lang/String;Lio/openhue/kmp/entertainment/FrameSource;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun streamFrames-zkXUZaI$default (Lio/openhue/kmp/HueConnection;Ljava/lang/String;Lio/openhue/kmp/entertainment/FrameSource;JLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+}
+
+public final class io/openhue/kmp/entertainment/FrameSources {
+	public static final field INSTANCE Lio/openhue/kmp/entertainment/FrameSources;
+	public final fun breathe-8Mi8wO0 (Lio/openhue/kmp/entertainment/Rgb;JD)Lio/openhue/kmp/entertainment/FrameSource;
+	public static synthetic fun breathe-8Mi8wO0$default (Lio/openhue/kmp/entertainment/FrameSources;Lio/openhue/kmp/entertainment/Rgb;JDILjava/lang/Object;)Lio/openhue/kmp/entertainment/FrameSource;
+	public final fun colorCycle-rnQQ1Ag (JDDD)Lio/openhue/kmp/entertainment/FrameSource;
+	public static synthetic fun colorCycle-rnQQ1Ag$default (Lio/openhue/kmp/entertainment/FrameSources;JDDDILjava/lang/Object;)Lio/openhue/kmp/entertainment/FrameSource;
+	public final fun getMIN_PERIOD-UwyO8pc ()J
+	public final fun perChannel (Ljava/util/Map;)Lio/openhue/kmp/entertainment/FrameSource;
+	public final fun solid (Lio/openhue/kmp/entertainment/Rgb;)Lio/openhue/kmp/entertainment/FrameSource;
+}
+
+public final class io/openhue/kmp/entertainment/Rgb {
+	public fun <init> (DDD)V
+	public final fun component1 ()D
+	public final fun component2 ()D
+	public final fun component3 ()D
+	public final fun copy (DDD)Lio/openhue/kmp/entertainment/Rgb;
+	public static synthetic fun copy$default (Lio/openhue/kmp/entertainment/Rgb;DDDILjava/lang/Object;)Lio/openhue/kmp/entertainment/Rgb;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBlue ()D
+	public final fun getGreen ()D
+	public final fun getRed ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
 }
 
 public final class io/openhue/kmp/entertainment/StreamEntertainmentKt {

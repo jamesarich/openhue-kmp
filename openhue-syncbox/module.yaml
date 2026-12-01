@@ -1,0 +1,43 @@
+product:
+  type: kmp/lib
+  # Apple targets need a Darwin certificate-pinning engine, which is not written yet.
+  platforms: [jvm, android]
+
+description: Experimental. Local API client for the Philips Hue HDMI Sync Box (registration, state, mode, input and entertainment area selection).
+
+apply:
+  - //library.module-template.yaml
+
+dependencies:
+  - $libs.kotlinx.coroutines.core: exported
+  - $libs.ktor.client.core
+  - $kotlin.serialization.json: exported
+  - $libs.ktor.client.okhttp
+  - $libs.okhttp
+
+test-dependencies:
+  - $libs.ktor.client.mock
+  - $libs.kotlinx.coroutines.test
+
+test-dependencies@jvm:
+  - $libs.okhttp.tls
+  - $libs.okhttp.mockwebserver3
+
+settings:
+  android:
+    namespace: io.openhue.kmp.syncbox
+  publishing:
+    artifactId: openhue-kmp-syncbox
+    pom:
+      name: openhue-kmp-syncbox
+
+plugins:
+  detekt-plugin:
+    enabled: true
+  docs-plugin:
+    enabled: true
+    repositoryUrl: https://github.com/openhue/openhue-kmp
+    sourceSets:
+      - name: common
+        platform: jvm
+        directory: src
