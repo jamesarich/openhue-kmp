@@ -35,6 +35,18 @@ Status: experimental. Nothing is published to a remote repository yet and the AP
 - **MCP server (experimental, optional module).** Lets AI assistants read and control lights through the Model Context Protocol.
 - **Targets:** `jvm`, `android`, `iosArm64`, `iosSimulatorArm64`, `macosArm64`.
 
+## Modules
+
+| Module | Artifact | Status | Targets | Purpose |
+|---|---|---|---|---|
+| `openhue` | `io.openhue:openhue-kmp` | Core | JVM, Android, iOS, macOS | Generated CLIP v2 endpoints & models, `HueClient`, `HueHome`, `HueColor`, discovery, pairing, events |
+| `openhue-credentials` | `io.openhue:openhue-kmp-credentials` | Core | JVM, Android, iOS, macOS | `AndroidKeystoreCredentialStore`, `KeychainCredentialStore`, `FileCredentialStore` |
+| `openhue-testing` | `io.openhue:openhue-kmp-testing` | Core | JVM, Android, iOS, macOS | `FakeHueBridge` Ktor engine and `verifyCredentialStoreContract` |
+| `openhue-entertainment` | `io.openhue:openhue-kmp-entertainment` | Experimental | JVM, Android, iOS, macOS | 50 FPS DTLS 1.2 PSK entertainment streaming and `FrameSource`s |
+| `openhue-syncbox` | `io.openhue:openhue-kmp-syncbox` | Experimental | JVM, Android, iOS, macOS | Hue Play HDMI Sync Box local HTTPS API client |
+| `openhue-mcp` | `io.openhue:openhue-kmp-mcp` | Experimental | JVM, Android, macOS | Embeddable MCP server over `HueClient` (iOS unsupported by MCP SDK) |
+| `openhue-mcp-server` | — (runnable JAR) | Experimental | JVM | Standalone MCP server (stdio / Streamable HTTP) |
+
 ## Installation
 
 Requirements: Kotlin 2.5, Android `minSdk` 26, and a Hue bridge reachable on your network. The
@@ -61,6 +73,9 @@ repositories:
 dependencies:
   - io.openhue:openhue-kmp:0.0.1-SNAPSHOT
   - io.openhue:openhue-kmp-credentials:0.0.1-SNAPSHOT   # optional: secure credential stores
+  # - io.openhue:openhue-kmp-entertainment:0.0.1-SNAPSHOT # optional: 50 FPS entertainment streaming
+  # - io.openhue:openhue-kmp-syncbox:0.0.1-SNAPSHOT       # optional: Hue HDMI Sync Box control
+  # - io.openhue:openhue-kmp-mcp:0.0.1-SNAPSHOT           # optional: embeddable MCP server
 
 test-dependencies:
   - io.openhue:openhue-kmp-testing:0.0.1-SNAPSHOT
@@ -81,6 +96,9 @@ kotlin {
         commonMain.dependencies {
             implementation("io.openhue:openhue-kmp:0.0.1-SNAPSHOT")
             implementation("io.openhue:openhue-kmp-credentials:0.0.1-SNAPSHOT") // optional
+            // implementation("io.openhue:openhue-kmp-entertainment:0.0.1-SNAPSHOT") // optional
+            // implementation("io.openhue:openhue-kmp-syncbox:0.0.1-SNAPSHOT") // optional
+            // implementation("io.openhue:openhue-kmp-mcp:0.0.1-SNAPSHOT") // optional
         }
         commonTest.dependencies {
             implementation("io.openhue:openhue-kmp-testing:0.0.1-SNAPSHOT")
@@ -123,7 +141,7 @@ val credentials = pair(address, deviceType = "my-app#phone")
 `initHueAndroid(context)` first. For an address typed in by hand, `resolveBridgeId(host)` reads
 the bridge id.
 
-### `HueClient` and `HueHome`
+### `HueClient`, `HueHome` and builders
 
 `HueClient` trusts only the Hue root CAs and requires the certificate CN to equal the bridge id
 (ignoring case). With no id it pins the first bridge it reaches. Every endpoint group is a property.
@@ -131,18 +149,50 @@ the bridge id.
 ```kotlin
 HueClient(address, credentials.appKey).use { client ->
     val lights = client.lights.list()
-    client.lights.update(lights.first().id, LightPut(dimming = Dimming(brightness = 40.0)))
+    client.lights.update(
+        lights.first().id,
+        lightPut {
+            on = true
+            brightness = 40.0
+            colorName("amber", gamut = lights.first().color?.gamut)
+            transitionDuration = 500.milliseconds
+        },
+    )
 
     val home = HueHome(client)
-    val kitchen = home.rooms().first { it.metadata?.name == "Kitchen" }
+    val kitchen = home.roomByName("Kitchen") ?: error("Kitchen not found")
+    home.setRoomOn(kitchen, true)
     home.lightsIn(kitchen).forEach { home.toggle(it.id) }
 }
 ```
+
+`lightPut { ... }` and `groupedLightPut { ... }` populate only the fields you assign, leaving every
+other field `null` so omitted settings on the bridge are preserved.
 
 Writes return `HueWriteResult`. When the bridge answers with both `data` and `errors`, the errors
 come back as warnings instead of throwing. An error status, or `errors` with no `data`, throws
 `HueApiException`. Resource types this spec does not know decode to `HueResource.Unknown` with
 their JSON intact.
+
+### Colors (`HueColor`)
+
+`HueColor` converts sRGB and named colors into the CIE 1931 `xy` coordinates the bridge expects,
+clamps colors to a light's gamut triangle, and converts between Kelvin and mirek:
+
+```kotlin
+val xy = HueColor.fromHex("#ff8800")                  // or HueColor.fromRgb(255, 136, 0), HueColor.named("sky")
+val clamped = light.color?.gamut?.let { HueColor.clampToGamut(xy, it) } ?: xy
+home.setColor(light, xy)                              // clamps automatically when the light reports a gamut
+home.setColorTemperature(light.id, kelvin = 2700)     // or HueColor.kelvinToMirek(2700) / mirekToKelvin(370)
+```
+
+### Platform setup
+
+- **Android:** call `initHueAndroid(context)` once (for example in `Application.onCreate()`) before
+  calling `discoverBridges()` or `connectToBridge()`. Declare `android.permission.INTERNET`, and
+  declare `android.permission.CHANGE_WIFI_MULTICAST_STATE` for mDNS bridge discovery.
+- **iOS and macOS:** add `NSLocalNetworkUsageDescription` and `NSBonjourServices` containing
+  `_hue._tcp` to `Info.plist` so local mDNS discovery can browse for bridges.
 
 ### Events
 
@@ -209,7 +259,7 @@ appear only at `HEADERS` and above, and event stream bodies are never logged.
 
 Every network, TLS, decoding and credential-store failure is a `HueException`:
 
-- `HueApiException`: the bridge answered with an error.
+- `HueApiException`: the bridge answered with an error (`isUnauthorized`, `isNotFound`, `isRateLimited`).
 - `BridgeTrustException`: TLS rejected the bridge, with the expected and presented bridge ids.
 - `HueTransportException`: the bridge could not be reached.
 - `HueProtocolException`: the bridge's answer could not be decoded.
@@ -277,9 +327,9 @@ are left to the app. Signify's Entertainment terms forbid syncing lights to DRM-
 
 ## HDMI Sync Box (experimental)
 
-`io.openhue:openhue-kmp-syncbox` controls a Hue HDMI Sync Box over its local HTTPS API. JVM and
-Android only for now: the box's self-signed certificate is pinned by fingerprint, and the Apple
-engine for that is not written.
+`io.openhue:openhue-kmp-syncbox` controls a Hue HDMI Sync Box over its local HTTPS API on JVM,
+Android, iOS and macOS (`OkHttp` on JVM/Android and `Darwin` on Apple pin the box's self-signed
+certificate by SHA-256 fingerprint).
 
 **Partially verified.** Registration, `state()`, and execution updates (`PUT /api/v1/execution`) were
 verified against an HSB2 on firmware `3.6.0` (API level `15`). `selectHueArea` and whether
@@ -297,6 +347,10 @@ SyncBoxClient(SyncBoxAddress("192.168.1.30"), registration.accessToken, registra
     box.selectHueArea(areaId)               // the entertainment configuration the box syncs to
 }
 ```
+
+You can also try it from the CLI sample: `./kotlin run -m cli -- syncbox register <host>`, then
+`syncbox state`, `syncbox on`, `syncbox off`, `syncbox sync on`, `syncbox mode <mode>`, or
+`syncbox input <input1..4>`.
 
 Store the access token and fingerprint like an app key. The first certificate seen at registration
 is trusted, so register on a network you trust. `states()` polls the box as a `Flow`, because no
@@ -359,12 +413,14 @@ requires `OPENHUE_MCP_TOKEN` (or `OPENHUE_MCP_TOKEN_FILE`) as a bearer token.
 
 ## Related Projects
 
+- [openhue.io](https://www.openhue.io/): official OpenHue documentation and guides.
 - [openhue-api](https://github.com/openhue/openhue-api): the OpenAPI specification for the Hue
   CLIP v2 API.
 - [openhue-go](https://github.com/openhue/openhue-go): the Go library generated from the same
   specification.
 - [openhue-cli](https://github.com/openhue/openhue-cli): a command-line interface for Hue,
   built on openhue-go.
+- [openhue-raycast](https://github.com/openhue/openhue-raycast): control Hue lights from Raycast.
 
 ## Contributing
 

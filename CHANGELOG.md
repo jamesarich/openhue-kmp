@@ -14,9 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `HueConnection.streamFrames` to drive a stream from pluggable colors, and the built-in sources
   `FrameSources.solid`, `perChannel`, `colorCycle` and `breathe`.
 - `openhue-kmp-syncbox`: an experimental, optional client for the Hue HDMI Sync Box's local API
-  (registration, state, mode, HDMI input and entertainment area), for JVM and Android.
+  (registration, state, mode, HDMI input and entertainment area), on JVM, Android, iOS and macOS.
   Registration, `state()` and execution updates are verified against an HSB2 on firmware `3.6.0`;
   `selectHueArea` and `withSyncPaused` area release remain unverified.
+- `openhue-kmp`: `lightPut` and `groupedLightPut` DSL builders, `HueHome` convenience helpers
+  (`turnOn`, `turnOff`, `setColor`, `setColorTemperature`, `groupedLightId`, `setRoomOn`,
+  `toggleRoom`, `setRoomBrightness`, `lightByName`, `roomByName`, `zoneByName`, `sceneByName`), and
+  `HueApiException` status helpers (`isUnauthorized`, `isNotFound`, `isRateLimited`).
 
 - Models and endpoints generated from openhue-api `1.2+0871765` for every CLIP v2 resource, with open
   enums and a `HueResource` type that decodes unknown resources to `HueResource.Unknown`.
@@ -48,4 +52,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   control of lights, scenes, smart scenes, rooms, zones, devices, sensors, automations and
   entertainment areas, generic tools for every other resource type, resources kept current from
   the event stream, stdio and token-protected Streamable HTTP on 127.0.0.1.
-- Samples: a JVM command-line client and an Android app that checks bridge TLS on a device.
+- Samples: a JVM command-line client (including `syncbox` commands) and an Android app that checks bridge TLS on a device.
