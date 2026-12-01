@@ -1,19 +1,26 @@
 product:
   type: kmp/lib
-  # Apple targets need a Darwin certificate-pinning engine, which is not written yet.
-  platforms: [jvm, android]
+  platforms: [jvm, android, iosArm64, iosSimulatorArm64, macosArm64]
 
 description: Experimental. Local API client for the Philips Hue HDMI Sync Box (registration, state, mode, input and entertainment area selection).
 
 apply:
   - //library.module-template.yaml
 
+aliases:
+  - jvmAndAndroid: [jvm, android]
+
 dependencies:
   - $libs.kotlinx.coroutines.core: exported
   - $libs.ktor.client.core
   - $kotlin.serialization.json: exported
+
+dependencies@jvmAndAndroid:
   - $libs.ktor.client.okhttp
   - $libs.okhttp
+
+dependencies@apple:
+  - $libs.ktor.client.darwin
 
 test-dependencies:
   - $libs.ktor.client.mock
@@ -41,3 +48,11 @@ plugins:
       - name: common
         platform: jvm
         directory: src
+      - name: jvmAndAndroid
+        platform: jvm
+        directory: src@jvmAndAndroid
+        dependsOn: [common]
+      - name: apple
+        platform: native
+        directory: src@apple
+        dependsOn: [common]
