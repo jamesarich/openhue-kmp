@@ -20,7 +20,21 @@ public class HueApiException internal constructor(
 ) : HueException(redact(describe(status, errors)), null) {
     internal constructor(status: Int, errors: List<HueError>) : this(status, errors, { it })
 
+    /** Whether the bridge rejected the application key (`401` or `403`). */
+    public val isUnauthorized: Boolean get() = status == HTTP_UNAUTHORIZED || status == HTTP_FORBIDDEN
+
+    /** Whether the requested resource was not found (`404`). */
+    public val isNotFound: Boolean get() = status == HTTP_NOT_FOUND
+
+    /** Whether the bridge rate-limited the request (`429`). */
+    public val isRateLimited: Boolean get() = status == HTTP_TOO_MANY_REQUESTS
+
     private companion object {
+        private const val HTTP_UNAUTHORIZED = 401
+        private const val HTTP_FORBIDDEN = 403
+        private const val HTTP_NOT_FOUND = 404
+        private const val HTTP_TOO_MANY_REQUESTS = 429
+
         fun describe(status: Int, errors: List<HueError>): String =
             if (errors.isEmpty()) "HTTP $status" else "HTTP $status: ${errors.joinToString("; ") { it.description }}"
     }
