@@ -2,7 +2,7 @@
 # Serialization libraries come from $kotlin.serialization.*, which follows the version here.
 settings:
   kotlin:
-    version: 2.5.0-RC2
+    version: 2.5.0
     freeCompilerArgs: [-Xreturn-value-checker=full]
     serialization:
       version: 1.13.0

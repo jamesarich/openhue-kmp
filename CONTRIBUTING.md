@@ -232,14 +232,13 @@ Library versions live in `libs.versions.toml`. The Kotlin and kotlinx.serializat
 in `common.module-template.yaml`. Renovate opens pull requests for both, and for the GitHub
 Actions pins.
 
-The project tracks Kotlin release candidates and stable builds from Maven Central (`2.5.0-RC2`
-currently). Testing an unreleased Kotlin `-dev-` build requires adding JetBrains' bootstrap
+The project tracks Kotlin release candidates and stable builds from Maven Central. Testing an unreleased Kotlin `-dev-` build requires adding JetBrains' bootstrap
 repository (`https://packages.jetbrains.team/maven/p/kt/bootstrap`).
 
 Update the Toolchain wrapper by hand, since it pins a checksum:
 
 ```sh
-./kotlin update --dev
+./kotlin update
 ```
 
 ## Commits and pull requests
@@ -255,9 +254,6 @@ Update the Toolchain wrapper by hand, since it pins a checksum:
 
 - `allWarningsAsErrors` set module-wide breaks `publish`, so it is set per leaf platform: shared
   metadata compiles get a `-no-endorsed-libs` warning, still passed on Toolchain `main`.
-- Kotlin `-dev-` builds are not on Maven Central; `2.5.0-RC2` is on Maven Central, and `release.yml`
-  still requires moving off `-dev-` before a Maven Central release. Move to Kotlin `2.5.0` GA
-  before the first Central release so consumers do not hit pre-release compiler checks.
 - JVM and Android tests run on the Toolchain's Kotlin 2.4 stdlib, so library code avoids
   2.5-only stdlib APIs.
 - Tests cannot read files on the iOS simulator, so `codegen-plugin` embeds
