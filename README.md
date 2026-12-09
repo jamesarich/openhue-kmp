@@ -4,7 +4,7 @@ A Kotlin Multiplatform client for the Philips Hue bridge CLIP v2 API, generated 
 [OpenHue API](https://github.com/openhue/openhue-api) specification.
 
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.5.20--dev-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.5.0-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
 [![Platforms](https://img.shields.io/badge/platforms-JVM%20%7C%20Android%20%7C%20iOS%20%7C%20macOS-lightgrey.svg)](#features)
 
 Status: experimental. Nothing is published to a remote repository yet and the API will change.
@@ -37,9 +37,7 @@ Status: experimental. Nothing is published to a remote repository yet and the AP
 
 ## Installation
 
-Requirements: Kotlin 2.5, Android `minSdk` 26, and a Hue bridge reachable on your network. The
-library is built with a Kotlin 2.5.20 dev compiler, so its binaries are marked pre-release and need
-a pre-release Kotlin 2.5 compiler (or `-Xskip-prerelease-check`) to consume.
+Requirements: Kotlin 2.5, Android `minSdk` 26, and a Hue bridge reachable on your network.
 
 The library is not on Maven Central yet. Publish it to your local Maven repository from a clone of
 this repository:
@@ -47,16 +45,11 @@ this repository:
 ```sh
 ./kotlin publish mavenLocal $(scripts/library-modules.sh)
 ```
-
-The library depends on the Kotlin 2.5.20 dev `kotlin-stdlib`, so consumers also need JetBrains'
-Kotlin bootstrap repository.
-
 With the [Kotlin Toolchain](https://kotlin-toolchain.org), in `module.yaml`:
 
 ```yaml
 repositories:
   - url: mavenLocal
-  - url: https://packages.jetbrains.team/maven/p/kt/bootstrap
 
 dependencies:
   - io.openhue:openhue-kmp:0.0.1-SNAPSHOT
@@ -73,7 +66,6 @@ repositories {
     mavenLocal()
     mavenCentral()
     google()
-    maven("https://packages.jetbrains.team/maven/p/kt/bootstrap")
 }
 
 kotlin {
