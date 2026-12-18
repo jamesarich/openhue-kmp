@@ -17,6 +17,10 @@ tasks:
       inputs: ${tasks.analyze.action.inputs}
       baselineFile: ${tasks.analyze.action.baselineFile}
 
+  format:
+    action: !io.openhue.detekt.detektFormat
+      inputs: ${tasks.analyze.action.inputs}
+
 checks:
   - name: detekt
     performedBy: analyze
@@ -24,3 +28,5 @@ checks:
 commands:
   - name: updateDetektBaseline
     performedBy: updateBaseline
+  - name: detektFormat
+    performedBy: format

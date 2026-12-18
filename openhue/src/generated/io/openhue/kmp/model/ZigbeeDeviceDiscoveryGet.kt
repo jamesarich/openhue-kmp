@@ -29,4 +29,6 @@ public data class ZigbeeDeviceDiscoveryGet(
      */
     @SerialName("status")
     public val status: ZigbeeDeviceDiscoveryStatus? = null,
+    @SerialName("action")
+    public val action: ZigbeeDeviceDiscoveryAction? = null,
 ) : HueResource

@@ -45,8 +45,11 @@ public data class BehaviorInstanceGet(
      */
     @SerialName("configuration")
     public val configuration: JsonObject? = null,
+    /**
+     * Resources this instance depends on.
+     */
     @SerialName("dependees")
-    public val dependees: List<JsonObject>? = null,
+    public val dependees: List<BehaviorInstanceDependees>? = null,
     @SerialName("status")
     public val status: BehaviorInstanceStatus? = null,
     /**

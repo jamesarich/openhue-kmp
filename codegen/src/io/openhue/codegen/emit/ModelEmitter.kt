@@ -24,6 +24,7 @@ import io.openhue.codegen.TypeRef
 internal val SERIALIZABLE = ClassName("kotlinx.serialization", "Serializable")
 internal val SERIAL_NAME = ClassName("kotlinx.serialization", "SerialName")
 internal val JSON_OBJECT = ClassName("kotlinx.serialization.json", "JsonObject")
+internal val JSON_ELEMENT = ClassName("kotlinx.serialization.json", "JsonElement")
 internal val JVM_INLINE = ClassName("kotlin.jvm", "JvmInline")
 
 internal const val GENERATED_HEADER =
@@ -78,5 +79,6 @@ class ModelEmitter(val modelPackage: String) {
         is TypeRef.Enum -> ClassName(modelPackage, type.name)
         is TypeRef.ListOf -> LIST.parameterizedBy(typeName(type.item))
         TypeRef.FreeForm -> JSON_OBJECT
+        TypeRef.AnyValue -> JSON_ELEMENT
     }
 }

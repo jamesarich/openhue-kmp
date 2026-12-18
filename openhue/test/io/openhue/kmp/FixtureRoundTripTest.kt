@@ -80,7 +80,8 @@ class FixtureRoundTripTest {
         }
     }
 
-    private val dir = "fixtures/1978688000"
+    // Bridge firmware versions with a recorded fixture set under `fixtures/<firmware>/`.
+    private val firmwares = listOf("1978688000", "1978827000")
 
     // One fixture file per resource type, named `<type>.json`; `room` and `zone` share `RoomGet`.
     private val fixtures: List<Fixture<*>> = listOf(
@@ -136,18 +137,18 @@ class FixtureRoundTripTest {
             Defect(parts[0], parts[1])
         }
 
-    private fun data(type: String): JsonArray =
-        HueJson.parseToJsonElement(TestData.text("$dir/$type.json")).jsonObject.getValue("data").jsonArray
+    private fun data(firmware: String, type: String): JsonArray =
+        HueJson.parseToJsonElement(TestData.text("fixtures/$firmware/$type.json")).jsonObject.getValue("data").jsonArray
 
-    // Catches: a generated Get model dropping or changing a field the real bridge (firmware 1978688000) sends, such
+    // Catches: a generated Get model dropping or changing a field a real bridge (any recorded firmware) sends, such
     // as a wrong JSON name, a field typed so its value cannot survive, or a nested object missing properties.
     @Test
     fun everyFixtureRoundTripsThroughItsGetModel() {
         val failures = Failures()
         val used = mutableSetOf<Defect>()
-        for (fixture in fixtures) {
-            val where = "${fixture.type}.json (${fixture.schema})"
-            data(fixture.type).forEach { recorded ->
+        for (firmware in firmwares) for (fixture in fixtures) {
+            val where = "$firmware/${fixture.type}.json (${fixture.schema})"
+            data(firmware, fixture.type).forEach { recorded ->
                 val encoded = try {
                     fixture.roundTrip(recorded)
                 } catch (e: SerializationException) {
@@ -169,50 +170,56 @@ class FixtureRoundTripTest {
     // mixed `/clip/v2/resource` list; also a recorded type with no fixture file and no Get model going unchecked.
     @Test
     fun resourceListRoundTripsThroughHueResource() {
-        val recorded = data("resource")
-        val serializer = ListSerializer(HueResource.serializer())
-        val decoded = HueJson.decodeFromJsonElement(serializer, recorded)
-        val encoded = HueJson.encodeToJsonElement(serializer, decoded).jsonArray
-
-        assertEquals(recorded.size, encoded.size)
         val failures = Failures()
-        recorded.forEachIndexed { i, element ->
-            val type = element.jsonObject.getValue("type").jsonPrimitive.content
-            if (type == UNKNOWN_TYPE) {
-                if (element != encoded[i]) failures.add("resource.json ($type) changed")
-                return@forEachIndexed
-            }
-            val fixture = fixtures.firstOrNull { it.type == type }
-            if (fixture == null) {
-                failures.add("resource.json: type '$type' has no fixture file")
-                return@forEachIndexed
-            }
-            val schema = fixture.schema
-            if (decoded[i] != fixture.decode(element)) failures.add("resource.json ($type) did not decode to $schema")
-            diff(element, encoded[i], "$").forEach { (path, what) ->
-                if (defects.none { it.schema == schema && path.isUnder(it.path) }) {
-                    failures.add("resource.json ($schema) ${path.normalized()}: $what")
+        for (firmware in firmwares) {
+            val recorded = data(firmware, "resource")
+            val serializer = ListSerializer(HueResource.serializer())
+            val decoded = HueJson.decodeFromJsonElement(serializer, recorded)
+            val encoded = HueJson.encodeToJsonElement(serializer, decoded).jsonArray
+
+            assertEquals(recorded.size, encoded.size)
+            val where = "$firmware/resource.json"
+            recorded.forEachIndexed { i, element ->
+                val type = element.jsonObject.getValue("type").jsonPrimitive.content
+                if (type == UNKNOWN_TYPE) {
+                    if (element != encoded[i]) failures.add("$where ($type) changed")
+                    return@forEachIndexed
+                }
+                val fixture = fixtures.firstOrNull { it.type == type }
+                if (fixture == null) {
+                    failures.add("$where: type '$type' has no fixture file")
+                    return@forEachIndexed
+                }
+                val schema = fixture.schema
+                if (decoded[i] != fixture.decode(element)) failures.add("$where ($type) did not decode to $schema")
+                diff(element, encoded[i], "$").forEach { (path, what) ->
+                    if (defects.none { it.schema == schema && path.isUnder(it.path) }) {
+                        failures.add("$where ($schema) ${path.normalized()}: $what")
+                    }
                 }
             }
         }
         failures.assertNone()
     }
 
-    // Catches: the `clip` resource the real bridge lists (no path in spec 1.2) failing the list, decoding to a known
+    // Catches: the `clip` resource the real bridge lists (no path in spec 1.3) failing the list, decoding to a known
     // model, or losing any of its JSON.
     @Test
     fun recordedClipResourceDecodesAsUnknownWithIdenticalJson() {
-        val recorded =
-            data("resource").map { it.jsonObject }.filter { it.getValue("type").jsonPrimitive.content == UNKNOWN_TYPE }
-        assertEquals(1, recorded.size)
+        for (firmware in firmwares) {
+            val all = data(firmware, "resource")
+            val recorded =
+                all.map { it.jsonObject }.filter { it.getValue("type").jsonPrimitive.content == UNKNOWN_TYPE }
+            assertEquals(1, recorded.size, firmware)
 
-        val decoded = HueJson.decodeFromJsonElement(ListSerializer(HueResource.serializer()), data("resource"))
-            .filter { it.type == UNKNOWN_TYPE }
+            val decoded = HueJson.decodeFromJsonElement(ListSerializer(HueResource.serializer()), all)
+                .filter { it.type == UNKNOWN_TYPE }
 
-        val unknown = assertIs<HueResource.Unknown>(decoded.single())
-        assertEquals(recorded.single().getValue("id").jsonPrimitive.content, unknown.id)
-        assertEquals(recorded.single(), unknown.json)
-        assertEquals<JsonElement>(recorded.single(), HueJson.encodeToJsonElement(HueResource.serializer(), unknown))
+            val unknown = assertIs<HueResource.Unknown>(decoded.single())
+            assertEquals(recorded.single().getValue("id").jsonPrimitive.content, unknown.id)
+            assertEquals(recorded.single(), unknown.json)
+            assertEquals<JsonElement>(recorded.single(), HueJson.encodeToJsonElement(HueResource.serializer(), unknown))
+        }
     }
 
     private fun String.isUnder(prefix: String): Boolean =

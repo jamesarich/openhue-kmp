@@ -1,0 +1,373 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-0000000000a0",
+            "id_v1": "/lights/31",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000009f",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:01",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000064",
+            "id_v1": "/lights/27",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000063",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:02",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000001f",
+            "id_v1": "/lights/22",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000001e",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:03",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000008f",
+            "id_v1": "/lights/40",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000008e",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:04",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000025",
+            "id_v1": "/lights/8",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000024",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:05",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000003d",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000003b",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:06",
+            "channel": {
+                "status": "set",
+                "value": "channel_15"
+            },
+            "extended_pan_id": "0000000000000001",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000052",
+            "id_v1": "/lights/18",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000051",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:07",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000046",
+            "id_v1": "/lights/24",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000045",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:08",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000014",
+            "id_v1": "/lights/9",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000013",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:09",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a6",
+            "id_v1": "/lights/42",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000a5",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:0a",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000095",
+            "id_v1": "/lights/45",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000094",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:0b",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b1",
+            "id_v1": "/lights/39",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b0",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:0c",
+            "network_migration": {},
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "id_v1": "/lights/23",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000001",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:0d",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000000e",
+            "id_v1": "/lights/10",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000000d",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:0e",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000005e",
+            "id_v1": "/lights/5",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000005d",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:0f",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b7",
+            "id_v1": "/lights/11",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b6",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:10",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000007f",
+            "id_v1": "/lights/19",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000007e",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:11",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000031",
+            "id_v1": "/lights/21",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000030",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:12",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000004c",
+            "id_v1": "/lights/13",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000004b",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:13",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000006d",
+            "id_v1": "/lights/6",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000006c",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:14",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000058",
+            "id_v1": "/lights/38",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000057",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:15",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000073",
+            "id_v1": "/lights/30",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000072",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:16",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000002b",
+            "id_v1": "/lights/12",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000002a",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:17",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000008",
+            "id_v1": "/lights/43",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000007",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:18",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000009a",
+            "id_v1": "/lights/41",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000099",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:19",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000ab",
+            "id_v1": "/lights/26",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000aa",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:1a",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000037",
+            "id_v1": "/lights/35",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000036",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:1b",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000079",
+            "id_v1": "/lights/37",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000078",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:1c",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000085",
+            "id_v1": "/lights/15",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000084",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:1d",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000068",
+            "id_v1": "/lights/36",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000067",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:1e",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000042",
+            "id_v1": "/lights/34",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000041",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:1f",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000089",
+            "id_v1": "/lights/44",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000088",
+                "rtype": "device"
+            },
+            "status": "connected",
+            "mac_address": "02:00:00:00:00:20",
+            "type": "zigbee_connectivity"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000001a",
+            "id_v1": "/sensors/2",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000019",
+                "rtype": "device"
+            },
+            "status": "connectivity_issue",
+            "mac_address": "02:00:00:00:00:21",
+            "type": "zigbee_connectivity"
+        }
+    ]
+}

@@ -1,0 +1,649 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-0000000000b3",
+            "id_v1": "/lights/39",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b0",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-0000000000b2",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 10,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 83
+                    },
+                    {
+                        "start": 83,
+                        "length": 84
+                    },
+                    {
+                        "start": 167,
+                        "length": 83
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000081",
+            "id_v1": "/lights/19",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000007e",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000080",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000021",
+            "id_v1": "/lights/22",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000001e",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000020",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000006f",
+            "id_v1": "/lights/6",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000006c",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000006e",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000060",
+            "id_v1": "/lights/5",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000005d",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000005f",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000003e",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000003b",
+                "rtype": "device"
+            },
+            "renderer": false,
+            "proxy": true,
+            "equalizer": false,
+            "max_streams": 1,
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000016",
+            "id_v1": "/lights/9",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000013",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000015",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000009c",
+            "id_v1": "/lights/41",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000099",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000009b",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000091",
+            "id_v1": "/lights/40",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000008e",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000090",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000ad",
+            "id_v1": "/lights/26",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000aa",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-0000000000ac",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000007b",
+            "id_v1": "/lights/37",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000078",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000007a",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000000a",
+            "id_v1": "/lights/43",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000007",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000009",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000004",
+            "id_v1": "/lights/23",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000001",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000003",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000048",
+            "id_v1": "/lights/24",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000045",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000047",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000002d",
+            "id_v1": "/lights/12",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000002a",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000002c",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000010",
+            "id_v1": "/lights/10",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000000d",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000000f",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000033",
+            "id_v1": "/lights/21",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000030",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000032",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000054",
+            "id_v1": "/lights/18",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000051",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000053",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000075",
+            "id_v1": "/lights/30",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000072",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000074",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000027",
+            "id_v1": "/lights/8",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000024",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000026",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000008b",
+            "id_v1": "/lights/44",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000088",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000008a",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b9",
+            "id_v1": "/lights/11",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b6",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-0000000000b8",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a2",
+            "id_v1": "/lights/31",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000009f",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-0000000000a1",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000004e",
+            "id_v1": "/lights/13",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000004b",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-00000000004d",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000005a",
+            "id_v1": "/lights/38",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000057",
+                "rtype": "device"
+            },
+            "renderer": true,
+            "renderer_reference": {
+                "rid": "00000000-0000-4000-8000-000000000059",
+                "rtype": "light"
+            },
+            "proxy": true,
+            "equalizer": true,
+            "segments": {
+                "configurable": false,
+                "max_segments": 1,
+                "segments": [
+                    {
+                        "start": 0,
+                        "length": 1
+                    }
+                ]
+            },
+            "type": "entertainment"
+        }
+    ]
+}

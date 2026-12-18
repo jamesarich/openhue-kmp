@@ -93,6 +93,15 @@ class IrBuilderTest {
         assertEquals(TypeRef.FreeForm, device.property("extra").type)
     }
 
+    // Catches: an empty schema (openhue-api 1.3 `characteristics: {items: {}}`) failing generation as an untyped
+    // primitive, or narrowed to JsonObject so a non-object element fails to decode.
+    @Test
+    fun emptySchemaIsAnyValue() {
+        val candidate = build("any-value").model("MotionAreaCandidateGet")
+        assertEquals(TypeRef.ListOf(TypeRef.AnyValue), candidate.property("characteristics").type)
+        assertEquals(TypeRef.AnyValue, candidate.property("raw").type)
+    }
+
     // Catches: a property whose spec type the bridge contradicts (firmware 1978688000 sends `dependees` items as
     // `{target, level, type}`, not ResourceIdentifier) still typed from the spec, so decoding the whole resource fails.
     @Test

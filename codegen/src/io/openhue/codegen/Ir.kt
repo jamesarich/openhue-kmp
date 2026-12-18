@@ -33,6 +33,7 @@ sealed interface TypeRef {
     data class Enum(val name: String) : TypeRef
     data class ListOf(val item: TypeRef) : TypeRef
     data object FreeForm : TypeRef
+    data object AnyValue : TypeRef
 }
 
 data class EnumDef(val name: String, val values: List<String>, val doc: String?)

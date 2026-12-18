@@ -36,4 +36,9 @@ public data class MatterGet(
      */
     @SerialName("max_fabrics")
     public val maxFabrics: Int? = null,
+    /**
+     * Indicates the software version of the matter daemon
+     */
+    @SerialName("software_version_string")
+    public val softwareVersionString: String? = null,
 ) : HueResource

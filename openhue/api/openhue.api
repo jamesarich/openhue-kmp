@@ -984,6 +984,39 @@ public final class io/openhue/kmp/model/Alert$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/BehaviorInstanceDependees {
+	public static final field Companion Lio/openhue/kmp/model/BehaviorInstanceDependees$Companion;
+	public fun <init> ()V
+	public fun <init> (Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/openhue/kmp/model/ResourceIdentifier;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;)Lio/openhue/kmp/model/BehaviorInstanceDependees;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/BehaviorInstanceDependees;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/BehaviorInstanceDependees;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getLevel ()Ljava/lang/String;
+	public final fun getTarget ()Lio/openhue/kmp/model/ResourceIdentifier;
+	public final fun getType ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/BehaviorInstanceDependees$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/BehaviorInstanceDependees$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/BehaviorInstanceDependees;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/BehaviorInstanceDependees;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/BehaviorInstanceDependees$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/BehaviorInstanceGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/BehaviorInstanceGet$Companion;
 	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorInstanceMetadata;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
@@ -1132,9 +1165,11 @@ public final class io/openhue/kmp/model/BehaviorInstanceStatus$Companion {
 
 public final class io/openhue/kmp/model/BehaviorScriptGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/BehaviorScriptGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;Ljava/util/List;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;Ljava/util/List;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
+	public final fun component10 ()Ljava/util/List;
+	public final fun component11 ()Ljava/lang/Integer;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Ljava/lang/String;
@@ -1143,15 +1178,17 @@ public final class io/openhue/kmp/model/BehaviorScriptGet : io/openhue/kmp/model
 	public final fun component7 ()Lkotlinx/serialization/json/JsonObject;
 	public final fun component8 ()Ljava/lang/String;
 	public final fun component9 ()Lio/openhue/kmp/model/BehaviorScriptMetadata;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;)Lio/openhue/kmp/model/BehaviorScriptGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/BehaviorScriptGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;ILjava/lang/Object;)Lio/openhue/kmp/model/BehaviorScriptGet;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;Ljava/util/List;Ljava/lang/Integer;)Lio/openhue/kmp/model/BehaviorScriptGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/BehaviorScriptGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Lkotlinx/serialization/json/JsonObject;Ljava/lang/String;Lio/openhue/kmp/model/BehaviorScriptMetadata;Ljava/util/List;Ljava/lang/Integer;ILjava/lang/Object;)Lio/openhue/kmp/model/BehaviorScriptGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getConfigurationSchema ()Lkotlinx/serialization/json/JsonObject;
 	public final fun getDescription ()Ljava/lang/String;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
+	public final fun getMaxNumberInstances ()Ljava/lang/Integer;
 	public final fun getMetadata ()Lio/openhue/kmp/model/BehaviorScriptMetadata;
 	public final fun getStateSchema ()Lkotlinx/serialization/json/JsonObject;
+	public final fun getSupportedFeatures ()Ljava/util/List;
 	public final fun getTriggerSchema ()Lkotlinx/serialization/json/JsonObject;
 	public fun getType ()Ljava/lang/String;
 	public final fun getVersion ()Ljava/lang/String;
@@ -3330,17 +3367,17 @@ public final class io/openhue/kmp/model/EntertainmentConfigurationAction$Compani
 public final class io/openhue/kmp/model/EntertainmentConfigurationChannels {
 	public static final field Companion Lio/openhue/kmp/model/EntertainmentConfigurationChannels$Companion;
 	public fun <init> ()V
-	public fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;Ljava/util/List;)V
-	public synthetic fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/Integer;
-	public final fun component2 ()Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;
+	public final fun component2 ()Lio/openhue/kmp/model/EntertainmentPosition;
 	public final fun component3 ()Ljava/util/List;
-	public final fun copy (Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;Ljava/util/List;)Lio/openhue/kmp/model/EntertainmentConfigurationChannels;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentConfigurationChannels;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationChannels;
+	public final fun copy (Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/util/List;)Lio/openhue/kmp/model/EntertainmentConfigurationChannels;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentConfigurationChannels;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationChannels;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getChannelId ()Ljava/lang/Integer;
 	public final fun getMembers ()Ljava/util/List;
-	public final fun getPosition ()Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;
+	public final fun getPosition ()Lio/openhue/kmp/model/EntertainmentPosition;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -3391,39 +3428,6 @@ public final class io/openhue/kmp/model/EntertainmentConfigurationChannelsMember
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
-public final class io/openhue/kmp/model/EntertainmentConfigurationChannelsPosition {
-	public static final field Companion Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition$Companion;
-	public fun <init> ()V
-	public fun <init> (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)V
-	public synthetic fun <init> (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Ljava/lang/Double;
-	public final fun component2 ()Ljava/lang/Double;
-	public final fun component3 ()Ljava/lang/Double;
-	public final fun copy (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getX ()Ljava/lang/Double;
-	public final fun getY ()Ljava/lang/Double;
-	public final fun getZ ()Ljava/lang/Double;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/EntertainmentConfigurationChannelsPosition$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/EntertainmentConfigurationChannelsPosition;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/EntertainmentConfigurationChannelsPosition$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
 public final class io/openhue/kmp/model/EntertainmentConfigurationConfigurationType {
 	public static final field Companion Lio/openhue/kmp/model/EntertainmentConfigurationConfigurationType$Companion;
 	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/EntertainmentConfigurationConfigurationType;
@@ -3461,20 +3465,21 @@ public final class io/openhue/kmp/model/EntertainmentConfigurationConfigurationT
 
 public final class io/openhue/kmp/model/EntertainmentConfigurationGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/EntertainmentConfigurationGet$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
-	public final fun component10 ()Ljava/util/List;
+	public final fun component10 ()Lio/openhue/kmp/model/EntertainmentConfigurationLocations;
+	public final fun component11 ()Ljava/util/List;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;
-	public final fun component5-cgV7qsQ ()Ljava/lang/String;
-	public final fun component6-TU7JIPA ()Ljava/lang/String;
-	public final fun component7 ()Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;
-	public final fun component8 ()Ljava/util/List;
-	public final fun component9 ()Lio/openhue/kmp/model/EntertainmentConfigurationLocations;
-	public final fun copy-BwQA4nw (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;)Lio/openhue/kmp/model/EntertainmentConfigurationGet;
-	public static synthetic fun copy-BwQA4nw$default (Lio/openhue/kmp/model/EntertainmentConfigurationGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationGet;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6-cgV7qsQ ()Ljava/lang/String;
+	public final fun component7-TU7JIPA ()Ljava/lang/String;
+	public final fun component8 ()Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;
+	public final fun component9 ()Ljava/util/List;
+	public final fun copy-zKB1qxY (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;)Lio/openhue/kmp/model/EntertainmentConfigurationGet;
+	public static synthetic fun copy-zKB1qxY$default (Lio/openhue/kmp/model/EntertainmentConfigurationGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;Ljava/util/List;Lio/openhue/kmp/model/EntertainmentConfigurationLocations;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getChannels ()Ljava/util/List;
 	public final fun getConfigurationType-cgV7qsQ ()Ljava/lang/String;
@@ -3483,6 +3488,7 @@ public final class io/openhue/kmp/model/EntertainmentConfigurationGet : io/openh
 	public final fun getLightServices ()Ljava/util/List;
 	public final fun getLocations ()Lio/openhue/kmp/model/EntertainmentConfigurationLocations;
 	public final fun getMetadata ()Lio/openhue/kmp/model/EntertainmentConfigurationMetadata;
+	public final fun getName ()Ljava/lang/String;
 	public final fun getStatus-TU7JIPA ()Ljava/lang/String;
 	public final fun getStreamProxy ()Lio/openhue/kmp/model/EntertainmentConfigurationStreamProxy;
 	public fun getType ()Ljava/lang/String;
@@ -3537,13 +3543,17 @@ public final class io/openhue/kmp/model/EntertainmentConfigurationLocations$Comp
 public final class io/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations {
 	public static final field Companion Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations$Companion;
 	public fun <init> ()V
-	public fun <init> (Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;)V
-	public synthetic fun <init> (Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/lang/Double;Ljava/util/List;)V
+	public synthetic fun <init> (Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/lang/Double;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Lio/openhue/kmp/model/ResourceIdentifier;
-	public final fun component2 ()Ljava/util/List;
-	public final fun copy (Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations;
+	public final fun component2 ()Lio/openhue/kmp/model/EntertainmentPosition;
+	public final fun component3 ()Ljava/lang/Double;
+	public final fun component4 ()Ljava/util/List;
+	public final fun copy (Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/lang/Double;Ljava/util/List;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations;Lio/openhue/kmp/model/ResourceIdentifier;Lio/openhue/kmp/model/EntertainmentPosition;Ljava/lang/Double;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEqualizationFactor ()Ljava/lang/Double;
+	public final fun getPosition ()Lio/openhue/kmp/model/EntertainmentPosition;
 	public final fun getPositions ()Ljava/util/List;
 	public final fun getService ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public fun hashCode ()I
@@ -3562,39 +3572,6 @@ public final synthetic class io/openhue/kmp/model/EntertainmentConfigurationLoca
 }
 
 public final class io/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocations$Companion {
-	public final fun serializer ()Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions {
-	public static final field Companion Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions$Companion;
-	public fun <init> ()V
-	public fun <init> (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)V
-	public synthetic fun <init> (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Ljava/lang/Double;
-	public final fun component2 ()Ljava/lang/Double;
-	public final fun component3 ()Ljava/lang/Double;
-	public final fun copy (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions;
-	public fun equals (Ljava/lang/Object;)Z
-	public final fun getX ()Ljava/lang/Double;
-	public final fun getY ()Ljava/lang/Double;
-	public final fun getZ ()Ljava/lang/Double;
-	public fun hashCode ()I
-	public fun toString ()Ljava/lang/String;
-}
-
-public final synthetic class io/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
-	public static final field INSTANCE Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions$$serializer;
-	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
-	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions;
-	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
-	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
-	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions;)V
-	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
-	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
-}
-
-public final class io/openhue/kmp/model/EntertainmentConfigurationLocationsServiceLocationsPositions$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -3759,25 +3736,29 @@ public final class io/openhue/kmp/model/EntertainmentConfigurationStreamProxyMod
 
 public final class io/openhue/kmp/model/EntertainmentGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/EntertainmentGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
+	public final fun component10 ()Lio/openhue/kmp/model/EntertainmentSegments;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component5 ()Ljava/lang/Boolean;
-	public final fun component6 ()Ljava/lang/Boolean;
-	public final fun component7 ()Ljava/lang/Integer;
-	public final fun component8 ()Lio/openhue/kmp/model/EntertainmentSegments;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;)Lio/openhue/kmp/model/EntertainmentGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentGet;
+	public final fun component6 ()Lio/openhue/kmp/model/ResourceIdentifier;
+	public final fun component7 ()Ljava/lang/Boolean;
+	public final fun component8 ()Ljava/lang/Boolean;
+	public final fun component9 ()Ljava/lang/Integer;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;)Lio/openhue/kmp/model/EntertainmentGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Integer;Lio/openhue/kmp/model/EntertainmentSegments;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentGet;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEqualizer ()Ljava/lang/Boolean;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
 	public final fun getMaxStreams ()Ljava/lang/Integer;
 	public final fun getOwner ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun getProxy ()Ljava/lang/Boolean;
 	public final fun getRenderer ()Ljava/lang/Boolean;
+	public final fun getRendererReference ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun getSegments ()Lio/openhue/kmp/model/EntertainmentSegments;
 	public fun getType ()Ljava/lang/String;
 	public fun hashCode ()I
@@ -3796,6 +3777,39 @@ public final synthetic class io/openhue/kmp/model/EntertainmentGet$$serializer :
 }
 
 public final class io/openhue/kmp/model/EntertainmentGet$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/EntertainmentPosition {
+	public static final field Companion Lio/openhue/kmp/model/EntertainmentPosition$Companion;
+	public fun <init> ()V
+	public fun <init> (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)V
+	public synthetic fun <init> (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/Double;
+	public final fun component2 ()Ljava/lang/Double;
+	public final fun component3 ()Ljava/lang/Double;
+	public final fun copy (Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;)Lio/openhue/kmp/model/EntertainmentPosition;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/EntertainmentPosition;Ljava/lang/Double;Ljava/lang/Double;Ljava/lang/Double;ILjava/lang/Object;)Lio/openhue/kmp/model/EntertainmentPosition;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getX ()Ljava/lang/Double;
+	public final fun getY ()Ljava/lang/Double;
+	public final fun getZ ()Ljava/lang/Double;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/EntertainmentPosition$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/EntertainmentPosition$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/EntertainmentPosition;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/EntertainmentPosition;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/EntertainmentPosition$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -4125,17 +4139,19 @@ public final class io/openhue/kmp/model/GeofenceClientPut$Companion {
 
 public final class io/openhue/kmp/model/GeolocationGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/GeolocationGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/GeolocationSunToday;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/GeolocationSunToday;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Ljava/lang/Boolean;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;)Lio/openhue/kmp/model/GeolocationGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/GeolocationGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;ILjava/lang/Object;)Lio/openhue/kmp/model/GeolocationGet;
+	public final fun component5 ()Lio/openhue/kmp/model/GeolocationSunToday;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/GeolocationSunToday;)Lio/openhue/kmp/model/GeolocationGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/GeolocationGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Lio/openhue/kmp/model/GeolocationSunToday;ILjava/lang/Object;)Lio/openhue/kmp/model/GeolocationGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
+	public final fun getSunToday ()Lio/openhue/kmp/model/GeolocationSunToday;
 	public fun getType ()Ljava/lang/String;
 	public fun hashCode ()I
 	public final fun isConfigured ()Ljava/lang/Boolean;
@@ -4183,6 +4199,70 @@ public final synthetic class io/openhue/kmp/model/GeolocationPut$$serializer : k
 }
 
 public final class io/openhue/kmp/model/GeolocationPut$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/GeolocationSunToday {
+	public static final field Companion Lio/openhue/kmp/model/GeolocationSunToday$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2-C1SFX5c ()Ljava/lang/String;
+	public final fun copy-0papTfU (Ljava/lang/String;Ljava/lang/String;)Lio/openhue/kmp/model/GeolocationSunToday;
+	public static synthetic fun copy-0papTfU$default (Lio/openhue/kmp/model/GeolocationSunToday;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/GeolocationSunToday;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDayType-C1SFX5c ()Ljava/lang/String;
+	public final fun getSunsetTime ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/GeolocationSunToday$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/GeolocationSunToday$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/GeolocationSunToday;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/GeolocationSunToday;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/GeolocationSunToday$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/GeolocationSunTodayDayType {
+	public static final field Companion Lio/openhue/kmp/model/GeolocationSunTodayDayType$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/GeolocationSunTodayDayType;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/GeolocationSunTodayDayType$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/GeolocationSunTodayDayType$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-kOckjdU (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize-Bx53URs (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/GeolocationSunTodayDayType$Companion {
+	public final fun getNormalDay-UkNDbss ()Ljava/lang/String;
+	public final fun getPolarDay-UkNDbss ()Ljava/lang/String;
+	public final fun getPolarNight-UkNDbss ()Ljava/lang/String;
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -4690,22 +4770,24 @@ public final class io/openhue/kmp/model/HomekitActionPut$Companion {
 
 public final class io/openhue/kmp/model/HomekitGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/HomekitGet$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component5-8gCkrpc ()Ljava/lang/String;
-	public final fun component6-XAVuODA ()Ljava/lang/String;
-	public final fun copy-tGJLpgY (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;)Lio/openhue/kmp/model/HomekitGet;
-	public static synthetic fun copy-tGJLpgY$default (Lio/openhue/kmp/model/HomekitGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/HomekitGet;
+	public final fun component6 ()Ljava/util/List;
+	public final fun component7-XAVuODA ()Ljava/lang/String;
+	public final fun copy-MNpntc0 (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lio/openhue/kmp/model/HomekitGet;
+	public static synthetic fun copy-MNpntc0$default (Lio/openhue/kmp/model/HomekitGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/HomekitGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getAction-XAVuODA ()Ljava/lang/String;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
 	public final fun getOwner ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun getStatus-8gCkrpc ()Ljava/lang/String;
+	public final fun getStatusValues ()Ljava/util/List;
 	public fun getType ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -4787,6 +4869,39 @@ public final class io/openhue/kmp/model/HomekitStatus$Companion {
 	public final fun getPaired-t0ljsNA ()Ljava/lang/String;
 	public final fun getPairing-t0ljsNA ()Ljava/lang/String;
 	public final fun getUnpaired-t0ljsNA ()Ljava/lang/String;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/HomekitStatusValues {
+	public static final field Companion Lio/openhue/kmp/model/HomekitStatusValues$Companion;
+	public static final synthetic fun box-impl (Ljava/lang/String;)Lio/openhue/kmp/model/HomekitStatusValues;
+	public static fun constructor-impl (Ljava/lang/String;)Ljava/lang/String;
+	public fun equals (Ljava/lang/Object;)Z
+	public static fun equals-impl (Ljava/lang/String;Ljava/lang/Object;)Z
+	public static final fun equals-impl0 (Ljava/lang/String;Ljava/lang/String;)Z
+	public final fun getValue ()Ljava/lang/String;
+	public fun hashCode ()I
+	public static fun hashCode-impl (Ljava/lang/String;)I
+	public fun toString ()Ljava/lang/String;
+	public static fun toString-impl (Ljava/lang/String;)Ljava/lang/String;
+	public final synthetic fun unbox-impl ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/HomekitStatusValues$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/HomekitStatusValues$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize-kBgaHCE (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/String;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize--z9DzhI (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/String;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/HomekitStatusValues$Companion {
+	public final fun getPaired-7Imwiy0 ()Ljava/lang/String;
+	public final fun getPairing-7Imwiy0 ()Ljava/lang/String;
+	public final fun getUnpaired-7Imwiy0 ()Ljava/lang/String;
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -6495,22 +6610,24 @@ public final class io/openhue/kmp/model/MatterFabricStatus$Companion {
 
 public final class io/openhue/kmp/model/MatterGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/MatterGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component5 ()Ljava/lang/Boolean;
 	public final fun component6 ()Ljava/lang/Integer;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;)Lio/openhue/kmp/model/MatterGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/MatterGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;ILjava/lang/Object;)Lio/openhue/kmp/model/MatterGet;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/String;)Lio/openhue/kmp/model/MatterGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/MatterGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/MatterGet;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getHasQrCode ()Ljava/lang/Boolean;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
 	public final fun getMaxFabrics ()Ljava/lang/Integer;
 	public final fun getOwner ()Lio/openhue/kmp/model/ResourceIdentifier;
+	public final fun getSoftwareVersionString ()Ljava/lang/String;
 	public fun getType ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -6564,16 +6681,20 @@ public final class io/openhue/kmp/model/MatterPut$Companion {
 
 public final class io/openhue/kmp/model/MotionAreaCandidateGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/MotionAreaCandidateGet$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component5 ()Ljava/util/List;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;)Lio/openhue/kmp/model/MotionAreaCandidateGet;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/MotionAreaCandidateGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/MotionAreaCandidateGet;
+	public final fun component6 ()Ljava/util/List;
+	public final fun component7 ()Ljava/util/List;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Ljava/util/List;Ljava/util/List;)Lio/openhue/kmp/model/MotionAreaCandidateGet;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/MotionAreaCandidateGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/MotionAreaCandidateGet;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCapabilities ()Ljava/util/List;
+	public final fun getCharacteristics ()Ljava/util/List;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
 	public final fun getMotionSensors ()Ljava/util/List;
@@ -10465,13 +10586,13 @@ public final class io/openhue/kmp/model/ZigbeeConnectivityStatus$Companion {
 public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryAction {
 	public static final field Companion Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction$Companion;
 	public fun <init> ()V
-	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1-Hv6Jv8o ()Ljava/lang/String;
-	public final fun copy-KqcZOyA (Ljava/lang/String;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
-	public static synthetic fun copy-KqcZOyA$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
+	public fun <init> (Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;Ljava/util/List;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getActionType-Hv6Jv8o ()Ljava/lang/String;
+	public final fun getActionTypeValues ()Ljava/util/List;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -10522,18 +10643,49 @@ public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryActionActionType$Co
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut {
+	public static final field Companion Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut$Companion;
+	public fun <init> ()V
+	public synthetic fun <init> (Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-Hv6Jv8o ()Ljava/lang/String;
+	public final fun copy-KqcZOyA (Ljava/lang/String;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;
+	public static synthetic fun copy-KqcZOyA$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getActionType-Hv6Jv8o ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class io/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;)V
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryGet : io/openhue/kmp/model/HueResource {
 	public static final field Companion Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet$Companion;
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Lio/openhue/kmp/model/ResourceIdentifier;
 	public final fun component5-ce98LnI ()Ljava/lang/String;
-	public final fun copy-sSkW8Sc (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet;
-	public static synthetic fun copy-sSkW8Sc$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet;
+	public final fun component6 ()Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
+	public final fun copy-a-2Y0fE (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet;
+	public static synthetic fun copy-a-2Y0fE$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/openhue/kmp/model/ResourceIdentifier;Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryGet;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAction ()Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
 	public fun getId ()Ljava/lang/String;
 	public final fun getIdV1 ()Ljava/lang/String;
 	public final fun getOwner ()Lio/openhue/kmp/model/ResourceIdentifier;
@@ -10561,14 +10713,14 @@ public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryGet$Companion {
 public final class io/openhue/kmp/model/ZigbeeDeviceDiscoveryPut {
 	public static final field Companion Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut$Companion;
 	public fun <init> ()V
-	public fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;)V
-	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
-	public final fun component2 ()Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
-	public final fun copy (Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut;
-	public static synthetic fun copy$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut;Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut;
+	public final fun component2 ()Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;
+	public final fun copy (Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut;
+	public static synthetic fun copy$default (Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut;Ljava/lang/String;Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;ILjava/lang/Object;)Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryPut;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getAction ()Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryAction;
+	public final fun getAction ()Lio/openhue/kmp/model/ZigbeeDeviceDiscoveryActionPut;
 	public final fun getType ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
