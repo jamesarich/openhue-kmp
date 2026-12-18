@@ -1,0 +1,561 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, macosArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.openhue:openhue-kmp-syncbox>
+final class io.openhue.kmp.syncbox/SyncBoxAddress { // io.openhue.kmp.syncbox/SyncBoxAddress|null[0]
+    constructor <init>(kotlin/String, kotlin/Int = ...) // io.openhue.kmp.syncbox/SyncBoxAddress.<init>|<init>(kotlin.String;kotlin.Int){}[0]
+
+    final val host // io.openhue.kmp.syncbox/SyncBoxAddress.host|{}host[0]
+        final fun <get-host>(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxAddress.host.<get-host>|<get-host>(){}[0]
+    final val port // io.openhue.kmp.syncbox/SyncBoxAddress.port|{}port[0]
+        final fun <get-port>(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxAddress.port.<get-port>|<get-port>(){}[0]
+
+    final fun component1(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxAddress.component1|component1(){}[0]
+    final fun component2(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxAddress.component2|component2(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/Int = ...): io.openhue.kmp.syncbox/SyncBoxAddress // io.openhue.kmp.syncbox/SyncBoxAddress.copy|copy(kotlin.String;kotlin.Int){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxAddress.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxAddress.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxAddress.toString|toString(){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxApiException : io.openhue.kmp.syncbox/SyncBoxException { // io.openhue.kmp.syncbox/SyncBoxApiException|null[0]
+    constructor <init>(kotlin/Int, kotlin/Int?, kotlin/String?) // io.openhue.kmp.syncbox/SyncBoxApiException.<init>|<init>(kotlin.Int;kotlin.Int?;kotlin.String?){}[0]
+
+    final val apiMessage // io.openhue.kmp.syncbox/SyncBoxApiException.apiMessage|{}apiMessage[0]
+        final fun <get-apiMessage>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxApiException.apiMessage.<get-apiMessage>|<get-apiMessage>(){}[0]
+    final val code // io.openhue.kmp.syncbox/SyncBoxApiException.code|{}code[0]
+        final fun <get-code>(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxApiException.code.<get-code>|<get-code>(){}[0]
+    final val status // io.openhue.kmp.syncbox/SyncBoxApiException.status|{}status[0]
+        final fun <get-status>(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxApiException.status.<get-status>|<get-status>(){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxClient : kotlin/AutoCloseable { // io.openhue.kmp.syncbox/SyncBoxClient|null[0]
+    constructor <init>(io.openhue.kmp.syncbox/SyncBoxAddress, kotlin/String, kotlin/String? = ..., kotlin/Function1<io.openhue.kmp.syncbox/SyncBoxClientConfig, kotlin/Unit> = ...) // io.openhue.kmp.syncbox/SyncBoxClient.<init>|<init>(io.openhue.kmp.syncbox.SyncBoxAddress;kotlin.String;kotlin.String?;kotlin.Function1<io.openhue.kmp.syncbox.SyncBoxClientConfig,kotlin.Unit>){}[0]
+
+    final val pinnedFingerprint // io.openhue.kmp.syncbox/SyncBoxClient.pinnedFingerprint|{}pinnedFingerprint[0]
+        final fun <get-pinnedFingerprint>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxClient.pinnedFingerprint.<get-pinnedFingerprint>|<get-pinnedFingerprint>(){}[0]
+
+    final fun close() // io.openhue.kmp.syncbox/SyncBoxClient.close|close(){}[0]
+    final fun states(kotlin.time/Duration = ...): kotlinx.coroutines.flow/Flow<io.openhue.kmp.syncbox/SyncBoxState> // io.openhue.kmp.syncbox/SyncBoxClient.states|states(kotlin.time.Duration){}[0]
+    final suspend fun <#A1: kotlin/Any?> withSyncPaused(kotlin.coroutines/SuspendFunction0<#A1>): #A1 // io.openhue.kmp.syncbox/SyncBoxClient.withSyncPaused|withSyncPaused(kotlin.coroutines.SuspendFunction0<0:0>){0§<kotlin.Any?>}[0]
+    final suspend fun selectHueArea(kotlin/String) // io.openhue.kmp.syncbox/SyncBoxClient.selectHueArea|selectHueArea(kotlin.String){}[0]
+    final suspend fun setHdmiSource(io.openhue.kmp.syncbox/HdmiSource) // io.openhue.kmp.syncbox/SyncBoxClient.setHdmiSource|setHdmiSource(io.openhue.kmp.syncbox.HdmiSource){}[0]
+    final suspend fun setMode(io.openhue.kmp.syncbox/SyncMode) // io.openhue.kmp.syncbox/SyncBoxClient.setMode|setMode(io.openhue.kmp.syncbox.SyncMode){}[0]
+    final suspend fun setSyncActive(kotlin/Boolean) // io.openhue.kmp.syncbox/SyncBoxClient.setSyncActive|setSyncActive(kotlin.Boolean){}[0]
+    final suspend fun state(): io.openhue.kmp.syncbox/SyncBoxState // io.openhue.kmp.syncbox/SyncBoxClient.state|state(){}[0]
+    final suspend fun updateExecution(io.openhue.kmp.syncbox/SyncBoxExecutionUpdate) // io.openhue.kmp.syncbox/SyncBoxClient.updateExecution|updateExecution(io.openhue.kmp.syncbox.SyncBoxExecutionUpdate){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxClientConfig { // io.openhue.kmp.syncbox/SyncBoxClientConfig|null[0]
+    final var connectTimeout // io.openhue.kmp.syncbox/SyncBoxClientConfig.connectTimeout|{}connectTimeout[0]
+        final fun <get-connectTimeout>(): kotlin.time/Duration // io.openhue.kmp.syncbox/SyncBoxClientConfig.connectTimeout.<get-connectTimeout>|<get-connectTimeout>(){}[0]
+        final fun <set-connectTimeout>(kotlin.time/Duration) // io.openhue.kmp.syncbox/SyncBoxClientConfig.connectTimeout.<set-connectTimeout>|<set-connectTimeout>(kotlin.time.Duration){}[0]
+    final var engine // io.openhue.kmp.syncbox/SyncBoxClientConfig.engine|{}engine[0]
+        final fun <get-engine>(): io.ktor.client.engine/HttpClientEngine? // io.openhue.kmp.syncbox/SyncBoxClientConfig.engine.<get-engine>|<get-engine>(){}[0]
+        final fun <set-engine>(io.ktor.client.engine/HttpClientEngine?) // io.openhue.kmp.syncbox/SyncBoxClientConfig.engine.<set-engine>|<set-engine>(io.ktor.client.engine.HttpClientEngine?){}[0]
+    final var requestTimeout // io.openhue.kmp.syncbox/SyncBoxClientConfig.requestTimeout|{}requestTimeout[0]
+        final fun <get-requestTimeout>(): kotlin.time/Duration // io.openhue.kmp.syncbox/SyncBoxClientConfig.requestTimeout.<get-requestTimeout>|<get-requestTimeout>(){}[0]
+        final fun <set-requestTimeout>(kotlin.time/Duration) // io.openhue.kmp.syncbox/SyncBoxClientConfig.requestTimeout.<set-requestTimeout>|<set-requestTimeout>(kotlin.time.Duration){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxDevice { // io.openhue.kmp.syncbox/SyncBoxDevice|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Int? = ..., kotlin/String? = ..., kotlin/String? = ...) // io.openhue.kmp.syncbox/SyncBoxDevice.<init>|<init>(kotlin.String?;kotlin.String?;kotlin.String?;kotlin.Int?;kotlin.String?;kotlin.String?){}[0]
+
+    final val apiLevel // io.openhue.kmp.syncbox/SyncBoxDevice.apiLevel|{}apiLevel[0]
+        final fun <get-apiLevel>(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxDevice.apiLevel.<get-apiLevel>|<get-apiLevel>(){}[0]
+    final val deviceType // io.openhue.kmp.syncbox/SyncBoxDevice.deviceType|{}deviceType[0]
+        final fun <get-deviceType>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.deviceType.<get-deviceType>|<get-deviceType>(){}[0]
+    final val firmwareVersion // io.openhue.kmp.syncbox/SyncBoxDevice.firmwareVersion|{}firmwareVersion[0]
+        final fun <get-firmwareVersion>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.firmwareVersion.<get-firmwareVersion>|<get-firmwareVersion>(){}[0]
+    final val ipAddress // io.openhue.kmp.syncbox/SyncBoxDevice.ipAddress|{}ipAddress[0]
+        final fun <get-ipAddress>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.ipAddress.<get-ipAddress>|<get-ipAddress>(){}[0]
+    final val name // io.openhue.kmp.syncbox/SyncBoxDevice.name|{}name[0]
+        final fun <get-name>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.name.<get-name>|<get-name>(){}[0]
+    final val uniqueId // io.openhue.kmp.syncbox/SyncBoxDevice.uniqueId|{}uniqueId[0]
+        final fun <get-uniqueId>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.uniqueId.<get-uniqueId>|<get-uniqueId>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.component1|component1(){}[0]
+    final fun component2(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.component3|component3(){}[0]
+    final fun component4(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxDevice.component4|component4(){}[0]
+    final fun component5(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.component5|component5(){}[0]
+    final fun component6(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxDevice.component6|component6(){}[0]
+    final fun copy(kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Int? = ..., kotlin/String? = ..., kotlin/String? = ...): io.openhue.kmp.syncbox/SyncBoxDevice // io.openhue.kmp.syncbox/SyncBoxDevice.copy|copy(kotlin.String?;kotlin.String?;kotlin.String?;kotlin.Int?;kotlin.String?;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxDevice.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxDevice.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxDevice.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxDevice> { // io.openhue.kmp.syncbox/SyncBoxDevice.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxDevice.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxDevice.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxDevice.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxDevice // io.openhue.kmp.syncbox/SyncBoxDevice.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxDevice) // io.openhue.kmp.syncbox/SyncBoxDevice.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxDevice){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxDevice.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxDevice> // io.openhue.kmp.syncbox/SyncBoxDevice.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxExecution { // io.openhue.kmp.syncbox/SyncBoxExecution|null[0]
+    constructor <init>(kotlin/Boolean? = ..., kotlin/Boolean? = ..., io.openhue.kmp.syncbox/SyncMode? = ..., io.openhue.kmp.syncbox/SyncMode? = ..., io.openhue.kmp.syncbox/HdmiSource? = ..., kotlin/String? = ..., kotlin/Int? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ...) // io.openhue.kmp.syncbox/SyncBoxExecution.<init>|<init>(kotlin.Boolean?;kotlin.Boolean?;io.openhue.kmp.syncbox.SyncMode?;io.openhue.kmp.syncbox.SyncMode?;io.openhue.kmp.syncbox.HdmiSource?;kotlin.String?;kotlin.Int?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?){}[0]
+
+    final val brightness // io.openhue.kmp.syncbox/SyncBoxExecution.brightness|{}brightness[0]
+        final fun <get-brightness>(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxExecution.brightness.<get-brightness>|<get-brightness>(){}[0]
+    final val game // io.openhue.kmp.syncbox/SyncBoxExecution.game|{}game[0]
+        final fun <get-game>(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecution.game.<get-game>|<get-game>(){}[0]
+    final val hdmiActive // io.openhue.kmp.syncbox/SyncBoxExecution.hdmiActive|{}hdmiActive[0]
+        final fun <get-hdmiActive>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxExecution.hdmiActive.<get-hdmiActive>|<get-hdmiActive>(){}[0]
+    final val hdmiSource // io.openhue.kmp.syncbox/SyncBoxExecution.hdmiSource|{}hdmiSource[0]
+        final fun <get-hdmiSource>(): io.openhue.kmp.syncbox/HdmiSource? // io.openhue.kmp.syncbox/SyncBoxExecution.hdmiSource.<get-hdmiSource>|<get-hdmiSource>(){}[0]
+    final val hueTarget // io.openhue.kmp.syncbox/SyncBoxExecution.hueTarget|{}hueTarget[0]
+        final fun <get-hueTarget>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxExecution.hueTarget.<get-hueTarget>|<get-hueTarget>(){}[0]
+    final val lastSyncMode // io.openhue.kmp.syncbox/SyncBoxExecution.lastSyncMode|{}lastSyncMode[0]
+        final fun <get-lastSyncMode>(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxExecution.lastSyncMode.<get-lastSyncMode>|<get-lastSyncMode>(){}[0]
+    final val mode // io.openhue.kmp.syncbox/SyncBoxExecution.mode|{}mode[0]
+        final fun <get-mode>(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxExecution.mode.<get-mode>|<get-mode>(){}[0]
+    final val music // io.openhue.kmp.syncbox/SyncBoxExecution.music|{}music[0]
+        final fun <get-music>(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecution.music.<get-music>|<get-music>(){}[0]
+    final val syncActive // io.openhue.kmp.syncbox/SyncBoxExecution.syncActive|{}syncActive[0]
+        final fun <get-syncActive>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxExecution.syncActive.<get-syncActive>|<get-syncActive>(){}[0]
+    final val video // io.openhue.kmp.syncbox/SyncBoxExecution.video|{}video[0]
+        final fun <get-video>(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecution.video.<get-video>|<get-video>(){}[0]
+
+    final fun component1(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxExecution.component1|component1(){}[0]
+    final fun component10(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecution.component10|component10(){}[0]
+    final fun component2(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxExecution.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxExecution.component3|component3(){}[0]
+    final fun component4(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxExecution.component4|component4(){}[0]
+    final fun component5(): io.openhue.kmp.syncbox/HdmiSource? // io.openhue.kmp.syncbox/SyncBoxExecution.component5|component5(){}[0]
+    final fun component6(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxExecution.component6|component6(){}[0]
+    final fun component7(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxExecution.component7|component7(){}[0]
+    final fun component8(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecution.component8|component8(){}[0]
+    final fun component9(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecution.component9|component9(){}[0]
+    final fun copy(kotlin/Boolean? = ..., kotlin/Boolean? = ..., io.openhue.kmp.syncbox/SyncMode? = ..., io.openhue.kmp.syncbox/SyncMode? = ..., io.openhue.kmp.syncbox/HdmiSource? = ..., kotlin/String? = ..., kotlin/Int? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ...): io.openhue.kmp.syncbox/SyncBoxExecution // io.openhue.kmp.syncbox/SyncBoxExecution.copy|copy(kotlin.Boolean?;kotlin.Boolean?;io.openhue.kmp.syncbox.SyncMode?;io.openhue.kmp.syncbox.SyncMode?;io.openhue.kmp.syncbox.HdmiSource?;kotlin.String?;kotlin.Int?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxExecution.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxExecution.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxExecution.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxExecution> { // io.openhue.kmp.syncbox/SyncBoxExecution.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxExecution.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxExecution.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxExecution.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxExecution // io.openhue.kmp.syncbox/SyncBoxExecution.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxExecution) // io.openhue.kmp.syncbox/SyncBoxExecution.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxExecution){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxExecution.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxExecution> // io.openhue.kmp.syncbox/SyncBoxExecution.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxExecutionUpdate { // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate|null[0]
+    constructor <init>(kotlin/Boolean? = ..., io.openhue.kmp.syncbox/SyncMode? = ..., io.openhue.kmp.syncbox/HdmiSource? = ..., kotlin/Int? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ...) // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.<init>|<init>(kotlin.Boolean?;io.openhue.kmp.syncbox.SyncMode?;io.openhue.kmp.syncbox.HdmiSource?;kotlin.Int?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?){}[0]
+
+    final val brightness // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.brightness|{}brightness[0]
+        final fun <get-brightness>(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.brightness.<get-brightness>|<get-brightness>(){}[0]
+    final val game // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.game|{}game[0]
+        final fun <get-game>(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.game.<get-game>|<get-game>(){}[0]
+    final val hdmiSource // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.hdmiSource|{}hdmiSource[0]
+        final fun <get-hdmiSource>(): io.openhue.kmp.syncbox/HdmiSource? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.hdmiSource.<get-hdmiSource>|<get-hdmiSource>(){}[0]
+    final val mode // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.mode|{}mode[0]
+        final fun <get-mode>(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.mode.<get-mode>|<get-mode>(){}[0]
+    final val music // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.music|{}music[0]
+        final fun <get-music>(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.music.<get-music>|<get-music>(){}[0]
+    final val syncActive // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.syncActive|{}syncActive[0]
+        final fun <get-syncActive>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.syncActive.<get-syncActive>|<get-syncActive>(){}[0]
+    final val video // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.video|{}video[0]
+        final fun <get-video>(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.video.<get-video>|<get-video>(){}[0]
+
+    final fun component1(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.syncbox/HdmiSource? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component3|component3(){}[0]
+    final fun component4(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component4|component4(){}[0]
+    final fun component5(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component5|component5(){}[0]
+    final fun component6(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component6|component6(){}[0]
+    final fun component7(): io.openhue.kmp.syncbox/SyncModeSettings? // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.component7|component7(){}[0]
+    final fun copy(kotlin/Boolean? = ..., io.openhue.kmp.syncbox/SyncMode? = ..., io.openhue.kmp.syncbox/HdmiSource? = ..., kotlin/Int? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ..., io.openhue.kmp.syncbox/SyncModeSettings? = ...): io.openhue.kmp.syncbox/SyncBoxExecutionUpdate // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.copy|copy(kotlin.Boolean?;io.openhue.kmp.syncbox.SyncMode?;io.openhue.kmp.syncbox.HdmiSource?;kotlin.Int?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?;io.openhue.kmp.syncbox.SyncModeSettings?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxExecutionUpdate> { // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxExecutionUpdate // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxExecutionUpdate) // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxExecutionUpdate){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxExecutionUpdate> // io.openhue.kmp.syncbox/SyncBoxExecutionUpdate.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxHdmi { // io.openhue.kmp.syncbox/SyncBoxHdmi|null[0]
+    constructor <init>(io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/Boolean? = ...) // io.openhue.kmp.syncbox/SyncBoxHdmi.<init>|<init>(io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;kotlin.String?;kotlin.Boolean?;kotlin.Boolean?){}[0]
+
+    final val audioSyncSupported // io.openhue.kmp.syncbox/SyncBoxHdmi.audioSyncSupported|{}audioSyncSupported[0]
+        final fun <get-audioSyncSupported>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxHdmi.audioSyncSupported.<get-audioSyncSupported>|<get-audioSyncSupported>(){}[0]
+    final val contentSpecs // io.openhue.kmp.syncbox/SyncBoxHdmi.contentSpecs|{}contentSpecs[0]
+        final fun <get-contentSpecs>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmi.contentSpecs.<get-contentSpecs>|<get-contentSpecs>(){}[0]
+    final val input1 // io.openhue.kmp.syncbox/SyncBoxHdmi.input1|{}input1[0]
+        final fun <get-input1>(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.input1.<get-input1>|<get-input1>(){}[0]
+    final val input2 // io.openhue.kmp.syncbox/SyncBoxHdmi.input2|{}input2[0]
+        final fun <get-input2>(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.input2.<get-input2>|<get-input2>(){}[0]
+    final val input3 // io.openhue.kmp.syncbox/SyncBoxHdmi.input3|{}input3[0]
+        final fun <get-input3>(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.input3.<get-input3>|<get-input3>(){}[0]
+    final val input4 // io.openhue.kmp.syncbox/SyncBoxHdmi.input4|{}input4[0]
+        final fun <get-input4>(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.input4.<get-input4>|<get-input4>(){}[0]
+    final val output // io.openhue.kmp.syncbox/SyncBoxHdmi.output|{}output[0]
+        final fun <get-output>(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.output.<get-output>|<get-output>(){}[0]
+    final val videoSyncSupported // io.openhue.kmp.syncbox/SyncBoxHdmi.videoSyncSupported|{}videoSyncSupported[0]
+        final fun <get-videoSyncSupported>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxHdmi.videoSyncSupported.<get-videoSyncSupported>|<get-videoSyncSupported>(){}[0]
+
+    final fun component1(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.component3|component3(){}[0]
+    final fun component4(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.component4|component4(){}[0]
+    final fun component5(): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.component5|component5(){}[0]
+    final fun component6(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmi.component6|component6(){}[0]
+    final fun component7(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxHdmi.component7|component7(){}[0]
+    final fun component8(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxHdmi.component8|component8(){}[0]
+    final fun copy(io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., io.openhue.kmp.syncbox/SyncBoxHdmiPort? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/Boolean? = ...): io.openhue.kmp.syncbox/SyncBoxHdmi // io.openhue.kmp.syncbox/SyncBoxHdmi.copy|copy(io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;io.openhue.kmp.syncbox.SyncBoxHdmiPort?;kotlin.String?;kotlin.Boolean?;kotlin.Boolean?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxHdmi.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxHdmi.hashCode|hashCode(){}[0]
+    final fun port(io.openhue.kmp.syncbox/HdmiSource): io.openhue.kmp.syncbox/SyncBoxHdmiPort? // io.openhue.kmp.syncbox/SyncBoxHdmi.port|port(io.openhue.kmp.syncbox.HdmiSource){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxHdmi.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxHdmi> { // io.openhue.kmp.syncbox/SyncBoxHdmi.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxHdmi.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxHdmi.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxHdmi.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxHdmi // io.openhue.kmp.syncbox/SyncBoxHdmi.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxHdmi) // io.openhue.kmp.syncbox/SyncBoxHdmi.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxHdmi){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxHdmi.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxHdmi> // io.openhue.kmp.syncbox/SyncBoxHdmi.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxHdmiPort { // io.openhue.kmp.syncbox/SyncBoxHdmiPort|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., io.openhue.kmp.syncbox/SyncMode? = ...) // io.openhue.kmp.syncbox/SyncBoxHdmiPort.<init>|<init>(kotlin.String?;kotlin.String?;kotlin.String?;io.openhue.kmp.syncbox.SyncMode?){}[0]
+
+    final val lastSyncMode // io.openhue.kmp.syncbox/SyncBoxHdmiPort.lastSyncMode|{}lastSyncMode[0]
+        final fun <get-lastSyncMode>(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.lastSyncMode.<get-lastSyncMode>|<get-lastSyncMode>(){}[0]
+    final val name // io.openhue.kmp.syncbox/SyncBoxHdmiPort.name|{}name[0]
+        final fun <get-name>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.name.<get-name>|<get-name>(){}[0]
+    final val status // io.openhue.kmp.syncbox/SyncBoxHdmiPort.status|{}status[0]
+        final fun <get-status>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.status.<get-status>|<get-status>(){}[0]
+    final val type // io.openhue.kmp.syncbox/SyncBoxHdmiPort.type|{}type[0]
+        final fun <get-type>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.type.<get-type>|<get-type>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.component1|component1(){}[0]
+    final fun component2(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.component3|component3(){}[0]
+    final fun component4(): io.openhue.kmp.syncbox/SyncMode? // io.openhue.kmp.syncbox/SyncBoxHdmiPort.component4|component4(){}[0]
+    final fun copy(kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., io.openhue.kmp.syncbox/SyncMode? = ...): io.openhue.kmp.syncbox/SyncBoxHdmiPort // io.openhue.kmp.syncbox/SyncBoxHdmiPort.copy|copy(kotlin.String?;kotlin.String?;kotlin.String?;io.openhue.kmp.syncbox.SyncMode?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxHdmiPort.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxHdmiPort.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxHdmiPort.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxHdmiPort> { // io.openhue.kmp.syncbox/SyncBoxHdmiPort.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxHdmiPort.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxHdmiPort.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxHdmiPort.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxHdmiPort // io.openhue.kmp.syncbox/SyncBoxHdmiPort.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxHdmiPort) // io.openhue.kmp.syncbox/SyncBoxHdmiPort.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxHdmiPort){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxHdmiPort.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxHdmiPort> // io.openhue.kmp.syncbox/SyncBoxHdmiPort.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxHue { // io.openhue.kmp.syncbox/SyncBoxHue|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin.collections/Map<kotlin/String, io.openhue.kmp.syncbox/SyncBoxHueGroup>? = ..., kotlin/String? = ...) // io.openhue.kmp.syncbox/SyncBoxHue.<init>|<init>(kotlin.String?;kotlin.String?;kotlin.String?;kotlin.String?;kotlin.collections.Map<kotlin.String,io.openhue.kmp.syncbox.SyncBoxHueGroup>?;kotlin.String?){}[0]
+
+    final val bridgeIpAddress // io.openhue.kmp.syncbox/SyncBoxHue.bridgeIpAddress|{}bridgeIpAddress[0]
+        final fun <get-bridgeIpAddress>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.bridgeIpAddress.<get-bridgeIpAddress>|<get-bridgeIpAddress>(){}[0]
+    final val bridgeUniqueId // io.openhue.kmp.syncbox/SyncBoxHue.bridgeUniqueId|{}bridgeUniqueId[0]
+        final fun <get-bridgeUniqueId>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.bridgeUniqueId.<get-bridgeUniqueId>|<get-bridgeUniqueId>(){}[0]
+    final val connectionState // io.openhue.kmp.syncbox/SyncBoxHue.connectionState|{}connectionState[0]
+        final fun <get-connectionState>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.connectionState.<get-connectionState>|<get-connectionState>(){}[0]
+    final val groupId // io.openhue.kmp.syncbox/SyncBoxHue.groupId|{}groupId[0]
+        final fun <get-groupId>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.groupId.<get-groupId>|<get-groupId>(){}[0]
+    final val groupName // io.openhue.kmp.syncbox/SyncBoxHue.groupName|{}groupName[0]
+        final fun <get-groupName>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.groupName.<get-groupName>|<get-groupName>(){}[0]
+    final val groups // io.openhue.kmp.syncbox/SyncBoxHue.groups|{}groups[0]
+        final fun <get-groups>(): kotlin.collections/Map<kotlin/String, io.openhue.kmp.syncbox/SyncBoxHueGroup>? // io.openhue.kmp.syncbox/SyncBoxHue.groups.<get-groups>|<get-groups>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.component1|component1(){}[0]
+    final fun component2(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.component3|component3(){}[0]
+    final fun component4(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.component4|component4(){}[0]
+    final fun component5(): kotlin.collections/Map<kotlin/String, io.openhue.kmp.syncbox/SyncBoxHueGroup>? // io.openhue.kmp.syncbox/SyncBoxHue.component5|component5(){}[0]
+    final fun component6(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHue.component6|component6(){}[0]
+    final fun copy(kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin.collections/Map<kotlin/String, io.openhue.kmp.syncbox/SyncBoxHueGroup>? = ..., kotlin/String? = ...): io.openhue.kmp.syncbox/SyncBoxHue // io.openhue.kmp.syncbox/SyncBoxHue.copy|copy(kotlin.String?;kotlin.String?;kotlin.String?;kotlin.String?;kotlin.collections.Map<kotlin.String,io.openhue.kmp.syncbox.SyncBoxHueGroup>?;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxHue.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxHue.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxHue.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxHue> { // io.openhue.kmp.syncbox/SyncBoxHue.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxHue.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxHue.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxHue.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxHue // io.openhue.kmp.syncbox/SyncBoxHue.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxHue) // io.openhue.kmp.syncbox/SyncBoxHue.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxHue){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxHue.Companion|null[0]
+        final val $childSerializers // io.openhue.kmp.syncbox/SyncBoxHue.Companion.$childSerializers|{}$childSerializers[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxHue> // io.openhue.kmp.syncbox/SyncBoxHue.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxHueGroup { // io.openhue.kmp.syncbox/SyncBoxHueGroup|null[0]
+    constructor <init>(kotlin/String? = ..., kotlin/Int? = ..., kotlin/Boolean? = ...) // io.openhue.kmp.syncbox/SyncBoxHueGroup.<init>|<init>(kotlin.String?;kotlin.Int?;kotlin.Boolean?){}[0]
+
+    final val active // io.openhue.kmp.syncbox/SyncBoxHueGroup.active|{}active[0]
+        final fun <get-active>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxHueGroup.active.<get-active>|<get-active>(){}[0]
+    final val name // io.openhue.kmp.syncbox/SyncBoxHueGroup.name|{}name[0]
+        final fun <get-name>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHueGroup.name.<get-name>|<get-name>(){}[0]
+    final val numLights // io.openhue.kmp.syncbox/SyncBoxHueGroup.numLights|{}numLights[0]
+        final fun <get-numLights>(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxHueGroup.numLights.<get-numLights>|<get-numLights>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxHueGroup.component1|component1(){}[0]
+    final fun component2(): kotlin/Int? // io.openhue.kmp.syncbox/SyncBoxHueGroup.component2|component2(){}[0]
+    final fun component3(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncBoxHueGroup.component3|component3(){}[0]
+    final fun copy(kotlin/String? = ..., kotlin/Int? = ..., kotlin/Boolean? = ...): io.openhue.kmp.syncbox/SyncBoxHueGroup // io.openhue.kmp.syncbox/SyncBoxHueGroup.copy|copy(kotlin.String?;kotlin.Int?;kotlin.Boolean?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxHueGroup.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxHueGroup.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxHueGroup.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxHueGroup> { // io.openhue.kmp.syncbox/SyncBoxHueGroup.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxHueGroup.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxHueGroup.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxHueGroup.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxHueGroup // io.openhue.kmp.syncbox/SyncBoxHueGroup.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxHueGroup) // io.openhue.kmp.syncbox/SyncBoxHueGroup.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxHueGroup){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxHueGroup.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxHueGroup> // io.openhue.kmp.syncbox/SyncBoxHueGroup.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxProtocolException : io.openhue.kmp.syncbox/SyncBoxException { // io.openhue.kmp.syncbox/SyncBoxProtocolException|null[0]
+    constructor <init>(kotlin/Throwable) // io.openhue.kmp.syncbox/SyncBoxProtocolException.<init>|<init>(kotlin.Throwable){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxRegistration { // io.openhue.kmp.syncbox/SyncBoxRegistration|null[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String?) // io.openhue.kmp.syncbox/SyncBoxRegistration.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?){}[0]
+
+    final val accessToken // io.openhue.kmp.syncbox/SyncBoxRegistration.accessToken|{}accessToken[0]
+        final fun <get-accessToken>(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxRegistration.accessToken.<get-accessToken>|<get-accessToken>(){}[0]
+    final val certificateFingerprint // io.openhue.kmp.syncbox/SyncBoxRegistration.certificateFingerprint|{}certificateFingerprint[0]
+        final fun <get-certificateFingerprint>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxRegistration.certificateFingerprint.<get-certificateFingerprint>|<get-certificateFingerprint>(){}[0]
+    final val registrationId // io.openhue.kmp.syncbox/SyncBoxRegistration.registrationId|{}registrationId[0]
+        final fun <get-registrationId>(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxRegistration.registrationId.<get-registrationId>|<get-registrationId>(){}[0]
+
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxRegistration.toString|toString(){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxState { // io.openhue.kmp.syncbox/SyncBoxState|null[0]
+    constructor <init>(io.openhue.kmp.syncbox/SyncBoxDevice? = ..., io.openhue.kmp.syncbox/SyncBoxHue? = ..., io.openhue.kmp.syncbox/SyncBoxExecution? = ..., io.openhue.kmp.syncbox/SyncBoxHdmi? = ...) // io.openhue.kmp.syncbox/SyncBoxState.<init>|<init>(io.openhue.kmp.syncbox.SyncBoxDevice?;io.openhue.kmp.syncbox.SyncBoxHue?;io.openhue.kmp.syncbox.SyncBoxExecution?;io.openhue.kmp.syncbox.SyncBoxHdmi?){}[0]
+
+    final val device // io.openhue.kmp.syncbox/SyncBoxState.device|{}device[0]
+        final fun <get-device>(): io.openhue.kmp.syncbox/SyncBoxDevice? // io.openhue.kmp.syncbox/SyncBoxState.device.<get-device>|<get-device>(){}[0]
+    final val execution // io.openhue.kmp.syncbox/SyncBoxState.execution|{}execution[0]
+        final fun <get-execution>(): io.openhue.kmp.syncbox/SyncBoxExecution? // io.openhue.kmp.syncbox/SyncBoxState.execution.<get-execution>|<get-execution>(){}[0]
+    final val hdmi // io.openhue.kmp.syncbox/SyncBoxState.hdmi|{}hdmi[0]
+        final fun <get-hdmi>(): io.openhue.kmp.syncbox/SyncBoxHdmi? // io.openhue.kmp.syncbox/SyncBoxState.hdmi.<get-hdmi>|<get-hdmi>(){}[0]
+    final val hue // io.openhue.kmp.syncbox/SyncBoxState.hue|{}hue[0]
+        final fun <get-hue>(): io.openhue.kmp.syncbox/SyncBoxHue? // io.openhue.kmp.syncbox/SyncBoxState.hue.<get-hue>|<get-hue>(){}[0]
+
+    final fun component1(): io.openhue.kmp.syncbox/SyncBoxDevice? // io.openhue.kmp.syncbox/SyncBoxState.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.syncbox/SyncBoxHue? // io.openhue.kmp.syncbox/SyncBoxState.component2|component2(){}[0]
+    final fun component3(): io.openhue.kmp.syncbox/SyncBoxExecution? // io.openhue.kmp.syncbox/SyncBoxState.component3|component3(){}[0]
+    final fun component4(): io.openhue.kmp.syncbox/SyncBoxHdmi? // io.openhue.kmp.syncbox/SyncBoxState.component4|component4(){}[0]
+    final fun copy(io.openhue.kmp.syncbox/SyncBoxDevice? = ..., io.openhue.kmp.syncbox/SyncBoxHue? = ..., io.openhue.kmp.syncbox/SyncBoxExecution? = ..., io.openhue.kmp.syncbox/SyncBoxHdmi? = ...): io.openhue.kmp.syncbox/SyncBoxState // io.openhue.kmp.syncbox/SyncBoxState.copy|copy(io.openhue.kmp.syncbox.SyncBoxDevice?;io.openhue.kmp.syncbox.SyncBoxHue?;io.openhue.kmp.syncbox.SyncBoxExecution?;io.openhue.kmp.syncbox.SyncBoxHdmi?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncBoxState.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncBoxState.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncBoxState.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncBoxState> { // io.openhue.kmp.syncbox/SyncBoxState.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncBoxState.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncBoxState.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncBoxState.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncBoxState // io.openhue.kmp.syncbox/SyncBoxState.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncBoxState) // io.openhue.kmp.syncbox/SyncBoxState.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncBoxState){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncBoxState.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncBoxState> // io.openhue.kmp.syncbox/SyncBoxState.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxTransportException : io.openhue.kmp.syncbox/SyncBoxException { // io.openhue.kmp.syncbox/SyncBoxTransportException|null[0]
+    constructor <init>(kotlin/Throwable) // io.openhue.kmp.syncbox/SyncBoxTransportException.<init>|<init>(kotlin.Throwable){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncBoxTrustException : io.openhue.kmp.syncbox/SyncBoxException { // io.openhue.kmp.syncbox/SyncBoxTrustException|null[0]
+    constructor <init>(kotlin/String?, kotlin/String?, kotlin/Throwable? = ...) // io.openhue.kmp.syncbox/SyncBoxTrustException.<init>|<init>(kotlin.String?;kotlin.String?;kotlin.Throwable?){}[0]
+
+    final val pinned // io.openhue.kmp.syncbox/SyncBoxTrustException.pinned|{}pinned[0]
+        final fun <get-pinned>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxTrustException.pinned.<get-pinned>|<get-pinned>(){}[0]
+    final val presented // io.openhue.kmp.syncbox/SyncBoxTrustException.presented|{}presented[0]
+        final fun <get-presented>(): kotlin/String? // io.openhue.kmp.syncbox/SyncBoxTrustException.presented.<get-presented>|<get-presented>(){}[0]
+}
+
+final class io.openhue.kmp.syncbox/SyncModeSettings { // io.openhue.kmp.syncbox/SyncModeSettings|null[0]
+    constructor <init>(io.openhue.kmp.syncbox/SyncIntensity? = ..., kotlin/Boolean? = ..., kotlin/String? = ...) // io.openhue.kmp.syncbox/SyncModeSettings.<init>|<init>(io.openhue.kmp.syncbox.SyncIntensity?;kotlin.Boolean?;kotlin.String?){}[0]
+
+    final val backgroundLighting // io.openhue.kmp.syncbox/SyncModeSettings.backgroundLighting|{}backgroundLighting[0]
+        final fun <get-backgroundLighting>(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncModeSettings.backgroundLighting.<get-backgroundLighting>|<get-backgroundLighting>(){}[0]
+    final val intensity // io.openhue.kmp.syncbox/SyncModeSettings.intensity|{}intensity[0]
+        final fun <get-intensity>(): io.openhue.kmp.syncbox/SyncIntensity? // io.openhue.kmp.syncbox/SyncModeSettings.intensity.<get-intensity>|<get-intensity>(){}[0]
+    final val palette // io.openhue.kmp.syncbox/SyncModeSettings.palette|{}palette[0]
+        final fun <get-palette>(): kotlin/String? // io.openhue.kmp.syncbox/SyncModeSettings.palette.<get-palette>|<get-palette>(){}[0]
+
+    final fun component1(): io.openhue.kmp.syncbox/SyncIntensity? // io.openhue.kmp.syncbox/SyncModeSettings.component1|component1(){}[0]
+    final fun component2(): kotlin/Boolean? // io.openhue.kmp.syncbox/SyncModeSettings.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.syncbox/SyncModeSettings.component3|component3(){}[0]
+    final fun copy(io.openhue.kmp.syncbox/SyncIntensity? = ..., kotlin/Boolean? = ..., kotlin/String? = ...): io.openhue.kmp.syncbox/SyncModeSettings // io.openhue.kmp.syncbox/SyncModeSettings.copy|copy(io.openhue.kmp.syncbox.SyncIntensity?;kotlin.Boolean?;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncModeSettings.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncModeSettings.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncModeSettings.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncModeSettings> { // io.openhue.kmp.syncbox/SyncModeSettings.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncModeSettings.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncModeSettings.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncModeSettings.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncModeSettings // io.openhue.kmp.syncbox/SyncModeSettings.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncModeSettings) // io.openhue.kmp.syncbox/SyncModeSettings.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncModeSettings){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncModeSettings.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncModeSettings> // io.openhue.kmp.syncbox/SyncModeSettings.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final value class io.openhue.kmp.syncbox/HdmiSource { // io.openhue.kmp.syncbox/HdmiSource|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.syncbox/HdmiSource.<init>|<init>(kotlin.String){}[0]
+
+    final val value // io.openhue.kmp.syncbox/HdmiSource.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.syncbox/HdmiSource.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/HdmiSource.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/HdmiSource.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/HdmiSource.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/HdmiSource> { // io.openhue.kmp.syncbox/HdmiSource.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/HdmiSource.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/HdmiSource.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/HdmiSource.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/HdmiSource // io.openhue.kmp.syncbox/HdmiSource.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/HdmiSource) // io.openhue.kmp.syncbox/HdmiSource.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.HdmiSource){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/HdmiSource.Companion|null[0]
+        final val Input1 // io.openhue.kmp.syncbox/HdmiSource.Companion.Input1|{}Input1[0]
+            final fun <get-Input1>(): io.openhue.kmp.syncbox/HdmiSource // io.openhue.kmp.syncbox/HdmiSource.Companion.Input1.<get-Input1>|<get-Input1>(){}[0]
+        final val Input2 // io.openhue.kmp.syncbox/HdmiSource.Companion.Input2|{}Input2[0]
+            final fun <get-Input2>(): io.openhue.kmp.syncbox/HdmiSource // io.openhue.kmp.syncbox/HdmiSource.Companion.Input2.<get-Input2>|<get-Input2>(){}[0]
+        final val Input3 // io.openhue.kmp.syncbox/HdmiSource.Companion.Input3|{}Input3[0]
+            final fun <get-Input3>(): io.openhue.kmp.syncbox/HdmiSource // io.openhue.kmp.syncbox/HdmiSource.Companion.Input3.<get-Input3>|<get-Input3>(){}[0]
+        final val Input4 // io.openhue.kmp.syncbox/HdmiSource.Companion.Input4|{}Input4[0]
+            final fun <get-Input4>(): io.openhue.kmp.syncbox/HdmiSource // io.openhue.kmp.syncbox/HdmiSource.Companion.Input4.<get-Input4>|<get-Input4>(){}[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/HdmiSource> // io.openhue.kmp.syncbox/HdmiSource.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final value class io.openhue.kmp.syncbox/SyncIntensity { // io.openhue.kmp.syncbox/SyncIntensity|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.syncbox/SyncIntensity.<init>|<init>(kotlin.String){}[0]
+
+    final val value // io.openhue.kmp.syncbox/SyncIntensity.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.syncbox/SyncIntensity.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncIntensity.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncIntensity.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncIntensity.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncIntensity> { // io.openhue.kmp.syncbox/SyncIntensity.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncIntensity.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncIntensity.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncIntensity.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncIntensity // io.openhue.kmp.syncbox/SyncIntensity.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncIntensity) // io.openhue.kmp.syncbox/SyncIntensity.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncIntensity){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncIntensity.Companion|null[0]
+        final val High // io.openhue.kmp.syncbox/SyncIntensity.Companion.High|{}High[0]
+            final fun <get-High>(): io.openhue.kmp.syncbox/SyncIntensity // io.openhue.kmp.syncbox/SyncIntensity.Companion.High.<get-High>|<get-High>(){}[0]
+        final val Intense // io.openhue.kmp.syncbox/SyncIntensity.Companion.Intense|{}Intense[0]
+            final fun <get-Intense>(): io.openhue.kmp.syncbox/SyncIntensity // io.openhue.kmp.syncbox/SyncIntensity.Companion.Intense.<get-Intense>|<get-Intense>(){}[0]
+        final val Moderate // io.openhue.kmp.syncbox/SyncIntensity.Companion.Moderate|{}Moderate[0]
+            final fun <get-Moderate>(): io.openhue.kmp.syncbox/SyncIntensity // io.openhue.kmp.syncbox/SyncIntensity.Companion.Moderate.<get-Moderate>|<get-Moderate>(){}[0]
+        final val Subtle // io.openhue.kmp.syncbox/SyncIntensity.Companion.Subtle|{}Subtle[0]
+            final fun <get-Subtle>(): io.openhue.kmp.syncbox/SyncIntensity // io.openhue.kmp.syncbox/SyncIntensity.Companion.Subtle.<get-Subtle>|<get-Subtle>(){}[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncIntensity> // io.openhue.kmp.syncbox/SyncIntensity.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final value class io.openhue.kmp.syncbox/SyncMode { // io.openhue.kmp.syncbox/SyncMode|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.syncbox/SyncMode.<init>|<init>(kotlin.String){}[0]
+
+    final val value // io.openhue.kmp.syncbox/SyncMode.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.syncbox/SyncMode.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.syncbox/SyncMode.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.syncbox/SyncMode.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.syncbox/SyncMode.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.syncbox/SyncMode> { // io.openhue.kmp.syncbox/SyncMode.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.syncbox/SyncMode.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.syncbox/SyncMode.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.syncbox/SyncMode.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.syncbox/SyncMode // io.openhue.kmp.syncbox/SyncMode.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.syncbox/SyncMode) // io.openhue.kmp.syncbox/SyncMode.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.syncbox.SyncMode){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.syncbox/SyncMode.Companion|null[0]
+        final val Game // io.openhue.kmp.syncbox/SyncMode.Companion.Game|{}Game[0]
+            final fun <get-Game>(): io.openhue.kmp.syncbox/SyncMode // io.openhue.kmp.syncbox/SyncMode.Companion.Game.<get-Game>|<get-Game>(){}[0]
+        final val Music // io.openhue.kmp.syncbox/SyncMode.Companion.Music|{}Music[0]
+            final fun <get-Music>(): io.openhue.kmp.syncbox/SyncMode // io.openhue.kmp.syncbox/SyncMode.Companion.Music.<get-Music>|<get-Music>(){}[0]
+        final val Passthrough // io.openhue.kmp.syncbox/SyncMode.Companion.Passthrough|{}Passthrough[0]
+            final fun <get-Passthrough>(): io.openhue.kmp.syncbox/SyncMode // io.openhue.kmp.syncbox/SyncMode.Companion.Passthrough.<get-Passthrough>|<get-Passthrough>(){}[0]
+        final val PowerSave // io.openhue.kmp.syncbox/SyncMode.Companion.PowerSave|{}PowerSave[0]
+            final fun <get-PowerSave>(): io.openhue.kmp.syncbox/SyncMode // io.openhue.kmp.syncbox/SyncMode.Companion.PowerSave.<get-PowerSave>|<get-PowerSave>(){}[0]
+        final val Video // io.openhue.kmp.syncbox/SyncMode.Companion.Video|{}Video[0]
+            final fun <get-Video>(): io.openhue.kmp.syncbox/SyncMode // io.openhue.kmp.syncbox/SyncMode.Companion.Video.<get-Video>|<get-Video>(){}[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.syncbox/SyncMode> // io.openhue.kmp.syncbox/SyncMode.Companion.serializer|serializer(){}[0]
+    }
+}
+
+sealed class io.openhue.kmp.syncbox/SyncBoxException : kotlin/Exception // io.openhue.kmp.syncbox/SyncBoxException|null[0]
+
+final suspend fun io.openhue.kmp.syncbox/registerSyncBox(io.openhue.kmp.syncbox/SyncBoxAddress, kotlin/String, kotlin/String, kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin/Function1<io.openhue.kmp.syncbox/SyncBoxClientConfig, kotlin/Unit> = ...): io.openhue.kmp.syncbox/SyncBoxRegistration // io.openhue.kmp.syncbox/registerSyncBox|registerSyncBox(io.openhue.kmp.syncbox.SyncBoxAddress;kotlin.String;kotlin.String;kotlin.time.Duration;kotlin.time.Duration;kotlin.Function1<io.openhue.kmp.syncbox.SyncBoxClientConfig,kotlin.Unit>){}[0]
