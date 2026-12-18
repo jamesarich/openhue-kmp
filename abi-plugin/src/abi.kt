@@ -24,7 +24,8 @@ private val isMacOs: Boolean = System.getProperty("os.name").startsWith("Mac", i
 
 /**
  * Dumps the JVM ABI of the module jar, plus the klib ABI of the release klibs under [buildTasksDir].
- * Apple klibs are only built on macOS, so elsewhere the klib half is skipped.
+ * Apple klibs are only built on macOS, so elsewhere the klib half is skipped. On macOS a target the committed klib
+ * dump covers but this build lacks fails the task, instead of being dropped from the dump as if its API were removed.
  */
 @TaskAction
 fun dumpAbi(
@@ -52,6 +53,14 @@ fun dumpAbi(
     }
     // Only the Apple platforms this module builds have a release compile directory (openhue-mcp has macOS only).
     val taskDirs = candidates.filterValues { it.isDirectory() }
+    val missing = missingKlibTargets(
+        isMacOs, baselineTargets(baselineDir.resolve("$moduleName.klib.api")),
+        taskDirs.keys.map(::konanToDumpName).toSet()
+    )
+    check(missing.isEmpty()) {
+        "no release klib for ${missing.sorted().joinToString()}, which $moduleName.klib.api covers: " +
+            "run `./kotlin build -m $moduleName -v release` on macOS first"
+    }
     // A module with no Apple targets (openhue-syncbox) has no release klibs and no klib baseline.
     if (taskDirs.isEmpty() && !baselineDir.resolve("$moduleName.klib.api").exists()) {
         klibDump.deleteIfExists()

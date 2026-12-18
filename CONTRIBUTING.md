@@ -54,8 +54,8 @@ from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entert
 | `openhue-testing/` | `FakeHueBridge` and `verifyCredentialStoreContract` (`io.openhue:openhue-kmp-testing`), with its own `api/` baseline. |
 | `codegen/` | The generator (swagger-parser and KotlinPoet) and `naming-overrides.yaml`. |
 | `codegen-plugin/` | Toolchain plugin: `regenerate`, the `generatedSources` check and embedded test data. |
-| `abi-plugin/` | Toolchain plugin: the `abi` check and `updateAbi`. |
-| `detekt-plugin/` | Toolchain plugin: the `detekt` check and `updateDetektBaseline`. |
+| `abi-plugin/` | Toolchain plugin: the `abi` check and `updateAbi`. On macOS the check fails when a klib target in the committed dump was not built. |
+| `detekt-plugin/` | Toolchain plugin: the `detekt` check, `updateDetektBaseline` and `detektFormat`. |
 | `docs-plugin/` | Toolchain plugin: the `docs` command (Dokka). |
 | `config/detekt/` | detekt configuration. |
 | `library.module-template.yaml` | Settings every published library module shares: explicit API, serialization, `minSdk`, per-platform `-Werror` and the `abi` check. |
@@ -105,7 +105,7 @@ errors on every platform.
 
 detekt runs with no baseline. Fix a finding, or, when the code is right as written, suppress it at
 the site with `@Suppress("<Rule>")` and a one-line reason. Set `DETEKT_DEBUG=1` to pass `--debug`
-to detekt.
+to detekt. `./kotlin do detektFormat` applies the auto-correctable fixes with the same type resolution.
 
 ## API docs
 

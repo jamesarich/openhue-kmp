@@ -41,6 +41,16 @@ fun updateDetektBaseline(@Input inputs: DetektInputs, @Output baselineFile: Path
     println("detekt: wrote $baselineFile")
 }
 
+/**
+ * Rewrites the sources with the fixes of every rule that supports auto-correct, with the same type resolution as
+ * `detekt`. Findings it cannot fix are printed but do not fail the command; `detekt` still gates them.
+ */
+@TaskAction(executionAvoidance = ExecutionAvoidance.Disabled)
+fun detektFormat(@Input inputs: DetektInputs) {
+    val exit = run(inputs, listOf("--auto-correct")) ?: return
+    println("detekt: auto-correct finished (exit $exit); review the diff, then run `./kotlin check detekt`")
+}
+
 /** Returns detekt's exit code, or null when the module has no Kotlin sources to analyze. */
 private fun run(inputs: DetektInputs, extra: List<String>): Int? {
     val sourceDirs = inputs.sources.sourceDirectories.filter { it.isDirectory() }
