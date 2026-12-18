@@ -36,6 +36,7 @@ private const val USAGE = """usage: cli <command>
   discover [--no-cloud]   find bridges over mDNS (and discovery.meethue.com)
   pair [host]             press the link button when asked; stores the keys in the credential store
   list <rtype>            list resources of one type, e.g. light, room, scene
+  workload [seconds]      stream local and remote CPU load (default 300 seconds)
   events                  print the bridge's events until interrupted
   record <outDir>         record sanitized fixtures into <outDir>/<swversion>/
   stream <area> [seconds] stream a slow color wave to an entertainment area (name or id), default 5 s
@@ -58,6 +59,10 @@ fun main(args: Array<String>) {
             "discover" -> discover(useCloud = "--no-cloud" !in args)
             "pair" -> pairAndStore(args.getOrNull(1))
             "list" -> list(args.getOrNull(1) ?: usage())
+            "workload" -> {
+                val seconds = (args.getOrNull(1) ?: "300").toLongOrNull()?.takeIf { it > 0 } ?: usage()
+                workload(resolveBridge(), seconds)
+            }
             "events" -> printEvents()
             "record" -> record(Path.of(args.getOrNull(1) ?: usage()), resolveBridge())
             "stream" -> stream(
