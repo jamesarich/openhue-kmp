@@ -47,7 +47,7 @@
     {
       "matchPackageNames": ["org.jetbrains.kotlin:**"],
       "groupName": "kotlin",
-      "registryUrls": ["https://repo.maven.apache.org/maven2", "https://packages.jetbrains.team/maven/p/kt/bootstrap"]
+      "registryUrls": ["https://repo.maven.apache.org/maven2"]
     }
   ]
 }
