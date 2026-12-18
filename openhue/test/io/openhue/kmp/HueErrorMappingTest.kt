@@ -18,6 +18,7 @@ import kotlinx.io.IOException
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
+import kotlin.test.assertFalse
 import kotlin.test.assertTrue
 import kotlin.time.Duration.Companion.seconds
 
@@ -91,5 +92,23 @@ class HueErrorMappingTest {
         val _ = assertFailsWith<HueProtocolException> {
             resolveBridgeId("192.0.2.10") { engine = json("""{"name":"Hue Bridge"}""") }
         }
+    }
+
+    // Catches HTTP status helpers on HueApiException mapping the wrong status codes.
+    @Test
+    fun apiExceptionStatusHelpersMatchExpectedCodes() {
+        val unauthorized = HueApiException(401, emptyList())
+        val forbidden = HueApiException(403, emptyList())
+        val notFound = HueApiException(404, emptyList())
+        val rateLimited = HueApiException(429, emptyList())
+        val serverError = HueApiException(500, emptyList())
+
+        assertTrue(unauthorized.isUnauthorized)
+        assertTrue(forbidden.isUnauthorized)
+        assertFalse(notFound.isUnauthorized)
+        assertTrue(notFound.isNotFound)
+        assertFalse(unauthorized.isNotFound)
+        assertTrue(rateLimited.isRateLimited)
+        assertFalse(serverError.isRateLimited)
     }
 }
