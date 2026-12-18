@@ -53,7 +53,37 @@ jobs:
           path: build/reports
           if-no-files-found: ignore
 
+  # The macOS job is the slowest; a change that touches only docs and community files cannot affect it.
+  # A skipped job reports success, so a required "apple" check would not go missing.
+  changes:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    outputs:
+      apple: ${{ steps.scope.outputs.apple }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Decide whether the Apple build is needed
+        id: scope
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          apple=true
+          if [ "$EVENT" = pull_request ]; then
+            other=$(git diff --name-only "$BASE_SHA...$HEAD_SHA" |
+              grep -Ev '^(docs/|.*\.md$|LICENSE$|NOTICE$)' || true)
+            [ -n "$other" ] || apple=false
+          fi
+          echo "apple=$apple" >> "$GITHUB_OUTPUT"
+
   apple:
+    needs: changes
+    if: ${{ needs.changes.outputs.apple == 'true' }}
     runs-on: macos-26
     timeout-minutes: 90
     steps:
@@ -93,6 +123,48 @@ jobs:
           name: reports-apple
           path: build/reports
           if-no-files-found: ignore
+
+  # Publishes every library module to ~/.m2 with no signing or Maven Central credentials, then checks that
+  # each module and platform produced the POM, binary and sources artifacts the release job would upload.
+  publish-dry-run:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/JetBrains/Kotlin
+          key: kotlin-publish-${{ runner.os }}-${{ hashFiles('kotlin', 'project.yaml', '*.module-template.yaml', '**/module.yaml', 'libs.versions.toml') }}
+          restore-keys: kotlin-${{ runner.os }}-
+
+      - name: Publish to mavenLocal
+        run: |
+          # shellcheck disable=SC2046
+          ./kotlin publish mavenLocal $(scripts/library-modules.sh)
+
+      - name: Verify the published artifacts
+        run: |
+          root="$HOME/.m2/repository/io/openhue"
+          status=0
+          # Every module publishes a root artifact and a JVM one; Android is built on this runner too.
+          for module in $(scripts/library-modules.sh | sed 's/-m //g'); do
+            id="openhue-kmp${module#openhue}"
+            for artifact in "$id" "$id-jvm" "$id-android"; do
+              dir=$(echo "$root/$artifact"/*/)
+              if [ ! -d "$dir" ]; then
+                echo "::error::$module published no $artifact"; status=1; continue
+              fi
+              [ -n "$(find "$dir" -maxdepth 1 -name '*.pom')" ] || { echo "::error::$artifact has no POM"; status=1; }
+              [ -n "$(find "$dir" -maxdepth 1 \( -name '*.jar' -o -name '*.klib' -o -name '*.aar' \) ! -name '*-sources.jar' ! -name '*-javadoc.jar')" ] ||
+                { echo "::error::$artifact has no jar, klib or aar"; status=1; }
+              [ -n "$(find "$dir" -maxdepth 1 -name '*-sources.jar')" ] || { echo "::error::$artifact has no sources jar"; status=1; }
+              echo "$artifact: $(basename -a "$dir"* | tr '\n' ' ')" >> "$GITHUB_STEP_SUMMARY"
+            done
+          done
+          exit "$status"
 
   format:
     runs-on: ubuntu-26.04
