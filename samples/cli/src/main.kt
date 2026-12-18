@@ -63,6 +63,7 @@ fun main(args: Array<String>) {
                 val seconds = (args.getOrNull(1) ?: "300").toLongOrNull()?.takeIf { it > 0 } ?: usage()
                 workload(resolveBridge(), seconds)
             }
+
             "events" -> printEvents()
             "record" -> record(Path.of(args.getOrNull(1) ?: usage()), resolveBridge())
             "stream" -> stream(
