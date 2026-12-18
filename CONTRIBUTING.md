@@ -36,7 +36,7 @@ Gradle. The `./kotlin` wrapper downloads the pinned Toolchain on first use. Set
 `openhue`, `openhue-credentials` and `openhue-testing` are the core. `openhue-entertainment`,
 `openhue-mcp` and `openhue-syncbox` are experimental, optional modules: the first two depend only on
 `openhue`, and `openhue-syncbox` on nothing in this repository. To detach one,
-remove it from `scripts/library-modules.sh` (build, release, publishing and `mac-check.sh`) and
+remove it from `scripts/library-modules.sh` (build, release and publishing) and
 from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entertainment` and
 `openhue-syncbox`, and `openhue-mcp-server` uses `openhue-mcp`.
 
@@ -63,7 +63,7 @@ from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entert
 | `samples/cli/` | A JVM command-line client, used for live bridge/Sync Box testing, fixture recording and streaming to an entertainment area. |
 | `samples/android/` | An Android app that checks bridge TLS trust on a real device. |
 | `spec/` | The vendored openhue-api spec and `SPEC_VERSION`. |
-| `scripts/` | `library-modules.sh`, `mac-check.sh`, `live-env.sh`, `format.sh`, `scan-secrets.sh` and `gen-test-certs.sh`. |
+| `scripts/` | `library-modules.sh`, `live-env.sh`, `format.sh`, `scan-secrets.sh` and `gen-test-certs.sh`. |
 | `docs/` | `spec-defects.md`: where real bridges differ from the spec. |
 
 ## Everyday commands
@@ -76,16 +76,8 @@ from `project.yaml`, and drop the dependents: `samples/cli` uses `openhue-entert
 ./kotlin publish mavenLocal $(scripts/library-modules.sh)
 ```
 
-On Linux, `build` skips the Apple targets without a warning. `scripts/mac-check.sh <kotlin args...>`
-copies the working tree to a Mac over ssh (host `macbook`, or `MAC_HOST`) and runs `./kotlin` there:
-
-```sh
-scripts/mac-check.sh test -m openhue -p macosArm64
-scripts/mac-check.sh check
-```
-
-It exits 3 with `XCODE_FIRST_LAUNCH_REQUIRED` until `sudo xcodebuild -runFirstLaunch` has run on
-the Mac.
+On Linux, `build` skips the Apple targets without a warning; run Apple builds and tests on macOS
+after `sudo xcodebuild -runFirstLaunch`.
 
 ## What `./kotlin check` runs
 
@@ -155,12 +147,10 @@ Any change to the public API changes the baseline in each published module's `ap
 The klib half reads release klibs, which only build on a Mac:
 
 ```sh
-scripts/mac-check.sh build $(scripts/library-modules.sh) -v release
-scripts/mac-check.sh do updateAbi
+./kotlin build $(scripts/library-modules.sh) -v release
+./kotlin do updateAbi
 ```
 
-A run whose arguments contain `updateAbi` syncs each published module's `api/` directory back from
-the Mac.
 Commit the baseline with the change that caused it.
 
 ## Live tests
@@ -175,7 +165,7 @@ holds exactly one bridge:
 ```sh
 eval "$(scripts/live-env.sh)"
 ./kotlin test -m openhue -p jvm
-OPENHUE_LIVE=1 scripts/mac-check.sh test -m openhue -p macosArm64
+OPENHUE_LIVE=1 ./kotlin test -m openhue -p macosArm64   # on macOS
 ```
 
 Each live test prints a `LIVE-<NAME>-OK` line. Live tests must never make a visible change in a

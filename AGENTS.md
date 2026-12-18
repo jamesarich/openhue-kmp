@@ -30,10 +30,8 @@ and then tries to download one), and the Android SDK with its license accepted. 
 makes `FileCredentialStoreTest.failedWriteKeepsOldContent` fail, because root ignores the read-only
 directory the test creates; that is not a code bug.
 
-Use `--include-test=<fqn>` for one test method. Apple targets build only on a Mac. From Linux, `scripts/mac-check.sh <kotlin args...>` runs
-`./kotlin` on the Mac against a copy of the working tree. ABI baselines are updated there:
-`scripts/mac-check.sh build $(scripts/library-modules.sh) -v release`, then
-`scripts/mac-check.sh do updateAbi`.
+Use `--include-test=<fqn>` for one test method. Apple targets build only on macOS, so ABI baselines are updated there:
+`./kotlin build $(scripts/library-modules.sh) -v release`, then `./kotlin do updateAbi`.
 
 ## Architecture
 
@@ -106,9 +104,7 @@ Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `build:`, `ci:`, `refac
 that caused them. Add a `CHANGELOG.md` line under Unreleased for user-visible
 changes.
 
-Add no attribution to commits or pull requests: no `Co-Authored-By` or `Claude-Session` trailers, no
-"Generated with Claude Code" footer, no "Requested by" line. Fill in only the headings of
-`.github/pull_request_template.md`.
+Fill in only the headings of `.github/pull_request_template.md`.
 
 ## Where things live
 
