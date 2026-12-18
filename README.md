@@ -298,6 +298,27 @@ The DTLS client speaks only what the bridge needs (DTLS 1.2, PSK, `TLS_PSK_WITH_
 on top of [cryptography-kotlin](https://github.com/whyoleg/cryptography-kotlin) primitives, so the
 same code runs on every target. Fast flashing can trigger seizures: keep effects gentle.
 
+### CPU workload scene
+
+The JVM sample CLI colors lights by host CPU usage. Set `OPENHUE_WORKLOAD_AREA` to the
+entertainment area name (default `Basement`) and `OPENHUE_LOCAL_HOST` to the local machine's
+label (default `MacBook`). Other labels must be Linux SSH aliases reachable without a password
+prompt. The CLI reads their CPU counters from `/proc/stat` over persistent SSH connections.
+
+Create `~/.config/openhue-kmp/workload.txt` with one line per channel. Use the entertainment
+service ID from `channels[].members[0].service.rid`, followed by a host label and an optional
+description. Each channel must have exactly one member and a distinct service ID.
+
+```text
+<service-id-1> MacBook Desk lamp
+<service-id-2> server Floor lamp
+```
+
+Run `./kotlin run -m cli -- workload 300` for five minutes. The scene samples every 250 ms.
+Colors move from blue through teal and amber to red, reaching 90% of a step up in 600 ms
+or a step down in 2.5 seconds. After eight seconds without a remote sample, its lights
+fade to neutral. The command refuses to start while another area is streaming.
+
 ### Frame sources
 
 A `FrameSource` produces the colors of a stream, so an effect or your own input plugs in without

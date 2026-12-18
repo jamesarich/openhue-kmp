@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The sample CLI can stream local and remote CPU utilization to an entertainment area with `workload`.
+
 - `openhue-kmp-entertainment` and `openhue-kmp-mcp` are experimental, optional modules.
 - `openhue-kmp-entertainment`: `FrameSource` and `FrameSink`, `EntertainmentStream.play` and
   `HueConnection.streamFrames` to drive a stream from pluggable colors, and the built-in sources
