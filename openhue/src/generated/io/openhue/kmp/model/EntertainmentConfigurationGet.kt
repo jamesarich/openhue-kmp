@@ -26,6 +26,11 @@ public data class EntertainmentConfigurationGet(
     @SerialName("metadata")
     public val metadata: EntertainmentConfigurationMetadata? = null,
     /**
+     * Same as metadata.name.
+     */
+    @SerialName("name")
+    public val name: String? = null,
+    /**
      * Type of entertainment configuration.
      */
     @SerialName("configuration_type")

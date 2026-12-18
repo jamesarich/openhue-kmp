@@ -26,7 +26,7 @@ class IrBuilder(private val spec: OpenAPI, private val overrides: NamingOverride
     /** Where an inline shape sits: [path] is its override key (`LightGet.dynamics`), [stem] the owner's naming stem. */
     private class Site(val path: String, val stem: String, val property: String, val role: Role)
 
-    private enum class Kind { MODEL, ENUM, PRIMITIVE, FREE_FORM, ARRAY }
+    private enum class Kind { MODEL, ENUM, PRIMITIVE, FREE_FORM, ARRAY, ANY }
 
     fun build(): Ir {
         val emitted = schemas.keys.filter { it !in ENVELOPE && it != EVENT }
@@ -104,6 +104,7 @@ class IrBuilder(private val spec: OpenAPI, private val overrides: NamingOverride
             Kind.ENUM -> inlineEnum(schema, site)
             Kind.MODEL -> inlineModel(schema, site)
             Kind.FREE_FORM -> TypeRef.FreeForm
+            Kind.ANY -> TypeRef.AnyValue
             Kind.ARRAY -> TypeRef.ListOf(typeOf(schema.items ?: error("${site.path}: array without items"), site))
             Kind.PRIMITIVE -> primitive(schema, site.path)
         }
@@ -119,6 +120,7 @@ class IrBuilder(private val spec: OpenAPI, private val overrides: NamingOverride
             Kind.MODEL -> TypeRef.Model(componentNames[key] ?: error("${site.path}: $key is not emitted"))
             Kind.ENUM -> TypeRef.Enum(componentNames[key] ?: error("${site.path}: $key is not emitted"))
             Kind.FREE_FORM -> TypeRef.FreeForm
+            Kind.ANY -> TypeRef.AnyValue
             Kind.ARRAY -> TypeRef.ListOf(
                 typeOf(
                     target.items ?: error("$key: array without items"),
@@ -183,6 +185,8 @@ class IrBuilder(private val spec: OpenAPI, private val overrides: NamingOverride
         !schema.properties.isNullOrEmpty() || schema.allOf != null -> Kind.MODEL
         schema.type == "array" -> Kind.ARRAY
         schema.type == "object" || schema.additionalProperties == true -> Kind.FREE_FORM
+        // An empty schema (`items: {}`) accepts any JSON value.
+        schema.type == null && schema.`$ref` == null && schema.oneOf == null && schema.anyOf == null -> Kind.ANY
         else -> Kind.PRIMITIVE
     }
 

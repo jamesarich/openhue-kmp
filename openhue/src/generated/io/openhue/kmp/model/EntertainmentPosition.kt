@@ -6,11 +6,20 @@ import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 @Serializable
-public data class EntertainmentConfigurationLocationsServiceLocationsPositions(
+public data class EntertainmentPosition(
+    /**
+     * Coordinate of a single axis
+     */
     @SerialName("x")
     public val x: Double? = null,
+    /**
+     * Coordinate of a single axis
+     */
     @SerialName("y")
     public val y: Double? = null,
+    /**
+     * Coordinate of a single axis
+     */
     @SerialName("z")
     public val z: Double? = null,
 )

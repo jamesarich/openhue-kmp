@@ -747,13 +747,45 @@ final class io.openhue.kmp.model/Alert { // io.openhue.kmp.model/Alert|null[0]
     }
 }
 
+final class io.openhue.kmp.model/BehaviorInstanceDependees { // io.openhue.kmp.model/BehaviorInstanceDependees|null[0]
+    constructor <init>(io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/String? = ..., kotlin/String? = ...) // io.openhue.kmp.model/BehaviorInstanceDependees.<init>|<init>(io.openhue.kmp.model.ResourceIdentifier?;kotlin.String?;kotlin.String?){}[0]
+
+    final val level // io.openhue.kmp.model/BehaviorInstanceDependees.level|{}level[0]
+        final fun <get-level>(): kotlin/String? // io.openhue.kmp.model/BehaviorInstanceDependees.level.<get-level>|<get-level>(){}[0]
+    final val target // io.openhue.kmp.model/BehaviorInstanceDependees.target|{}target[0]
+        final fun <get-target>(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/BehaviorInstanceDependees.target.<get-target>|<get-target>(){}[0]
+    final val type // io.openhue.kmp.model/BehaviorInstanceDependees.type|{}type[0]
+        final fun <get-type>(): kotlin/String? // io.openhue.kmp.model/BehaviorInstanceDependees.type.<get-type>|<get-type>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/BehaviorInstanceDependees.component1|component1(){}[0]
+    final fun component2(): kotlin/String? // io.openhue.kmp.model/BehaviorInstanceDependees.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // io.openhue.kmp.model/BehaviorInstanceDependees.component3|component3(){}[0]
+    final fun copy(io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/String? = ..., kotlin/String? = ...): io.openhue.kmp.model/BehaviorInstanceDependees // io.openhue.kmp.model/BehaviorInstanceDependees.copy|copy(io.openhue.kmp.model.ResourceIdentifier?;kotlin.String?;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/BehaviorInstanceDependees.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/BehaviorInstanceDependees.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/BehaviorInstanceDependees.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/BehaviorInstanceDependees> { // io.openhue.kmp.model/BehaviorInstanceDependees.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/BehaviorInstanceDependees.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/BehaviorInstanceDependees.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/BehaviorInstanceDependees.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/BehaviorInstanceDependees // io.openhue.kmp.model/BehaviorInstanceDependees.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/BehaviorInstanceDependees) // io.openhue.kmp.model/BehaviorInstanceDependees.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.BehaviorInstanceDependees){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/BehaviorInstanceDependees.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/BehaviorInstanceDependees> // io.openhue.kmp.model/BehaviorInstanceDependees.Companion.serializer|serializer(){}[0]
+    }
+}
+
 final class io.openhue.kmp.model/BehaviorInstanceGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/BehaviorInstanceGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin.collections/List<kotlinx.serialization.json/JsonObject>? = ..., io.openhue.kmp.model/BehaviorInstanceStatus? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorInstanceMetadata? = ...) // io.openhue.kmp.model/BehaviorInstanceGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlin.Boolean?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.collections.List<kotlinx.serialization.json.JsonObject>?;io.openhue.kmp.model.BehaviorInstanceStatus?;kotlin.String?;io.openhue.kmp.model.BehaviorInstanceMetadata?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin.collections/List<io.openhue.kmp.model/BehaviorInstanceDependees>? = ..., io.openhue.kmp.model/BehaviorInstanceStatus? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorInstanceMetadata? = ...) // io.openhue.kmp.model/BehaviorInstanceGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlin.Boolean?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.collections.List<io.openhue.kmp.model.BehaviorInstanceDependees>?;io.openhue.kmp.model.BehaviorInstanceStatus?;kotlin.String?;io.openhue.kmp.model.BehaviorInstanceMetadata?){}[0]
 
     final val configuration // io.openhue.kmp.model/BehaviorInstanceGet.configuration|{}configuration[0]
         final fun <get-configuration>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorInstanceGet.configuration.<get-configuration>|<get-configuration>(){}[0]
     final val dependees // io.openhue.kmp.model/BehaviorInstanceGet.dependees|{}dependees[0]
-        final fun <get-dependees>(): kotlin.collections/List<kotlinx.serialization.json/JsonObject>? // io.openhue.kmp.model/BehaviorInstanceGet.dependees.<get-dependees>|<get-dependees>(){}[0]
+        final fun <get-dependees>(): kotlin.collections/List<io.openhue.kmp.model/BehaviorInstanceDependees>? // io.openhue.kmp.model/BehaviorInstanceGet.dependees.<get-dependees>|<get-dependees>(){}[0]
     final val enabled // io.openhue.kmp.model/BehaviorInstanceGet.enabled|{}enabled[0]
         final fun <get-enabled>(): kotlin/Boolean? // io.openhue.kmp.model/BehaviorInstanceGet.enabled.<get-enabled>|<get-enabled>(){}[0]
     final val id // io.openhue.kmp.model/BehaviorInstanceGet.id|{}id[0]
@@ -782,9 +814,9 @@ final class io.openhue.kmp.model/BehaviorInstanceGet : io.openhue.kmp.model/HueR
     final fun component5(): kotlin/Boolean? // io.openhue.kmp.model/BehaviorInstanceGet.component5|component5(){}[0]
     final fun component6(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorInstanceGet.component6|component6(){}[0]
     final fun component7(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorInstanceGet.component7|component7(){}[0]
-    final fun component8(): kotlin.collections/List<kotlinx.serialization.json/JsonObject>? // io.openhue.kmp.model/BehaviorInstanceGet.component8|component8(){}[0]
+    final fun component8(): kotlin.collections/List<io.openhue.kmp.model/BehaviorInstanceDependees>? // io.openhue.kmp.model/BehaviorInstanceGet.component8|component8(){}[0]
     final fun component9(): io.openhue.kmp.model/BehaviorInstanceStatus? // io.openhue.kmp.model/BehaviorInstanceGet.component9|component9(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin.collections/List<kotlinx.serialization.json/JsonObject>? = ..., io.openhue.kmp.model/BehaviorInstanceStatus? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorInstanceMetadata? = ...): io.openhue.kmp.model/BehaviorInstanceGet // io.openhue.kmp.model/BehaviorInstanceGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlin.Boolean?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.collections.List<kotlinx.serialization.json.JsonObject>?;io.openhue.kmp.model.BehaviorInstanceStatus?;kotlin.String?;io.openhue.kmp.model.BehaviorInstanceMetadata?){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin.collections/List<io.openhue.kmp.model/BehaviorInstanceDependees>? = ..., io.openhue.kmp.model/BehaviorInstanceStatus? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorInstanceMetadata? = ...): io.openhue.kmp.model/BehaviorInstanceGet // io.openhue.kmp.model/BehaviorInstanceGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlin.Boolean?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.collections.List<io.openhue.kmp.model.BehaviorInstanceDependees>?;io.openhue.kmp.model.BehaviorInstanceStatus?;kotlin.String?;io.openhue.kmp.model.BehaviorInstanceMetadata?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/BehaviorInstanceGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/BehaviorInstanceGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/BehaviorInstanceGet.toString|toString(){}[0]
@@ -867,7 +899,7 @@ final class io.openhue.kmp.model/BehaviorInstancePut { // io.openhue.kmp.model/B
 }
 
 final class io.openhue.kmp.model/BehaviorScriptGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/BehaviorScriptGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., kotlin/String? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorScriptMetadata? = ...) // io.openhue.kmp.model/BehaviorScriptGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.String?;io.openhue.kmp.model.BehaviorScriptMetadata?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., kotlin/String? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorScriptMetadata? = ..., kotlin.collections/List<kotlin/String>? = ..., kotlin/Int? = ...) // io.openhue.kmp.model/BehaviorScriptGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.String?;io.openhue.kmp.model.BehaviorScriptMetadata?;kotlin.collections.List<kotlin.String>?;kotlin.Int?){}[0]
 
     final val configurationSchema // io.openhue.kmp.model/BehaviorScriptGet.configurationSchema|{}configurationSchema[0]
         final fun <get-configurationSchema>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorScriptGet.configurationSchema.<get-configurationSchema>|<get-configurationSchema>(){}[0]
@@ -877,10 +909,14 @@ final class io.openhue.kmp.model/BehaviorScriptGet : io.openhue.kmp.model/HueRes
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/BehaviorScriptGet.id.<get-id>|<get-id>(){}[0]
     final val idV1 // io.openhue.kmp.model/BehaviorScriptGet.idV1|{}idV1[0]
         final fun <get-idV1>(): kotlin/String? // io.openhue.kmp.model/BehaviorScriptGet.idV1.<get-idV1>|<get-idV1>(){}[0]
+    final val maxNumberInstances // io.openhue.kmp.model/BehaviorScriptGet.maxNumberInstances|{}maxNumberInstances[0]
+        final fun <get-maxNumberInstances>(): kotlin/Int? // io.openhue.kmp.model/BehaviorScriptGet.maxNumberInstances.<get-maxNumberInstances>|<get-maxNumberInstances>(){}[0]
     final val metadata // io.openhue.kmp.model/BehaviorScriptGet.metadata|{}metadata[0]
         final fun <get-metadata>(): io.openhue.kmp.model/BehaviorScriptMetadata? // io.openhue.kmp.model/BehaviorScriptGet.metadata.<get-metadata>|<get-metadata>(){}[0]
     final val stateSchema // io.openhue.kmp.model/BehaviorScriptGet.stateSchema|{}stateSchema[0]
         final fun <get-stateSchema>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorScriptGet.stateSchema.<get-stateSchema>|<get-stateSchema>(){}[0]
+    final val supportedFeatures // io.openhue.kmp.model/BehaviorScriptGet.supportedFeatures|{}supportedFeatures[0]
+        final fun <get-supportedFeatures>(): kotlin.collections/List<kotlin/String>? // io.openhue.kmp.model/BehaviorScriptGet.supportedFeatures.<get-supportedFeatures>|<get-supportedFeatures>(){}[0]
     final val triggerSchema // io.openhue.kmp.model/BehaviorScriptGet.triggerSchema|{}triggerSchema[0]
         final fun <get-triggerSchema>(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorScriptGet.triggerSchema.<get-triggerSchema>|<get-triggerSchema>(){}[0]
     final val type // io.openhue.kmp.model/BehaviorScriptGet.type|{}type[0]
@@ -889,6 +925,8 @@ final class io.openhue.kmp.model/BehaviorScriptGet : io.openhue.kmp.model/HueRes
         final fun <get-version>(): kotlin/String? // io.openhue.kmp.model/BehaviorScriptGet.version.<get-version>|<get-version>(){}[0]
 
     final fun component1(): kotlin/String // io.openhue.kmp.model/BehaviorScriptGet.component1|component1(){}[0]
+    final fun component10(): kotlin.collections/List<kotlin/String>? // io.openhue.kmp.model/BehaviorScriptGet.component10|component10(){}[0]
+    final fun component11(): kotlin/Int? // io.openhue.kmp.model/BehaviorScriptGet.component11|component11(){}[0]
     final fun component2(): kotlin/String // io.openhue.kmp.model/BehaviorScriptGet.component2|component2(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/BehaviorScriptGet.component3|component3(){}[0]
     final fun component4(): kotlin/String? // io.openhue.kmp.model/BehaviorScriptGet.component4|component4(){}[0]
@@ -897,7 +935,7 @@ final class io.openhue.kmp.model/BehaviorScriptGet : io.openhue.kmp.model/HueRes
     final fun component7(): kotlinx.serialization.json/JsonObject? // io.openhue.kmp.model/BehaviorScriptGet.component7|component7(){}[0]
     final fun component8(): kotlin/String? // io.openhue.kmp.model/BehaviorScriptGet.component8|component8(){}[0]
     final fun component9(): io.openhue.kmp.model/BehaviorScriptMetadata? // io.openhue.kmp.model/BehaviorScriptGet.component9|component9(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., kotlin/String? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorScriptMetadata? = ...): io.openhue.kmp.model/BehaviorScriptGet // io.openhue.kmp.model/BehaviorScriptGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.String?;io.openhue.kmp.model.BehaviorScriptMetadata?){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., kotlin/String? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlinx.serialization.json/JsonObject? = ..., kotlin/String? = ..., io.openhue.kmp.model/BehaviorScriptMetadata? = ..., kotlin.collections/List<kotlin/String>? = ..., kotlin/Int? = ...): io.openhue.kmp.model/BehaviorScriptGet // io.openhue.kmp.model/BehaviorScriptGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;kotlin.String?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlinx.serialization.json.JsonObject?;kotlin.String?;io.openhue.kmp.model.BehaviorScriptMetadata?;kotlin.collections.List<kotlin.String>?;kotlin.Int?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/BehaviorScriptGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/BehaviorScriptGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/BehaviorScriptGet.toString|toString(){}[0]
@@ -912,6 +950,8 @@ final class io.openhue.kmp.model/BehaviorScriptGet : io.openhue.kmp.model/HueRes
     }
 
     final object Companion { // io.openhue.kmp.model/BehaviorScriptGet.Companion|null[0]
+        final val $childSerializers // io.openhue.kmp.model/BehaviorScriptGet.Companion.$childSerializers|{}$childSerializers[0]
+
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/BehaviorScriptGet> // io.openhue.kmp.model/BehaviorScriptGet.Companion.serializer|serializer(){}[0]
     }
 }
@@ -2493,19 +2533,19 @@ final class io.openhue.kmp.model/EffectsV2ParametersColorTemperature { // io.ope
 }
 
 final class io.openhue.kmp.model/EntertainmentConfigurationChannels { // io.openhue.kmp.model/EntertainmentConfigurationChannels|null[0]
-    constructor <init>(kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers>? = ...) // io.openhue.kmp.model/EntertainmentConfigurationChannels.<init>|<init>(kotlin.Int?;io.openhue.kmp.model.EntertainmentConfigurationChannelsPosition?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannelsMembers>?){}[0]
+    constructor <init>(kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentPosition? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers>? = ...) // io.openhue.kmp.model/EntertainmentConfigurationChannels.<init>|<init>(kotlin.Int?;io.openhue.kmp.model.EntertainmentPosition?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannelsMembers>?){}[0]
 
     final val channelId // io.openhue.kmp.model/EntertainmentConfigurationChannels.channelId|{}channelId[0]
         final fun <get-channelId>(): kotlin/Int? // io.openhue.kmp.model/EntertainmentConfigurationChannels.channelId.<get-channelId>|<get-channelId>(){}[0]
     final val members // io.openhue.kmp.model/EntertainmentConfigurationChannels.members|{}members[0]
         final fun <get-members>(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers>? // io.openhue.kmp.model/EntertainmentConfigurationChannels.members.<get-members>|<get-members>(){}[0]
     final val position // io.openhue.kmp.model/EntertainmentConfigurationChannels.position|{}position[0]
-        final fun <get-position>(): io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition? // io.openhue.kmp.model/EntertainmentConfigurationChannels.position.<get-position>|<get-position>(){}[0]
+        final fun <get-position>(): io.openhue.kmp.model/EntertainmentPosition? // io.openhue.kmp.model/EntertainmentConfigurationChannels.position.<get-position>|<get-position>(){}[0]
 
     final fun component1(): kotlin/Int? // io.openhue.kmp.model/EntertainmentConfigurationChannels.component1|component1(){}[0]
-    final fun component2(): io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition? // io.openhue.kmp.model/EntertainmentConfigurationChannels.component2|component2(){}[0]
+    final fun component2(): io.openhue.kmp.model/EntertainmentPosition? // io.openhue.kmp.model/EntertainmentConfigurationChannels.component2|component2(){}[0]
     final fun component3(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers>? // io.openhue.kmp.model/EntertainmentConfigurationChannels.component3|component3(){}[0]
-    final fun copy(kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers>? = ...): io.openhue.kmp.model/EntertainmentConfigurationChannels // io.openhue.kmp.model/EntertainmentConfigurationChannels.copy|copy(kotlin.Int?;io.openhue.kmp.model.EntertainmentConfigurationChannelsPosition?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannelsMembers>?){}[0]
+    final fun copy(kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentPosition? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers>? = ...): io.openhue.kmp.model/EntertainmentConfigurationChannels // io.openhue.kmp.model/EntertainmentConfigurationChannels.copy|copy(kotlin.Int?;io.openhue.kmp.model.EntertainmentPosition?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannelsMembers>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentConfigurationChannels.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentConfigurationChannels.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationChannels.toString|toString(){}[0]
@@ -2555,40 +2595,8 @@ final class io.openhue.kmp.model/EntertainmentConfigurationChannelsMembers { // 
     }
 }
 
-final class io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition { // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition|null[0]
-    constructor <init>(kotlin/Double? = ..., kotlin/Double? = ..., kotlin/Double? = ...) // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.<init>|<init>(kotlin.Double?;kotlin.Double?;kotlin.Double?){}[0]
-
-    final val x // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.x|{}x[0]
-        final fun <get-x>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.x.<get-x>|<get-x>(){}[0]
-    final val y // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.y|{}y[0]
-        final fun <get-y>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.y.<get-y>|<get-y>(){}[0]
-    final val z // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.z|{}z[0]
-        final fun <get-z>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.z.<get-z>|<get-z>(){}[0]
-
-    final fun component1(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.component1|component1(){}[0]
-    final fun component2(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.component2|component2(){}[0]
-    final fun component3(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.component3|component3(){}[0]
-    final fun copy(kotlin/Double? = ..., kotlin/Double? = ..., kotlin/Double? = ...): io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.copy|copy(kotlin.Double?;kotlin.Double?;kotlin.Double?){}[0]
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.toString|toString(){}[0]
-
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition> { // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
-
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition) // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.EntertainmentConfigurationChannelsPosition){}[0]
-    }
-
-    final object Companion { // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.Companion|null[0]
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition> // io.openhue.kmp.model/EntertainmentConfigurationChannelsPosition.Companion.serializer|serializer(){}[0]
-    }
-}
-
 final class io.openhue.kmp.model/EntertainmentConfigurationGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/EntertainmentConfigurationGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/EntertainmentConfigurationMetadata? = ..., io.openhue.kmp.model/EntertainmentConfigurationConfigurationType? = ..., io.openhue.kmp.model/EntertainmentConfigurationStatus? = ..., io.openhue.kmp.model/EntertainmentConfigurationStreamProxy? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? = ..., io.openhue.kmp.model/EntertainmentConfigurationLocations? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ...) // io.openhue.kmp.model/EntertainmentConfigurationGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.EntertainmentConfigurationMetadata?;io.openhue.kmp.model.EntertainmentConfigurationConfigurationType?;io.openhue.kmp.model.EntertainmentConfigurationStatus?;io.openhue.kmp.model.EntertainmentConfigurationStreamProxy?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannels>?;io.openhue.kmp.model.EntertainmentConfigurationLocations?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/EntertainmentConfigurationMetadata? = ..., kotlin/String? = ..., io.openhue.kmp.model/EntertainmentConfigurationConfigurationType? = ..., io.openhue.kmp.model/EntertainmentConfigurationStatus? = ..., io.openhue.kmp.model/EntertainmentConfigurationStreamProxy? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? = ..., io.openhue.kmp.model/EntertainmentConfigurationLocations? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ...) // io.openhue.kmp.model/EntertainmentConfigurationGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.EntertainmentConfigurationMetadata?;kotlin.String?;io.openhue.kmp.model.EntertainmentConfigurationConfigurationType?;io.openhue.kmp.model.EntertainmentConfigurationStatus?;io.openhue.kmp.model.EntertainmentConfigurationStreamProxy?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannels>?;io.openhue.kmp.model.EntertainmentConfigurationLocations?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?){}[0]
 
     final val channels // io.openhue.kmp.model/EntertainmentConfigurationGet.channels|{}channels[0]
         final fun <get-channels>(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? // io.openhue.kmp.model/EntertainmentConfigurationGet.channels.<get-channels>|<get-channels>(){}[0]
@@ -2604,6 +2612,8 @@ final class io.openhue.kmp.model/EntertainmentConfigurationGet : io.openhue.kmp.
         final fun <get-locations>(): io.openhue.kmp.model/EntertainmentConfigurationLocations? // io.openhue.kmp.model/EntertainmentConfigurationGet.locations.<get-locations>|<get-locations>(){}[0]
     final val metadata // io.openhue.kmp.model/EntertainmentConfigurationGet.metadata|{}metadata[0]
         final fun <get-metadata>(): io.openhue.kmp.model/EntertainmentConfigurationMetadata? // io.openhue.kmp.model/EntertainmentConfigurationGet.metadata.<get-metadata>|<get-metadata>(){}[0]
+    final val name // io.openhue.kmp.model/EntertainmentConfigurationGet.name|{}name[0]
+        final fun <get-name>(): kotlin/String? // io.openhue.kmp.model/EntertainmentConfigurationGet.name.<get-name>|<get-name>(){}[0]
     final val status // io.openhue.kmp.model/EntertainmentConfigurationGet.status|{}status[0]
         final fun <get-status>(): io.openhue.kmp.model/EntertainmentConfigurationStatus? // io.openhue.kmp.model/EntertainmentConfigurationGet.status.<get-status>|<get-status>(){}[0]
     final val streamProxy // io.openhue.kmp.model/EntertainmentConfigurationGet.streamProxy|{}streamProxy[0]
@@ -2612,16 +2622,17 @@ final class io.openhue.kmp.model/EntertainmentConfigurationGet : io.openhue.kmp.
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationGet.type.<get-type>|<get-type>(){}[0]
 
     final fun component1(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationGet.component1|component1(){}[0]
-    final fun component10(): kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? // io.openhue.kmp.model/EntertainmentConfigurationGet.component10|component10(){}[0]
+    final fun component10(): io.openhue.kmp.model/EntertainmentConfigurationLocations? // io.openhue.kmp.model/EntertainmentConfigurationGet.component10|component10(){}[0]
+    final fun component11(): kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? // io.openhue.kmp.model/EntertainmentConfigurationGet.component11|component11(){}[0]
     final fun component2(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationGet.component2|component2(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/EntertainmentConfigurationGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/EntertainmentConfigurationMetadata? // io.openhue.kmp.model/EntertainmentConfigurationGet.component4|component4(){}[0]
-    final fun component5(): io.openhue.kmp.model/EntertainmentConfigurationConfigurationType? // io.openhue.kmp.model/EntertainmentConfigurationGet.component5|component5(){}[0]
-    final fun component6(): io.openhue.kmp.model/EntertainmentConfigurationStatus? // io.openhue.kmp.model/EntertainmentConfigurationGet.component6|component6(){}[0]
-    final fun component7(): io.openhue.kmp.model/EntertainmentConfigurationStreamProxy? // io.openhue.kmp.model/EntertainmentConfigurationGet.component7|component7(){}[0]
-    final fun component8(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? // io.openhue.kmp.model/EntertainmentConfigurationGet.component8|component8(){}[0]
-    final fun component9(): io.openhue.kmp.model/EntertainmentConfigurationLocations? // io.openhue.kmp.model/EntertainmentConfigurationGet.component9|component9(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/EntertainmentConfigurationMetadata? = ..., io.openhue.kmp.model/EntertainmentConfigurationConfigurationType? = ..., io.openhue.kmp.model/EntertainmentConfigurationStatus? = ..., io.openhue.kmp.model/EntertainmentConfigurationStreamProxy? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? = ..., io.openhue.kmp.model/EntertainmentConfigurationLocations? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ...): io.openhue.kmp.model/EntertainmentConfigurationGet // io.openhue.kmp.model/EntertainmentConfigurationGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.EntertainmentConfigurationMetadata?;io.openhue.kmp.model.EntertainmentConfigurationConfigurationType?;io.openhue.kmp.model.EntertainmentConfigurationStatus?;io.openhue.kmp.model.EntertainmentConfigurationStreamProxy?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannels>?;io.openhue.kmp.model.EntertainmentConfigurationLocations?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?){}[0]
+    final fun component5(): kotlin/String? // io.openhue.kmp.model/EntertainmentConfigurationGet.component5|component5(){}[0]
+    final fun component6(): io.openhue.kmp.model/EntertainmentConfigurationConfigurationType? // io.openhue.kmp.model/EntertainmentConfigurationGet.component6|component6(){}[0]
+    final fun component7(): io.openhue.kmp.model/EntertainmentConfigurationStatus? // io.openhue.kmp.model/EntertainmentConfigurationGet.component7|component7(){}[0]
+    final fun component8(): io.openhue.kmp.model/EntertainmentConfigurationStreamProxy? // io.openhue.kmp.model/EntertainmentConfigurationGet.component8|component8(){}[0]
+    final fun component9(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? // io.openhue.kmp.model/EntertainmentConfigurationGet.component9|component9(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/EntertainmentConfigurationMetadata? = ..., kotlin/String? = ..., io.openhue.kmp.model/EntertainmentConfigurationConfigurationType? = ..., io.openhue.kmp.model/EntertainmentConfigurationStatus? = ..., io.openhue.kmp.model/EntertainmentConfigurationStreamProxy? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationChannels>? = ..., io.openhue.kmp.model/EntertainmentConfigurationLocations? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ...): io.openhue.kmp.model/EntertainmentConfigurationGet // io.openhue.kmp.model/EntertainmentConfigurationGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.EntertainmentConfigurationMetadata?;kotlin.String?;io.openhue.kmp.model.EntertainmentConfigurationConfigurationType?;io.openhue.kmp.model.EntertainmentConfigurationStatus?;io.openhue.kmp.model.EntertainmentConfigurationStreamProxy?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationChannels>?;io.openhue.kmp.model.EntertainmentConfigurationLocations?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentConfigurationGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentConfigurationGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationGet.toString|toString(){}[0]
@@ -2671,16 +2682,22 @@ final class io.openhue.kmp.model/EntertainmentConfigurationLocations { // io.ope
 }
 
 final class io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations { // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations|null[0]
-    constructor <init>(io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions>? = ...) // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.<init>|<init>(io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationLocationsServiceLocationsPositions>?){}[0]
+    constructor <init>(io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/EntertainmentPosition? = ..., kotlin/Double? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentPosition>? = ...) // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.<init>|<init>(io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.EntertainmentPosition?;kotlin.Double?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentPosition>?){}[0]
 
+    final val equalizationFactor // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.equalizationFactor|{}equalizationFactor[0]
+        final fun <get-equalizationFactor>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.equalizationFactor.<get-equalizationFactor>|<get-equalizationFactor>(){}[0]
+    final val position // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.position|{}position[0]
+        final fun <get-position>(): io.openhue.kmp.model/EntertainmentPosition? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.position.<get-position>|<get-position>(){}[0]
     final val positions // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.positions|{}positions[0]
-        final fun <get-positions>(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions>? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.positions.<get-positions>|<get-positions>(){}[0]
+        final fun <get-positions>(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentPosition>? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.positions.<get-positions>|<get-positions>(){}[0]
     final val service // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.service|{}service[0]
         final fun <get-service>(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.service.<get-service>|<get-service>(){}[0]
 
     final fun component1(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.component1|component1(){}[0]
-    final fun component2(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions>? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.component2|component2(){}[0]
-    final fun copy(io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions>? = ...): io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.copy|copy(io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentConfigurationLocationsServiceLocationsPositions>?){}[0]
+    final fun component2(): io.openhue.kmp.model/EntertainmentPosition? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.component2|component2(){}[0]
+    final fun component3(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.component3|component3(){}[0]
+    final fun component4(): kotlin.collections/List<io.openhue.kmp.model/EntertainmentPosition>? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.component4|component4(){}[0]
+    final fun copy(io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/EntertainmentPosition? = ..., kotlin/Double? = ..., kotlin.collections/List<io.openhue.kmp.model/EntertainmentPosition>? = ...): io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.copy|copy(io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.EntertainmentPosition?;kotlin.Double?;kotlin.collections.List<io.openhue.kmp.model.EntertainmentPosition>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.toString|toString(){}[0]
@@ -2698,38 +2715,6 @@ final class io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocat
         final val $childSerializers // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.Companion.$childSerializers|{}$childSerializers[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations> // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocations.Companion.serializer|serializer(){}[0]
-    }
-}
-
-final class io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions { // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions|null[0]
-    constructor <init>(kotlin/Double? = ..., kotlin/Double? = ..., kotlin/Double? = ...) // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.<init>|<init>(kotlin.Double?;kotlin.Double?;kotlin.Double?){}[0]
-
-    final val x // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.x|{}x[0]
-        final fun <get-x>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.x.<get-x>|<get-x>(){}[0]
-    final val y // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.y|{}y[0]
-        final fun <get-y>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.y.<get-y>|<get-y>(){}[0]
-    final val z // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.z|{}z[0]
-        final fun <get-z>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.z.<get-z>|<get-z>(){}[0]
-
-    final fun component1(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.component1|component1(){}[0]
-    final fun component2(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.component2|component2(){}[0]
-    final fun component3(): kotlin/Double? // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.component3|component3(){}[0]
-    final fun copy(kotlin/Double? = ..., kotlin/Double? = ..., kotlin/Double? = ...): io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.copy|copy(kotlin.Double?;kotlin.Double?;kotlin.Double?){}[0]
-    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.equals|equals(kotlin.Any?){}[0]
-    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.hashCode|hashCode(){}[0]
-    final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.toString|toString(){}[0]
-
-    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions> { // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.$serializer|null[0]
-        final val descriptor // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.$serializer.descriptor|{}descriptor[0]
-            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
-
-        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.$serializer.childSerializers|childSerializers(){}[0]
-        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
-        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions) // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.EntertainmentConfigurationLocationsServiceLocationsPositions){}[0]
-    }
-
-    final object Companion { // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.Companion|null[0]
-        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions> // io.openhue.kmp.model/EntertainmentConfigurationLocationsServiceLocationsPositions.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -2824,8 +2809,10 @@ final class io.openhue.kmp.model/EntertainmentConfigurationStreamProxy { // io.o
 }
 
 final class io.openhue.kmp.model/EntertainmentGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/EntertainmentGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Boolean? = ..., kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentSegments? = ...) // io.openhue.kmp.model/EntertainmentGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Boolean?;kotlin.Int?;io.openhue.kmp.model.EntertainmentSegments?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Boolean? = ..., kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentSegments? = ...) // io.openhue.kmp.model/EntertainmentGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Boolean?;kotlin.Int?;io.openhue.kmp.model.EntertainmentSegments?){}[0]
 
+    final val equalizer // io.openhue.kmp.model/EntertainmentGet.equalizer|{}equalizer[0]
+        final fun <get-equalizer>(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.equalizer.<get-equalizer>|<get-equalizer>(){}[0]
     final val id // io.openhue.kmp.model/EntertainmentGet.id|{}id[0]
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/EntertainmentGet.id.<get-id>|<get-id>(){}[0]
     final val idV1 // io.openhue.kmp.model/EntertainmentGet.idV1|{}idV1[0]
@@ -2838,20 +2825,24 @@ final class io.openhue.kmp.model/EntertainmentGet : io.openhue.kmp.model/HueReso
         final fun <get-proxy>(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.proxy.<get-proxy>|<get-proxy>(){}[0]
     final val renderer // io.openhue.kmp.model/EntertainmentGet.renderer|{}renderer[0]
         final fun <get-renderer>(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.renderer.<get-renderer>|<get-renderer>(){}[0]
+    final val rendererReference // io.openhue.kmp.model/EntertainmentGet.rendererReference|{}rendererReference[0]
+        final fun <get-rendererReference>(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/EntertainmentGet.rendererReference.<get-rendererReference>|<get-rendererReference>(){}[0]
     final val segments // io.openhue.kmp.model/EntertainmentGet.segments|{}segments[0]
         final fun <get-segments>(): io.openhue.kmp.model/EntertainmentSegments? // io.openhue.kmp.model/EntertainmentGet.segments.<get-segments>|<get-segments>(){}[0]
     final val type // io.openhue.kmp.model/EntertainmentGet.type|{}type[0]
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/EntertainmentGet.type.<get-type>|<get-type>(){}[0]
 
     final fun component1(): kotlin/String // io.openhue.kmp.model/EntertainmentGet.component1|component1(){}[0]
+    final fun component10(): io.openhue.kmp.model/EntertainmentSegments? // io.openhue.kmp.model/EntertainmentGet.component10|component10(){}[0]
     final fun component2(): kotlin/String // io.openhue.kmp.model/EntertainmentGet.component2|component2(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/EntertainmentGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/EntertainmentGet.component4|component4(){}[0]
     final fun component5(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.component5|component5(){}[0]
-    final fun component6(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.component6|component6(){}[0]
-    final fun component7(): kotlin/Int? // io.openhue.kmp.model/EntertainmentGet.component7|component7(){}[0]
-    final fun component8(): io.openhue.kmp.model/EntertainmentSegments? // io.openhue.kmp.model/EntertainmentGet.component8|component8(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Boolean? = ..., kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentSegments? = ...): io.openhue.kmp.model/EntertainmentGet // io.openhue.kmp.model/EntertainmentGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Boolean?;kotlin.Int?;io.openhue.kmp.model.EntertainmentSegments?){}[0]
+    final fun component6(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/EntertainmentGet.component6|component6(){}[0]
+    final fun component7(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.component7|component7(){}[0]
+    final fun component8(): kotlin/Boolean? // io.openhue.kmp.model/EntertainmentGet.component8|component8(){}[0]
+    final fun component9(): kotlin/Int? // io.openhue.kmp.model/EntertainmentGet.component9|component9(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Boolean? = ..., kotlin/Int? = ..., io.openhue.kmp.model/EntertainmentSegments? = ...): io.openhue.kmp.model/EntertainmentGet // io.openhue.kmp.model/EntertainmentGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Boolean?;kotlin.Int?;io.openhue.kmp.model.EntertainmentSegments?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentGet.toString|toString(){}[0]
@@ -2867,6 +2858,38 @@ final class io.openhue.kmp.model/EntertainmentGet : io.openhue.kmp.model/HueReso
 
     final object Companion { // io.openhue.kmp.model/EntertainmentGet.Companion|null[0]
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/EntertainmentGet> // io.openhue.kmp.model/EntertainmentGet.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/EntertainmentPosition { // io.openhue.kmp.model/EntertainmentPosition|null[0]
+    constructor <init>(kotlin/Double? = ..., kotlin/Double? = ..., kotlin/Double? = ...) // io.openhue.kmp.model/EntertainmentPosition.<init>|<init>(kotlin.Double?;kotlin.Double?;kotlin.Double?){}[0]
+
+    final val x // io.openhue.kmp.model/EntertainmentPosition.x|{}x[0]
+        final fun <get-x>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentPosition.x.<get-x>|<get-x>(){}[0]
+    final val y // io.openhue.kmp.model/EntertainmentPosition.y|{}y[0]
+        final fun <get-y>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentPosition.y.<get-y>|<get-y>(){}[0]
+    final val z // io.openhue.kmp.model/EntertainmentPosition.z|{}z[0]
+        final fun <get-z>(): kotlin/Double? // io.openhue.kmp.model/EntertainmentPosition.z.<get-z>|<get-z>(){}[0]
+
+    final fun component1(): kotlin/Double? // io.openhue.kmp.model/EntertainmentPosition.component1|component1(){}[0]
+    final fun component2(): kotlin/Double? // io.openhue.kmp.model/EntertainmentPosition.component2|component2(){}[0]
+    final fun component3(): kotlin/Double? // io.openhue.kmp.model/EntertainmentPosition.component3|component3(){}[0]
+    final fun copy(kotlin/Double? = ..., kotlin/Double? = ..., kotlin/Double? = ...): io.openhue.kmp.model/EntertainmentPosition // io.openhue.kmp.model/EntertainmentPosition.copy|copy(kotlin.Double?;kotlin.Double?;kotlin.Double?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/EntertainmentPosition.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/EntertainmentPosition.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/EntertainmentPosition.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/EntertainmentPosition> { // io.openhue.kmp.model/EntertainmentPosition.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/EntertainmentPosition.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/EntertainmentPosition.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/EntertainmentPosition.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/EntertainmentPosition // io.openhue.kmp.model/EntertainmentPosition.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/EntertainmentPosition) // io.openhue.kmp.model/EntertainmentPosition.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.EntertainmentPosition){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/EntertainmentPosition.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/EntertainmentPosition> // io.openhue.kmp.model/EntertainmentPosition.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -3156,7 +3179,7 @@ final class io.openhue.kmp.model/GeofenceClientPut { // io.openhue.kmp.model/Geo
 }
 
 final class io.openhue.kmp.model/GeolocationGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/GeolocationGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., kotlin/Boolean? = ...) // io.openhue.kmp.model/GeolocationGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;kotlin.Boolean?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/GeolocationSunToday? = ...) // io.openhue.kmp.model/GeolocationGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;kotlin.Boolean?;io.openhue.kmp.model.GeolocationSunToday?){}[0]
 
     final val id // io.openhue.kmp.model/GeolocationGet.id|{}id[0]
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/GeolocationGet.id.<get-id>|<get-id>(){}[0]
@@ -3164,6 +3187,8 @@ final class io.openhue.kmp.model/GeolocationGet : io.openhue.kmp.model/HueResour
         final fun <get-idV1>(): kotlin/String? // io.openhue.kmp.model/GeolocationGet.idV1.<get-idV1>|<get-idV1>(){}[0]
     final val isConfigured // io.openhue.kmp.model/GeolocationGet.isConfigured|{}isConfigured[0]
         final fun <get-isConfigured>(): kotlin/Boolean? // io.openhue.kmp.model/GeolocationGet.isConfigured.<get-isConfigured>|<get-isConfigured>(){}[0]
+    final val sunToday // io.openhue.kmp.model/GeolocationGet.sunToday|{}sunToday[0]
+        final fun <get-sunToday>(): io.openhue.kmp.model/GeolocationSunToday? // io.openhue.kmp.model/GeolocationGet.sunToday.<get-sunToday>|<get-sunToday>(){}[0]
     final val type // io.openhue.kmp.model/GeolocationGet.type|{}type[0]
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/GeolocationGet.type.<get-type>|<get-type>(){}[0]
 
@@ -3171,7 +3196,8 @@ final class io.openhue.kmp.model/GeolocationGet : io.openhue.kmp.model/HueResour
     final fun component2(): kotlin/String // io.openhue.kmp.model/GeolocationGet.component2|component2(){}[0]
     final fun component3(): kotlin/String? // io.openhue.kmp.model/GeolocationGet.component3|component3(){}[0]
     final fun component4(): kotlin/Boolean? // io.openhue.kmp.model/GeolocationGet.component4|component4(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., kotlin/Boolean? = ...): io.openhue.kmp.model/GeolocationGet // io.openhue.kmp.model/GeolocationGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;kotlin.Boolean?){}[0]
+    final fun component5(): io.openhue.kmp.model/GeolocationSunToday? // io.openhue.kmp.model/GeolocationGet.component5|component5(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., kotlin/Boolean? = ..., io.openhue.kmp.model/GeolocationSunToday? = ...): io.openhue.kmp.model/GeolocationGet // io.openhue.kmp.model/GeolocationGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;kotlin.Boolean?;io.openhue.kmp.model.GeolocationSunToday?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/GeolocationGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/GeolocationGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/GeolocationGet.toString|toString(){}[0]
@@ -3213,6 +3239,35 @@ final class io.openhue.kmp.model/GeolocationPut { // io.openhue.kmp.model/Geoloc
 
     final object Companion { // io.openhue.kmp.model/GeolocationPut.Companion|null[0]
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/GeolocationPut> // io.openhue.kmp.model/GeolocationPut.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/GeolocationSunToday { // io.openhue.kmp.model/GeolocationSunToday|null[0]
+    constructor <init>(kotlin/String? = ..., io.openhue.kmp.model/GeolocationSunTodayDayType? = ...) // io.openhue.kmp.model/GeolocationSunToday.<init>|<init>(kotlin.String?;io.openhue.kmp.model.GeolocationSunTodayDayType?){}[0]
+
+    final val dayType // io.openhue.kmp.model/GeolocationSunToday.dayType|{}dayType[0]
+        final fun <get-dayType>(): io.openhue.kmp.model/GeolocationSunTodayDayType? // io.openhue.kmp.model/GeolocationSunToday.dayType.<get-dayType>|<get-dayType>(){}[0]
+    final val sunsetTime // io.openhue.kmp.model/GeolocationSunToday.sunsetTime|{}sunsetTime[0]
+        final fun <get-sunsetTime>(): kotlin/String? // io.openhue.kmp.model/GeolocationSunToday.sunsetTime.<get-sunsetTime>|<get-sunsetTime>(){}[0]
+
+    final fun component1(): kotlin/String? // io.openhue.kmp.model/GeolocationSunToday.component1|component1(){}[0]
+    final fun component2(): io.openhue.kmp.model/GeolocationSunTodayDayType? // io.openhue.kmp.model/GeolocationSunToday.component2|component2(){}[0]
+    final fun copy(kotlin/String? = ..., io.openhue.kmp.model/GeolocationSunTodayDayType? = ...): io.openhue.kmp.model/GeolocationSunToday // io.openhue.kmp.model/GeolocationSunToday.copy|copy(kotlin.String?;io.openhue.kmp.model.GeolocationSunTodayDayType?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/GeolocationSunToday.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/GeolocationSunToday.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/GeolocationSunToday.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/GeolocationSunToday> { // io.openhue.kmp.model/GeolocationSunToday.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/GeolocationSunToday.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/GeolocationSunToday.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/GeolocationSunToday.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/GeolocationSunToday // io.openhue.kmp.model/GeolocationSunToday.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/GeolocationSunToday) // io.openhue.kmp.model/GeolocationSunToday.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.GeolocationSunToday){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/GeolocationSunToday.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/GeolocationSunToday> // io.openhue.kmp.model/GeolocationSunToday.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -3631,7 +3686,7 @@ final class io.openhue.kmp.model/GroupedMotionPut { // io.openhue.kmp.model/Grou
 }
 
 final class io.openhue.kmp.model/HomekitGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/HomekitGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/HomekitStatus? = ..., io.openhue.kmp.model/HomekitAction? = ...) // io.openhue.kmp.model/HomekitGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.HomekitStatus?;io.openhue.kmp.model.HomekitAction?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/HomekitStatus? = ..., kotlin.collections/List<io.openhue.kmp.model/HomekitStatusValues>? = ..., io.openhue.kmp.model/HomekitAction? = ...) // io.openhue.kmp.model/HomekitGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.HomekitStatus?;kotlin.collections.List<io.openhue.kmp.model.HomekitStatusValues>?;io.openhue.kmp.model.HomekitAction?){}[0]
 
     final val action // io.openhue.kmp.model/HomekitGet.action|{}action[0]
         final fun <get-action>(): io.openhue.kmp.model/HomekitAction? // io.openhue.kmp.model/HomekitGet.action.<get-action>|<get-action>(){}[0]
@@ -3643,6 +3698,8 @@ final class io.openhue.kmp.model/HomekitGet : io.openhue.kmp.model/HueResource {
         final fun <get-owner>(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/HomekitGet.owner.<get-owner>|<get-owner>(){}[0]
     final val status // io.openhue.kmp.model/HomekitGet.status|{}status[0]
         final fun <get-status>(): io.openhue.kmp.model/HomekitStatus? // io.openhue.kmp.model/HomekitGet.status.<get-status>|<get-status>(){}[0]
+    final val statusValues // io.openhue.kmp.model/HomekitGet.statusValues|{}statusValues[0]
+        final fun <get-statusValues>(): kotlin.collections/List<io.openhue.kmp.model/HomekitStatusValues>? // io.openhue.kmp.model/HomekitGet.statusValues.<get-statusValues>|<get-statusValues>(){}[0]
     final val type // io.openhue.kmp.model/HomekitGet.type|{}type[0]
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/HomekitGet.type.<get-type>|<get-type>(){}[0]
 
@@ -3651,8 +3708,9 @@ final class io.openhue.kmp.model/HomekitGet : io.openhue.kmp.model/HueResource {
     final fun component3(): kotlin/String? // io.openhue.kmp.model/HomekitGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/HomekitGet.component4|component4(){}[0]
     final fun component5(): io.openhue.kmp.model/HomekitStatus? // io.openhue.kmp.model/HomekitGet.component5|component5(){}[0]
-    final fun component6(): io.openhue.kmp.model/HomekitAction? // io.openhue.kmp.model/HomekitGet.component6|component6(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/HomekitStatus? = ..., io.openhue.kmp.model/HomekitAction? = ...): io.openhue.kmp.model/HomekitGet // io.openhue.kmp.model/HomekitGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.HomekitStatus?;io.openhue.kmp.model.HomekitAction?){}[0]
+    final fun component6(): kotlin.collections/List<io.openhue.kmp.model/HomekitStatusValues>? // io.openhue.kmp.model/HomekitGet.component6|component6(){}[0]
+    final fun component7(): io.openhue.kmp.model/HomekitAction? // io.openhue.kmp.model/HomekitGet.component7|component7(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/HomekitStatus? = ..., kotlin.collections/List<io.openhue.kmp.model/HomekitStatusValues>? = ..., io.openhue.kmp.model/HomekitAction? = ...): io.openhue.kmp.model/HomekitGet // io.openhue.kmp.model/HomekitGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.HomekitStatus?;kotlin.collections.List<io.openhue.kmp.model.HomekitStatusValues>?;io.openhue.kmp.model.HomekitAction?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/HomekitGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/HomekitGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/HomekitGet.toString|toString(){}[0]
@@ -3667,6 +3725,8 @@ final class io.openhue.kmp.model/HomekitGet : io.openhue.kmp.model/HueResource {
     }
 
     final object Companion { // io.openhue.kmp.model/HomekitGet.Companion|null[0]
+        final val $childSerializers // io.openhue.kmp.model/HomekitGet.Companion.$childSerializers|{}$childSerializers[0]
+
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/HomekitGet> // io.openhue.kmp.model/HomekitGet.Companion.serializer|serializer(){}[0]
     }
 }
@@ -4977,7 +5037,7 @@ final class io.openhue.kmp.model/MatterFabricPut { // io.openhue.kmp.model/Matte
 }
 
 final class io.openhue.kmp.model/MatterGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/MatterGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Int? = ...) // io.openhue.kmp.model/MatterGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Int?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Int? = ..., kotlin/String? = ...) // io.openhue.kmp.model/MatterGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Int?;kotlin.String?){}[0]
 
     final val hasQrCode // io.openhue.kmp.model/MatterGet.hasQrCode|{}hasQrCode[0]
         final fun <get-hasQrCode>(): kotlin/Boolean? // io.openhue.kmp.model/MatterGet.hasQrCode.<get-hasQrCode>|<get-hasQrCode>(){}[0]
@@ -4989,6 +5049,8 @@ final class io.openhue.kmp.model/MatterGet : io.openhue.kmp.model/HueResource { 
         final fun <get-maxFabrics>(): kotlin/Int? // io.openhue.kmp.model/MatterGet.maxFabrics.<get-maxFabrics>|<get-maxFabrics>(){}[0]
     final val owner // io.openhue.kmp.model/MatterGet.owner|{}owner[0]
         final fun <get-owner>(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/MatterGet.owner.<get-owner>|<get-owner>(){}[0]
+    final val softwareVersionString // io.openhue.kmp.model/MatterGet.softwareVersionString|{}softwareVersionString[0]
+        final fun <get-softwareVersionString>(): kotlin/String? // io.openhue.kmp.model/MatterGet.softwareVersionString.<get-softwareVersionString>|<get-softwareVersionString>(){}[0]
     final val type // io.openhue.kmp.model/MatterGet.type|{}type[0]
         final fun <get-type>(): kotlin/String // io.openhue.kmp.model/MatterGet.type.<get-type>|<get-type>(){}[0]
 
@@ -4998,7 +5060,8 @@ final class io.openhue.kmp.model/MatterGet : io.openhue.kmp.model/HueResource { 
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/MatterGet.component4|component4(){}[0]
     final fun component5(): kotlin/Boolean? // io.openhue.kmp.model/MatterGet.component5|component5(){}[0]
     final fun component6(): kotlin/Int? // io.openhue.kmp.model/MatterGet.component6|component6(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Int? = ...): io.openhue.kmp.model/MatterGet // io.openhue.kmp.model/MatterGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Int?){}[0]
+    final fun component7(): kotlin/String? // io.openhue.kmp.model/MatterGet.component7|component7(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin/Boolean? = ..., kotlin/Int? = ..., kotlin/String? = ...): io.openhue.kmp.model/MatterGet // io.openhue.kmp.model/MatterGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.Boolean?;kotlin.Int?;kotlin.String?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/MatterGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/MatterGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/MatterGet.toString|toString(){}[0]
@@ -5047,8 +5110,12 @@ final class io.openhue.kmp.model/MatterPut { // io.openhue.kmp.model/MatterPut|n
 }
 
 final class io.openhue.kmp.model/MotionAreaCandidateGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/MotionAreaCandidateGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ...) // io.openhue.kmp.model/MotionAreaCandidateGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ..., kotlin.collections/List<kotlin/String>? = ..., kotlin.collections/List<kotlinx.serialization.json/JsonElement>? = ...) // io.openhue.kmp.model/MotionAreaCandidateGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?;kotlin.collections.List<kotlin.String>?;kotlin.collections.List<kotlinx.serialization.json.JsonElement>?){}[0]
 
+    final val capabilities // io.openhue.kmp.model/MotionAreaCandidateGet.capabilities|{}capabilities[0]
+        final fun <get-capabilities>(): kotlin.collections/List<kotlin/String>? // io.openhue.kmp.model/MotionAreaCandidateGet.capabilities.<get-capabilities>|<get-capabilities>(){}[0]
+    final val characteristics // io.openhue.kmp.model/MotionAreaCandidateGet.characteristics|{}characteristics[0]
+        final fun <get-characteristics>(): kotlin.collections/List<kotlinx.serialization.json/JsonElement>? // io.openhue.kmp.model/MotionAreaCandidateGet.characteristics.<get-characteristics>|<get-characteristics>(){}[0]
     final val id // io.openhue.kmp.model/MotionAreaCandidateGet.id|{}id[0]
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/MotionAreaCandidateGet.id.<get-id>|<get-id>(){}[0]
     final val idV1 // io.openhue.kmp.model/MotionAreaCandidateGet.idV1|{}idV1[0]
@@ -5065,7 +5132,9 @@ final class io.openhue.kmp.model/MotionAreaCandidateGet : io.openhue.kmp.model/H
     final fun component3(): kotlin/String? // io.openhue.kmp.model/MotionAreaCandidateGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/MotionAreaCandidateGet.component4|component4(){}[0]
     final fun component5(): kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? // io.openhue.kmp.model/MotionAreaCandidateGet.component5|component5(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ...): io.openhue.kmp.model/MotionAreaCandidateGet // io.openhue.kmp.model/MotionAreaCandidateGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?){}[0]
+    final fun component6(): kotlin.collections/List<kotlin/String>? // io.openhue.kmp.model/MotionAreaCandidateGet.component6|component6(){}[0]
+    final fun component7(): kotlin.collections/List<kotlinx.serialization.json/JsonElement>? // io.openhue.kmp.model/MotionAreaCandidateGet.component7|component7(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., kotlin.collections/List<io.openhue.kmp.model/ResourceIdentifier>? = ..., kotlin.collections/List<kotlin/String>? = ..., kotlin.collections/List<kotlinx.serialization.json/JsonElement>? = ...): io.openhue.kmp.model/MotionAreaCandidateGet // io.openhue.kmp.model/MotionAreaCandidateGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;kotlin.collections.List<io.openhue.kmp.model.ResourceIdentifier>?;kotlin.collections.List<kotlin.String>?;kotlin.collections.List<kotlinx.serialization.json.JsonElement>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/MotionAreaCandidateGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/MotionAreaCandidateGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/MotionAreaCandidateGet.toString|toString(){}[0]
@@ -7641,13 +7710,13 @@ final class io.openhue.kmp.model/ZigbeeConnectivityPut { // io.openhue.kmp.model
 }
 
 final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction|null[0]
-    constructor <init>(io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.<init>|<init>(io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionActionType?){}[0]
+    constructor <init>(kotlin.collections/List<kotlin/String>? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.<init>|<init>(kotlin.collections.List<kotlin.String>?){}[0]
 
-    final val actionType // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.actionType|{}actionType[0]
-        final fun <get-actionType>(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.actionType.<get-actionType>|<get-actionType>(){}[0]
+    final val actionTypeValues // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.actionTypeValues|{}actionTypeValues[0]
+        final fun <get-actionTypeValues>(): kotlin.collections/List<kotlin/String>? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.actionTypeValues.<get-actionTypeValues>|<get-actionTypeValues>(){}[0]
 
-    final fun component1(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.component1|component1(){}[0]
-    final fun copy(io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.copy|copy(io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionActionType?){}[0]
+    final fun component1(): kotlin.collections/List<kotlin/String>? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.component1|component1(){}[0]
+    final fun copy(kotlin.collections/List<kotlin/String>? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.copy|copy(kotlin.collections.List<kotlin.String>?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.toString|toString(){}[0]
@@ -7662,13 +7731,43 @@ final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction { // io.openhue.kmp
     }
 
     final object Companion { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.Companion|null[0]
+        final val $childSerializers // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.Companion.$childSerializers|{}$childSerializers[0]
+
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction> // io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction.Companion.serializer|serializer(){}[0]
     }
 }
 
-final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryStatus? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryStatus?){}[0]
+final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut|null[0]
+    constructor <init>(io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.<init>|<init>(io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionActionType?){}[0]
 
+    final val actionType // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.actionType|{}actionType[0]
+        final fun <get-actionType>(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.actionType.<get-actionType>|<get-actionType>(){}[0]
+
+    final fun component1(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.component1|component1(){}[0]
+    final fun copy(io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionActionType? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.copy|copy(io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionActionType?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut> { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionPut){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut> // io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet : io.openhue.kmp.model/HueResource { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet|null[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryStatus? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.<init>|<init>(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryStatus?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryAction?){}[0]
+
+    final val action // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.action|{}action[0]
+        final fun <get-action>(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.action.<get-action>|<get-action>(){}[0]
     final val id // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.id|{}id[0]
         final fun <get-id>(): kotlin/String // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.id.<get-id>|<get-id>(){}[0]
     final val idV1 // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.idV1|{}idV1[0]
@@ -7685,7 +7784,8 @@ final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet : io.openhue.kmp.model
     final fun component3(): kotlin/String? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.component3|component3(){}[0]
     final fun component4(): io.openhue.kmp.model/ResourceIdentifier? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.component4|component4(){}[0]
     final fun component5(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryStatus? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.component5|component5(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryStatus? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryStatus?){}[0]
+    final fun component6(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.component6|component6(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/String? = ..., io.openhue.kmp.model/ResourceIdentifier? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryStatus? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.copy|copy(kotlin.String;kotlin.String;kotlin.String?;io.openhue.kmp.model.ResourceIdentifier?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryStatus?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryAction?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet.toString|toString(){}[0]
@@ -7705,16 +7805,16 @@ final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryGet : io.openhue.kmp.model
 }
 
 final class io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut { // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut|null[0]
-    constructor <init>(kotlin/String? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.<init>|<init>(kotlin.String?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryAction?){}[0]
+    constructor <init>(kotlin/String? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut? = ...) // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.<init>|<init>(kotlin.String?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionPut?){}[0]
 
     final val action // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.action|{}action[0]
-        final fun <get-action>(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.action.<get-action>|<get-action>(){}[0]
+        final fun <get-action>(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.action.<get-action>|<get-action>(){}[0]
     final val type // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.type|{}type[0]
         final fun <get-type>(): kotlin/String? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.type.<get-type>|<get-type>(){}[0]
 
     final fun component1(): kotlin/String? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.component1|component1(){}[0]
-    final fun component2(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.component2|component2(){}[0]
-    final fun copy(kotlin/String? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryAction? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.copy|copy(kotlin.String?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryAction?){}[0]
+    final fun component2(): io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut? // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.component2|component2(){}[0]
+    final fun copy(kotlin/String? = ..., io.openhue.kmp.model/ZigbeeDeviceDiscoveryActionPut? = ...): io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.copy|copy(kotlin.String?;io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionPut?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // io.openhue.kmp.model/ZigbeeDeviceDiscoveryPut.toString|toString(){}[0]
@@ -8709,6 +8809,37 @@ final value class io.openhue.kmp.model/EventType { // io.openhue.kmp.model/Event
     }
 }
 
+final value class io.openhue.kmp.model/GeolocationSunTodayDayType { // io.openhue.kmp.model/GeolocationSunTodayDayType|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.model/GeolocationSunTodayDayType.<init>|<init>(kotlin.String){}[0]
+
+    final val value // io.openhue.kmp.model/GeolocationSunTodayDayType.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.model/GeolocationSunTodayDayType.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/GeolocationSunTodayDayType.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/GeolocationSunTodayDayType.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/GeolocationSunTodayDayType.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/GeolocationSunTodayDayType> { // io.openhue.kmp.model/GeolocationSunTodayDayType.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/GeolocationSunTodayDayType.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/GeolocationSunTodayDayType.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/GeolocationSunTodayDayType.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/GeolocationSunTodayDayType // io.openhue.kmp.model/GeolocationSunTodayDayType.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/GeolocationSunTodayDayType) // io.openhue.kmp.model/GeolocationSunTodayDayType.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.GeolocationSunTodayDayType){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion|null[0]
+        final val NormalDay // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.NormalDay|{}NormalDay[0]
+            final fun <get-NormalDay>(): io.openhue.kmp.model/GeolocationSunTodayDayType // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.NormalDay.<get-NormalDay>|<get-NormalDay>(){}[0]
+        final val PolarDay // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.PolarDay|{}PolarDay[0]
+            final fun <get-PolarDay>(): io.openhue.kmp.model/GeolocationSunTodayDayType // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.PolarDay.<get-PolarDay>|<get-PolarDay>(){}[0]
+        final val PolarNight // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.PolarNight|{}PolarNight[0]
+            final fun <get-PolarNight>(): io.openhue.kmp.model/GeolocationSunTodayDayType // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.PolarNight.<get-PolarNight>|<get-PolarNight>(){}[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/GeolocationSunTodayDayType> // io.openhue.kmp.model/GeolocationSunTodayDayType.Companion.serializer|serializer(){}[0]
+    }
+}
+
 final value class io.openhue.kmp.model/GroupedLightType { // io.openhue.kmp.model/GroupedLightType|null[0]
     constructor <init>(kotlin/String) // io.openhue.kmp.model/GroupedLightType.<init>|<init>(kotlin.String){}[0]
 
@@ -8818,6 +8949,37 @@ final value class io.openhue.kmp.model/HomekitStatus { // io.openhue.kmp.model/H
             final fun <get-Unpaired>(): io.openhue.kmp.model/HomekitStatus // io.openhue.kmp.model/HomekitStatus.Companion.Unpaired.<get-Unpaired>|<get-Unpaired>(){}[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/HomekitStatus> // io.openhue.kmp.model/HomekitStatus.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final value class io.openhue.kmp.model/HomekitStatusValues { // io.openhue.kmp.model/HomekitStatusValues|null[0]
+    constructor <init>(kotlin/String) // io.openhue.kmp.model/HomekitStatusValues.<init>|<init>(kotlin.String){}[0]
+
+    final val value // io.openhue.kmp.model/HomekitStatusValues.value|{}value[0]
+        final fun <get-value>(): kotlin/String // io.openhue.kmp.model/HomekitStatusValues.value.<get-value>|<get-value>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // io.openhue.kmp.model/HomekitStatusValues.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // io.openhue.kmp.model/HomekitStatusValues.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // io.openhue.kmp.model/HomekitStatusValues.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<io.openhue.kmp.model/HomekitStatusValues> { // io.openhue.kmp.model/HomekitStatusValues.$serializer|null[0]
+        final val descriptor // io.openhue.kmp.model/HomekitStatusValues.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // io.openhue.kmp.model/HomekitStatusValues.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // io.openhue.kmp.model/HomekitStatusValues.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): io.openhue.kmp.model/HomekitStatusValues // io.openhue.kmp.model/HomekitStatusValues.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, io.openhue.kmp.model/HomekitStatusValues) // io.openhue.kmp.model/HomekitStatusValues.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;io.openhue.kmp.model.HomekitStatusValues){}[0]
+    }
+
+    final object Companion { // io.openhue.kmp.model/HomekitStatusValues.Companion|null[0]
+        final val Paired // io.openhue.kmp.model/HomekitStatusValues.Companion.Paired|{}Paired[0]
+            final fun <get-Paired>(): io.openhue.kmp.model/HomekitStatusValues // io.openhue.kmp.model/HomekitStatusValues.Companion.Paired.<get-Paired>|<get-Paired>(){}[0]
+        final val Pairing // io.openhue.kmp.model/HomekitStatusValues.Companion.Pairing|{}Pairing[0]
+            final fun <get-Pairing>(): io.openhue.kmp.model/HomekitStatusValues // io.openhue.kmp.model/HomekitStatusValues.Companion.Pairing.<get-Pairing>|<get-Pairing>(){}[0]
+        final val Unpaired // io.openhue.kmp.model/HomekitStatusValues.Companion.Unpaired|{}Unpaired[0]
+            final fun <get-Unpaired>(): io.openhue.kmp.model/HomekitStatusValues // io.openhue.kmp.model/HomekitStatusValues.Companion.Unpaired.<get-Unpaired>|<get-Unpaired>(){}[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<io.openhue.kmp.model/HomekitStatusValues> // io.openhue.kmp.model/HomekitStatusValues.Companion.serializer|serializer(){}[0]
     }
 }
 

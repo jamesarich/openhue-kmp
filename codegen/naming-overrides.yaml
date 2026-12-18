@@ -11,8 +11,7 @@ schemaNames:
 
 # Key: the dotted location of a property whose spec type the bridge contradicts badly enough that decoding fails.
 # It becomes a JsonObject (List<JsonObject> for an array); the value says what the bridge sends. See docs/spec-defects.md.
-freeForm:
-  BehaviorInstanceGet.dependees: "items {target: ResourceIdentifier, level, type}, not ResourceIdentifier"
+freeForm: {}
 
 # Key: the `{rtype}` of `/clip/v2/resource/{rtype}` (`resource` for `/clip/v2/resource` itself).
 # Value: the property on the client, read as `client.<value>.list()`.

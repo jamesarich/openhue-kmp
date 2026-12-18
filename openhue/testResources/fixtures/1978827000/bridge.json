@@ -1,0 +1,17 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-00000000003c",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000003b",
+                "rtype": "device"
+            },
+            "bridge_id": "0017880000abcdef",
+            "time_zone": {
+                "time_zone": "Etc/UTC"
+            },
+            "type": "bridge"
+        }
+    ]
+}

@@ -13,5 +13,5 @@ public data class ZigbeeDeviceDiscoveryPut(
     @SerialName("type")
     public val type: String? = null,
     @SerialName("action")
-    public val action: ZigbeeDeviceDiscoveryAction? = null,
+    public val action: ZigbeeDeviceDiscoveryActionPut? = null,
 )

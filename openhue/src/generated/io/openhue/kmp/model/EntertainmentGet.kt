@@ -31,6 +31,10 @@ public data class EntertainmentGet(
      */
     @SerialName("renderer")
     public val renderer: Boolean? = null,
+    @SerialName("renderer_reference")
+    public val rendererReference: ResourceIdentifier? = null,
+    @SerialName("equalizer")
+    public val equalizer: Boolean? = null,
     /**
      * Indicates if the device is acting as entertainment proxy.
      */

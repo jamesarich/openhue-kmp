@@ -1,28 +1,21 @@
 # openhue-api spec defects
 
-Differences between `spec/openhue.yaml` (openhue-api `main` at `0871765`, after #48 to #50) and what a real bridge sends, found by `FixtureRoundTripTest` against the fixtures in `openhue/testResources/fixtures/1978688000/` (bridge firmware `1978688000`). openhue-api #51 fixes every entry except the `clip` resource types.
+Differences between `spec/openhue.yaml` (openhue-api `1.3`) and what a real bridge sends, found by `FixtureRoundTripTest` against the fixture sets in `openhue/testResources/fixtures/<firmware>/` (bridge firmware `1978688000` and `1978827000`).
 
 ## Fields the spec is missing
 
-The generated models drop these on decode (`ignoreUnknownKeys`), so a round trip loses them. `openhue/testResources/spec-defects.txt` holds the same list, and the test fails on any loss not in it or on an entry no fixture needs.
+The generated models drop these on decode (`ignoreUnknownKeys`), so a round trip loses them. `openhue/testResources/spec-defects.txt` holds the same list, and the test fails on any loss not in it or on an entry no fixture needs. Every field firmware `1978688000` sends is in `1.3`; these are new in `1978827000`:
 
 | Schema | Field | What the bridge sends |
 |---|---|---|
-| `BehaviorScriptGet` | `supported_features` | array of feature names such as `style_sunrise`, empty on some scripts |
-| `BehaviorScriptGet` | `max_number_instances` | integer |
-| `EntertainmentGet` | `renderer_reference` | `ResourceIdentifier` of the rendering light |
-| `EntertainmentGet` | `equalizer` | boolean |
-| `EntertainmentConfigurationGet` | `name` | string, beside `metadata.name` |
-| `EntertainmentConfigurationGet` | `locations.service_locations[].equalization_factor` | number |
-| `EntertainmentConfigurationGet` | `locations.service_locations[].position` | `{x, y, z}`, beside the spec's `positions` array |
-| `GeolocationGet` | `sun_today` | `{sunset_time, day_type}` |
-| `HomekitGet` | `status_values` | array of status strings |
-| `MatterGet` | `software_version_string` | string |
-| `MotionAreaCandidateGet` | `capabilities` | array of strings |
-| `MotionAreaCandidateGet` | `characteristics` | array |
-| `ZigbeeDeviceDiscoveryGet` | `action` | `{action_type_values: [...]}` |
+| `DeviceSoftwareUpdateGet` | `last_checked` | local timestamp string, on the bridge's own entry only |
+| `DeviceSoftwareUpdateGet` | `number_of_updates_pending` | integer, on the bridge's own entry only |
+| `DeviceSoftwareUpdateGet` | `update_pending_progress` | number, on the bridge's own entry only |
+| `DeviceSoftwareUpdateGet` | `action_values` | array of action names such as `check_for_update` |
+| `DeviceSoftwareUpdateGet` | `install_after_fetch` | string such as `disable` |
+| `ZigbeeConnectivityGet` | `network_migration` | object, empty on the recorded bridge |
 
-Two more gaps matter for streaming, though no recorded fixture shows them yet, so `spec-defects.txt` cannot list them:
+Two gaps matter for streaming, though no recorded fixture shows them yet, so `spec-defects.txt` cannot list them:
 
 | Schema or path | Field | What the bridge sends |
 |---|---|---|
@@ -31,11 +24,7 @@ Two more gaps matter for streaming, though no recorded fixture shows them yet, s
 
 ## Types the bridge contradicts
 
-These broke decoding outright, so the generator overrides them through `freeForm` in `codegen/naming-overrides.yaml` and they round-trip losslessly as `JsonObject`.
-
-| Schema | Field | Spec | What the bridge sends |
-|---|---|---|---|
-| `BehaviorInstanceGet` | `dependees[]` | `ResourceIdentifier` | `{target: ResourceIdentifier, level, type}` |
+A property whose spec type breaks decoding outright is overridden through `freeForm` in `codegen/naming-overrides.yaml` and round-trips losslessly as `JsonObject`. None is needed against `1.3`.
 
 ## Resource types the spec has no path for
 

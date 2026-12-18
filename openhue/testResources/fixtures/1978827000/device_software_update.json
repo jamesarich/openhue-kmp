@@ -1,0 +1,342 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-000000000098",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000094",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000004a",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000045",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000008d",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000088",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000023",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000001e",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000066",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000063",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000002f",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000002a",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000093",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000008e",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000012",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000000d",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000083",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000007e",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000062",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000005d",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000006",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000001",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000bb",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b6",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000006b",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000067",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000050",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000004b",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000087",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000084",
+                "rtype": "device"
+            },
+            "state": "update_pending",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000056",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000051",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000005c",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000057",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000035",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000030",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000009e",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000099",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000003a",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000036",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000007d",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000078",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a9",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000a5",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000a4",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000009f",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000071",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000006c",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000b5",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000b0",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000018",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000013",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000029",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000024",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000af",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000aa",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000040",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000003c",
+                "rtype": "bridge"
+            },
+            "state": "no_update",
+            "last_checked": "2026-12-18T14:56:49",
+            "number_of_updates_pending": 0,
+            "update_pending_progress": 0.0,
+            "problems": [],
+            "action_values": [
+                "check_for_update"
+            ],
+            "install_after_fetch": "disable",
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000077",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000072",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000044",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000041",
+                "rtype": "device"
+            },
+            "state": "update_pending",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000001d",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000019",
+                "rtype": "device"
+            },
+            "state": "update_pending",
+            "problems": [],
+            "type": "device_software_update"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000000c",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-000000000007",
+                "rtype": "device"
+            },
+            "state": "no_update",
+            "problems": [],
+            "type": "device_software_update"
+        }
+    ]
+}

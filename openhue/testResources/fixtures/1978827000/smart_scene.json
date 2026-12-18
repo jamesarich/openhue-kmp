@@ -1,0 +1,1565 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-000000000181",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000c7",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000017c",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000155",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000107",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000015d",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000012c",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000dc",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 1,
+                "weekday": "friday"
+            },
+            "state": "active"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000183",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-88",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000cd",
+                "rtype": "zone"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000011d",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000168",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000016e",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000013e",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000176",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000013d",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 1,
+                "weekday": "thursday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000184",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-89",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000185",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000c7",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000149",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000169",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000159",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000115",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000da",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000101",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 5,
+                "weekday": "wednesday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000186",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000cd",
+                "rtype": "zone"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000011d",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000168",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000016e",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000013e",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000176",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000013d",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 3,
+                "weekday": "friday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000187",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000d9",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000016b",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000103",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000134",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000120",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000127",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000010d",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 3,
+                "weekday": "tuesday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000188",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-90",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000189",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000cd",
+                "rtype": "zone"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000017f",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000ea",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000017b",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000161",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000014e",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000fc",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 3,
+                "weekday": "monday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000018a",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000cb",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000ef",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000f3",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000165",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000de",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000f6",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000121",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 2,
+                "weekday": "thursday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000018b",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-91",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000d7",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000117",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000151",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000146",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000ec",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000122",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000153",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 1,
+                "weekday": "friday"
+            },
+            "state": "active"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000018c",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000d1",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000011a",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000145",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000010e",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000014b",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000102",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000156",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 3,
+                "weekday": "wednesday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000018d",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000c1",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000177",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000142",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000128",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000014f",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000141",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000180",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 4,
+                "weekday": "thursday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000018e",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-92",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000189",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000c7",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000130",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000f9",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000135",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000147",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000ff",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000101",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 5,
+                "weekday": "wednesday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-00000000018f",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-87",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000182",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000bf",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000fe",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-0000000000e2",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000011c",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000012d",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000014d",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000167",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 1,
+                "weekday": "thursday"
+            },
+            "state": "inactive"
+        },
+        {
+            "id": "00000000-0000-4000-8000-000000000190",
+            "type": "smart_scene",
+            "metadata": {
+                "name": "name-93",
+                "image": {
+                    "rid": "00000000-0000-4000-8000-000000000189",
+                    "rtype": "public_image"
+                }
+            },
+            "group": {
+                "rid": "00000000-0000-4000-8000-0000000000d9",
+                "rtype": "room"
+            },
+            "week_timeslots": [
+                {
+                    "timeslots": [
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000154",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000160",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "sunset",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000010b",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000173",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-00000000010f",
+                                "rtype": "scene"
+                            }
+                        },
+                        {
+                            "start_time": {
+                                "kind": "time",
+                                "time": {
+                                    "hour": 0,
+                                    "minute": 0,
+                                    "second": 0
+                                }
+                            },
+                            "target": {
+                                "rid": "00000000-0000-4000-8000-000000000163",
+                                "rtype": "scene"
+                            }
+                        }
+                    ],
+                    "recurrence": [
+                        "sunday",
+                        "monday",
+                        "tuesday",
+                        "wednesday",
+                        "thursday",
+                        "friday",
+                        "saturday"
+                    ]
+                }
+            ],
+            "transition_duration": 60000,
+            "active_timeslot": {
+                "timeslot_id": 3,
+                "weekday": "friday"
+            },
+            "state": "inactive"
+        }
+    ]
+}

@@ -54,7 +54,6 @@ private val DELTA_ACTIONS = listOf("up", "down", "stop")
 private val SIGNALS = listOf("no_signal", "on_off", "on_off_color", "alternating")
 private val TIMED_EFFECTS = listOf("sunrise", "sunset", "no_effect")
 
-// segmented_palette is offered by recorded lights though the spec omits it (docs/spec-defects.md).
 private val GRADIENT_MODES =
     listOf("interpolated_palette", "interpolated_palette_mirrored", "random_pixelated", "segmented_palette")
 private val POWERUP_PRESETS = listOf("safety", "powerfail", "last_on_state")

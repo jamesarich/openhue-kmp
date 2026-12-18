@@ -2,6 +2,7 @@
 package io.openhue.kmp.model
 
 import kotlin.String
+import kotlin.collections.List
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
@@ -29,6 +30,11 @@ public data class HomekitGet(
      */
     @SerialName("status")
     public val status: HomekitStatus? = null,
+    /**
+     * Possible pairing statuses.
+     */
+    @SerialName("status_values")
+    public val statusValues: List<HomekitStatusValues>? = null,
     /**
      * Current HomeKit action.
      */

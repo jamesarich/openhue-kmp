@@ -8,8 +8,8 @@ import io.openhue.kmp.model.DeviceIdentify
 import io.openhue.kmp.model.DeviceIdentifyAction
 import io.openhue.kmp.model.DeviceMetadata
 import io.openhue.kmp.model.DevicePut
-import io.openhue.kmp.model.ZigbeeDeviceDiscoveryAction
 import io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionActionType
+import io.openhue.kmp.model.ZigbeeDeviceDiscoveryActionPut
 import io.openhue.kmp.model.ZigbeeDeviceDiscoveryPut
 import kotlinx.serialization.json.jsonObject
 
@@ -89,7 +89,7 @@ private fun registerDeviceRemoval(server: Server, client: HueClient, targets: Ta
         args.requireConfirm("search_new_devices lets new devices join the bridge")
         val discovery = client.zigbeeDeviceDiscovery.list().firstOrNull()
             ?: return@tool error("the bridge has no device discovery service")
-        val search = ZigbeeDeviceDiscoveryAction(actionType = ZigbeeDeviceDiscoveryActionActionType.Search)
+        val search = ZigbeeDeviceDiscoveryActionPut(actionType = ZigbeeDeviceDiscoveryActionActionType.Search)
         written(client.zigbeeDeviceDiscovery.update(discovery.id, ZigbeeDeviceDiscoveryPut(action = search)))
     }
 }

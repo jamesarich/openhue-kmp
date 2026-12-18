@@ -2,16 +2,9 @@
 # One per line: <Get model> | <path inside the resource, [] = any index> | <what the bridge sends>
 # FixtureRoundTripTest fails on any other loss, and on an entry here that no fixture needs.
 # docs/spec-defects.md lists the same entries for upstream openhue-api PRs.
-BehaviorScriptGet | $.supported_features | array of feature names such as style_sunrise, empty on some scripts
-BehaviorScriptGet | $.max_number_instances | integer
-EntertainmentGet | $.renderer_reference | ResourceIdentifier of the rendering light
-EntertainmentGet | $.equalizer | boolean
-EntertainmentConfigurationGet | $.name | string, beside metadata.name
-EntertainmentConfigurationGet | $.locations.service_locations[].equalization_factor | number
-EntertainmentConfigurationGet | $.locations.service_locations[].position | {x, y, z}, beside the spec's positions array
-GeolocationGet | $.sun_today | {sunset_time, day_type}
-HomekitGet | $.status_values | array of status strings
-MatterGet | $.software_version_string | string
-MotionAreaCandidateGet | $.capabilities | array of strings
-MotionAreaCandidateGet | $.characteristics | array
-ZigbeeDeviceDiscoveryGet | $.action | {action_type_values: [...]}
+DeviceSoftwareUpdateGet | $.last_checked | local timestamp string, on the bridge's own entry only (firmware 1978827000)
+DeviceSoftwareUpdateGet | $.number_of_updates_pending | integer, on the bridge's own entry only (firmware 1978827000)
+DeviceSoftwareUpdateGet | $.update_pending_progress | number, on the bridge's own entry only (firmware 1978827000)
+DeviceSoftwareUpdateGet | $.action_values | array of action names such as check_for_update (firmware 1978827000)
+DeviceSoftwareUpdateGet | $.install_after_fetch | string such as disable (firmware 1978827000)
+ZigbeeConnectivityGet | $.network_migration | object, empty on the recorded bridge (firmware 1978827000)

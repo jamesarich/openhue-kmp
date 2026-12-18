@@ -1,0 +1,473 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-0000000000bc",
+            "id_v1": "/groups/83",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000bd",
+                "rtype": "zone"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 100.0
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000be",
+            "id_v1": "/groups/6",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000bf",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 56.92
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000c0",
+            "id_v1": "/groups/1",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000c1",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 56.92
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000c2",
+            "id_v1": "/groups/2",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000c3",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 100.0
+            },
+            "dimming_delta": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "no_signal",
+                    "on_off"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000c4",
+            "id_v1": "/groups/89",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000c5",
+                "rtype": "room"
+            },
+            "on": {
+                "on": false
+            },
+            "alert": {
+                "action_values": []
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000c6",
+            "id_v1": "/groups/5",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000c7",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 100.0
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000c8",
+            "id_v1": "/groups/0",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000c9",
+                "rtype": "bridge_home"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 74.72
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000ca",
+            "id_v1": "/groups/7",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000cb",
+                "rtype": "room"
+            },
+            "on": {
+                "on": false
+            },
+            "dimming": {
+                "brightness": 0.0
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000cc",
+            "id_v1": "/groups/85",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000cd",
+                "rtype": "zone"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 56.92
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000ce",
+            "id_v1": "/groups/84",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000cf",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 68.77
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000d0",
+            "id_v1": "/groups/90",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000d1",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 35.18
+            },
+            "dimming_delta": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "no_signal",
+                    "on_off"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000d2",
+            "id_v1": "/groups/88",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000d3",
+                "rtype": "zone"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 73.39
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000d4",
+            "id_v1": "/groups/81",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000d5",
+                "rtype": "private_group"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 100.0
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000d6",
+            "id_v1": "/groups/82",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000d7",
+                "rtype": "room"
+            },
+            "on": {
+                "on": true
+            },
+            "dimming": {
+                "brightness": 100.0
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        },
+        {
+            "id": "00000000-0000-4000-8000-0000000000d8",
+            "id_v1": "/groups/3",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-0000000000d9",
+                "rtype": "room"
+            },
+            "on": {
+                "on": false
+            },
+            "dimming": {
+                "brightness": 0.0
+            },
+            "dimming_delta": {},
+            "color_temperature": {},
+            "color_temperature_delta": {},
+            "color": {},
+            "alert": {
+                "action_values": [
+                    "breathe"
+                ]
+            },
+            "signaling": {
+                "signal_values": [
+                    "alternating",
+                    "no_signal",
+                    "on_off",
+                    "on_off_color"
+                ]
+            },
+            "dynamics": {},
+            "type": "grouped_light"
+        }
+    ]
+}

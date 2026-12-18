@@ -11,7 +11,7 @@ public data class EntertainmentConfigurationChannels(
     @SerialName("channel_id")
     public val channelId: Int? = null,
     @SerialName("position")
-    public val position: EntertainmentConfigurationChannelsPosition? = null,
+    public val position: EntertainmentPosition? = null,
     @SerialName("members")
     public val members: List<EntertainmentConfigurationChannelsMembers>? = null,
 )

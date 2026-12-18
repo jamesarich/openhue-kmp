@@ -28,4 +28,9 @@ public data class GeolocationGet(
      */
     @SerialName("is_configured")
     public val isConfigured: Boolean? = null,
+    /**
+     * Info related to today's sun (only available when geolocation has been configured)
+     */
+    @SerialName("sun_today")
+    public val sunToday: GeolocationSunToday? = null,
 ) : HueResource

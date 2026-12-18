@@ -9088,6 +9088,14 @@ components:
               items:
                 $ref: '#/components/schemas/ResourceIdentifier'
               description: List of motion sensor resources that are candidates for this area.
+            capabilities:
+              type: array
+              items:
+                type: string
+                example: sensor
+            characteristics:
+              type: array
+              items: {}
     MotionAreaCandidatePut:
       type: object
       properties:
@@ -9238,6 +9246,15 @@ components:
                 - active
                 - ready
               description: Current status of the device discovery.
+            action:
+              type: object
+              properties:
+                action_type_values:
+                  type: array
+                  description: Discovery actions that can be started.
+                  items:
+                    type: string
+                    example: search
     ZigbeeDeviceDiscoveryPut:
       type: object
       properties:
@@ -9265,6 +9282,15 @@ components:
                 - pairing
                 - unpaired
               description: Current HomeKit pairing status.
+            status_values:
+              type: array
+              description: Possible pairing statuses.
+              items:
+                type: string
+                enum:
+                  - paired
+                  - pairing
+                  - unpaired
             action:
               type: string
               enum:
@@ -9293,6 +9319,11 @@ components:
             max_fabrics:
               type: integer
               description: Maximum number of fabrics that can be added.
+            software_version_string:
+              type: string
+              description: Indicates the software version of the matter daemon
+              pattern: ^[0-9][A-Za-z0-9]*(?:.(?:[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)?)){1,2}$
+              example: 1.4.2
     MatterPut:
       type: object
       properties:
@@ -9347,6 +9378,10 @@ components:
             renderer:
               type: boolean
               description: Indicates if the device can be used for entertainment streaming.
+            renderer_reference:
+              $ref: '#/components/schemas/ResourceIdentifier'
+            equalizer:
+              type: boolean
             proxy:
               type: boolean
               description: Indicates if the device is acting as entertainment proxy.
@@ -9375,6 +9410,24 @@ components:
         type:
           type: string
           description: Type of the supported resources (always `entertainment` here)
+    EntertainmentPosition:
+      type: object
+      properties:
+        x:
+          type: number
+          minimum: -1
+          maximum: 1
+          description: Coordinate of a single axis
+        'y':
+          type: number
+          minimum: -1
+          maximum: 1
+          description: Coordinate of a single axis
+        z:
+          type: number
+          minimum: -1
+          maximum: 1
+          description: Coordinate of a single axis
     EntertainmentConfigurationGet:
       type: object
       allOf:
@@ -9386,7 +9439,15 @@ components:
               properties:
                 name:
                   type: string
+                  minLength: 1
+                  maxLength: 32
                   description: Human readable name of the configuration.
+            name:
+              type: string
+              minLength: 1
+              maxLength: 32
+              deprecated: true
+              description: Same as metadata.name.
             configuration_type:
               type: string
               enum:
@@ -9420,14 +9481,7 @@ components:
                   channel_id:
                     type: integer
                   position:
-                    type: object
-                    properties:
-                      x:
-                        type: number
-                      'y':
-                        type: number
-                      z:
-                        type: number
+                    $ref: '#/components/schemas/EntertainmentPosition'
                   members:
                     type: array
                     items:
@@ -9447,17 +9501,20 @@ components:
                     properties:
                       service:
                         $ref: '#/components/schemas/ResourceIdentifier'
+                      position:
+                        allOf:
+                          - $ref: '#/components/schemas/EntertainmentPosition'
+                        deprecated: true
+                        description: Same as the first entry of positions.
+                      equalization_factor:
+                        type: number
+                        default: 1
+                        maximum: 1
+                        description: Relative equalization factor applied to the entertainment service, to compensate for differences in brightness in the entertainment configuration. Value cannot be 0, writing 0 changes it to lowest possible value.
                       positions:
                         type: array
                         items:
-                          type: object
-                          properties:
-                            x:
-                              type: number
-                            'y':
-                              type: number
-                            z:
-                              type: number
+                          $ref: '#/components/schemas/EntertainmentPosition'
             light_services:
               type: array
               items:
@@ -9535,6 +9592,17 @@ components:
                   type: string
                 category:
                   type: string
+            supported_features:
+              type: array
+              description: Optional features this script supports.
+              items:
+                type: string
+                example: style_sunrise
+            max_number_instances:
+              type: integer
+              minimum: 0
+              maximum: 255
+              description: Maximum number of instances of this script.
     BehaviorScriptPut:
       type: object
       properties:
@@ -9561,8 +9629,18 @@ components:
               description: Configuration for this behavior instance.
             dependees:
               type: array
+              description: Resources this instance depends on.
               items:
-                $ref: '#/components/schemas/ResourceIdentifier'
+                type: object
+                properties:
+                  target:
+                    $ref: '#/components/schemas/ResourceIdentifier'
+                  level:
+                    type: string
+                    example: critical
+                  type:
+                    type: string
+                    example: ResourceDependee
             status:
               type: string
               enum:
@@ -9628,6 +9706,21 @@ components:
             is_configured:
               type: boolean
               description: True if geolocation is configured.
+            sun_today:
+              type: object
+              description: Info related to today's sun (only available when geolocation has been configured)
+              properties:
+                sunset_time:
+                  type: string
+                  description: 'time of day at sunset (in local time, and only valid on normal days, see property day_type). Format: `HH:MM:SS`.'
+                  example: '18:00:00'
+                day_type:
+                  type: string
+                  enum:
+                    - normal_day
+                    - polar_day
+                    - polar_night
+                  example: normal_day
     GeolocationPut:
       type: object
       properties:

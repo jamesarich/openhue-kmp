@@ -1,0 +1,19 @@
+{
+    "errors": [],
+    "data": [
+        {
+            "id": "00000000-0000-4000-8000-00000000003f",
+            "owner": {
+                "rid": "00000000-0000-4000-8000-00000000003b",
+                "rtype": "device"
+            },
+            "status": "ready",
+            "action": {
+                "action_type_values": [
+                    "search"
+                ]
+            },
+            "type": "zigbee_device_discovery"
+        }
+    ]
+}

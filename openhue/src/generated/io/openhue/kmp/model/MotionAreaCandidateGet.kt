@@ -5,6 +5,7 @@ import kotlin.String
 import kotlin.collections.List
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonElement
 
 @Serializable
 public data class MotionAreaCandidateGet(
@@ -30,4 +31,8 @@ public data class MotionAreaCandidateGet(
      */
     @SerialName("motion_sensors")
     public val motionSensors: List<ResourceIdentifier>? = null,
+    @SerialName("capabilities")
+    public val capabilities: List<String>? = null,
+    @SerialName("characteristics")
+    public val characteristics: List<JsonElement>? = null,
 ) : HueResource
